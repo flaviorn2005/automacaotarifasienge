@@ -1,0 +1,9 @@
+13/01/2026 09:27:29 - INFO - Aplicação iniciada
+13/01/2026 09:27:48 - INFO - ====== WebDriver manager ======
+13/01/2026 09:27:49 - INFO - Get LATEST chromedriver version for google-chrome
+13/01/2026 09:27:50 - INFO - Get LATEST chromedriver version for google-chrome
+13/01/2026 09:27:50 - INFO - Driver [C:\Users\flavio.nikkuni\.wdm\drivers\chromedriver\win64\143.0.7499.192\chromedriver-win32/chromedriver.exe] found in cache
+13/01/2026 09:28:38 - INFO - conta = 0000000103, descricao = MENSALIDADE CESTA SERVICO, valor = 189.0, data_lanc = 13/01/2026, planofin = 23211, centrocusto = 108 97, nudoc = 13012026, empresa = 15 14 SUCCESS
+13/01/2026 09:28:39 - INFO - conta = 0000000103, descricao = COB BX 063, valor = 13.3, data_lanc = 13/01/2026, planofin = 23220, centrocusto = 105 94, nudoc = 13012026, empresa = 15 14 SUCCESS
+13/01/2026 09:28:40 - INFO - conta = 0000000103, descricao = COB ALT055, valor = 4.0, data_lanc = 13/01/2026, planofin = 23220, centrocusto = 105 94, nudoc = 13012026, empresa = 15 14 SUCCESS
+13/01/2026 09:28:41 - INFO - conta = 0000000103, descricao = DEB TARIFA, valor = 5.29, data_lanc = 13/01/2026, planofin = 23211, centrocusto = 108 97, nudoc = 13012026, empresa = 15 14 SUCCESS

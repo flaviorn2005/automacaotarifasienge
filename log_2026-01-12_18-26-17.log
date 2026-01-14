@@ -1,0 +1,6 @@
+12/01/2026 18:26:17 - INFO - Aplicação iniciada
+12/01/2026 18:26:30 - INFO - ====== WebDriver manager ======
+12/01/2026 18:26:32 - INFO - Get LATEST chromedriver version for google-chrome
+12/01/2026 18:26:32 - INFO - Get LATEST chromedriver version for google-chrome
+12/01/2026 18:26:32 - INFO - Driver [C:\Users\flavio.nikkuni\.wdm\drivers\chromedriver\win64\143.0.7499.192\chromedriver-win32/chromedriver.exe] found in cache
+12/01/2026 18:27:23 - INFO - conta = 0000000103, descricao = DEB TARIFA, valor = 5.29, data_lanc = 12/01/2026, planofin = 23211, centrocusto = 108 97, nudoc = 12012026, empresa = 15 14 SUCCESS
