@@ -1,0 +1,3 @@
+22/01/2026 15:47:42 - INFO - Aplicação iniciada
+22/01/2026 15:48:04 - INFO - banco = caixa, conta = 0000000103, descricao = DEB TARIFA, valor = 5.29, data_lanc = 13/01/2026, planofin = 23211, centrocusto_cod_int = 108, centrocusto = 97, nudoc = 13012026, empresa_cod_int = 15, empresa = 14 SUCCESS
+22/01/2026 15:49:07 - INFO - banco = caixa, conta = 0000000103, descricao = DEB TARIFA, valor = 5.29, data_lanc = 22/01/2026, planofin = 23211, centrocusto_cod_int = 108, centrocusto = 97, nudoc = 22012026, empresa_cod_int = 15, empresa = 14 SUCCESS

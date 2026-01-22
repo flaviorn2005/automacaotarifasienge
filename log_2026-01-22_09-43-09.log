@@ -1,0 +1,5 @@
+22/01/2026 09:43:09 - INFO - Aplicação iniciada
+22/01/2026 09:43:44 - INFO - conta = 0013007472, descricao = MENSALIDADE CESTA SERVICO, valor = 189.0, data_lanc = 13/01/2026, planofin = 23211, centrocusto_cod_int = 108 , centrocusto = 97, nudoc = 13012026, empresa_cod_int = 15 , empresa = 14 SUCCESS
+22/01/2026 09:43:44 - INFO - conta = 0013007472, descricao = COB BX 063, valor = 13.3, data_lanc = 13/01/2026, planofin = 23220, centrocusto_cod_int = 105 , centrocusto = 94, nudoc = 13012026, empresa_cod_int = 15 , empresa = 14 SUCCESS
+22/01/2026 09:43:44 - INFO - conta = 0013007472, descricao = COB ALT055, valor = 4.0, data_lanc = 13/01/2026, planofin = 23220, centrocusto_cod_int = 105 , centrocusto = 94, nudoc = 13012026, empresa_cod_int = 15 , empresa = 14 SUCCESS
+22/01/2026 09:43:44 - INFO - conta = 0013007472, descricao = DEB TARIFA, valor = 5.29, data_lanc = 13/01/2026, planofin = 23211, centrocusto_cod_int = 108 , centrocusto = 97, nudoc = 13012026, empresa_cod_int = 15 , empresa = 14 SUCCESS

@@ -1,0 +1,5 @@
+22/01/2026 09:38:10 - INFO - Aplicação iniciada
+22/01/2026 09:38:25 - INFO - conta = 0000000028, descricao = MENSALIDADE CESTA SERVICO, valor = 189.0, data_lanc = 13/01/2026, planofin = 23211, centrocusto = 111 112, nudoc = 13012026, empresa = 2 2 SUCCESS
+22/01/2026 09:38:25 - INFO - conta = 0000000028, descricao = COB BX 063, valor = 13.3, data_lanc = 13/01/2026, planofin = 23220, centrocusto = 111 112, nudoc = 13012026, empresa = 2 2 SUCCESS
+22/01/2026 09:38:25 - INFO - conta = 0000000028, descricao = COB ALT055, valor = 4.0, data_lanc = 13/01/2026, planofin = 23220, centrocusto = 111 112, nudoc = 13012026, empresa = 2 2 SUCCESS
+22/01/2026 09:38:25 - INFO - conta = 0000000028, descricao = DEB TARIFA, valor = 5.29, data_lanc = 13/01/2026, planofin = 23211, centrocusto = 111 112, nudoc = 13012026, empresa = 2 2 SUCCESS

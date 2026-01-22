@@ -49,21 +49,21 @@ if date.today() > date(2026, 10, 18):
 class SiengeDriver(object):
 
     def __init__(self): #, web_driver_path='C:\chromedriver-win64\chromedriver.exe'):
-
+        self.flagscaixasantander = ''
         self.data2 = {
             "entity.cdEmpresa": "5",
             "entity.nuConta": "0000009999",
-            "entity.contaCorrente.flTipoConta": "C",
+            # "entity.contaCorrente.flTipoConta": "C", #
             "entity.dtMovimento": "08/01/2026",
             "entity.cdOperacao": "2",
             "contadoroperacao": "0",
             "entity.operacao.flApropriacao": "S",
-            "entity.operacao.tpOperacao": "S",
+            # "entity.operacao.tpOperacao": "S", #
             "entity.cdHistoricoPadrao": "1",
-            "entity.histPadrao.deHistoricoPadrao": "Pagamento",
+            # "entity.histPadrao.deHistoricoPadrao": "Pagamento", #
             "contadorhistPadrao": "0",
             "entity.cdDocumentoByOrigem": "AV",
-            "entity.documentoByOrigem.nmDocumento": "AVISO DE LAN�AMENTO",
+            # "entity.documentoByOrigem.nmDocumento": "AVISO DE LAN�AMENTO", #
             "entity.documentoByOrigem.flFiscal": "N",
             "entity.nuDocumentoByOrigem": "08012026",
             "contadoroperacaoCtb": "0",
@@ -81,26 +81,6 @@ class SiengeDriver(object):
             "apropFin[0].vlApropriado": "103,00",
             "apropFin[0].peApropriado": "100,000000000000",
 
-            # "apropObra[0].status": "I",
-            # "apropObra[0].apropObraPK.cdObra": "18",
-            # "apropObra[0].apropObraPK.cdUnidConstObra": "1",
-            # "apropObra[0].apropObraPK.nuVersao": "1",
-            # "apropObra[0].apropObraPK.nuSequencial": "9",
-            # "apropObra[0].planilhaOrc.unidConstObra.obra.empreend.nmEmpreend": "TESTE 1",
-            # "apropObra[0].planilhaOrc.unidConstObra.obra.empreend.cdEmpreendView": "99999",
-            # "apropObra[0].planilhaOrc.unidConstObra.unidConstObraPK.cdUnidConstObra": "1",
-            # "apropObra[0].planilhaOrc.unidConstObra.nmUnidConstObra": "HABITA��O",
-            # "apropObra[0].planilhaOrc.referencia": "00.000.000.001",
-            # "apropObra[0].planilhaOrc.dePlanilha": "Estaca Helice cont�nua",
-            # "apropObra[0].planilhaOrc.nmItem": "Estaca Helice cont�nua",
-            # "apropObra[0].planilhaOrc.cdTipoObra": "1",
-            # "apropObra[0].planilhaOrc.cdNivelPlanilha": "4",
-            # "apropObra[0].planilhaOrc.flBloqueadoApropriacao": "N",
-            # "apropObra[0].planilhaOrc.unidConstObra.obra.empreend.empreendStr": "99999 - TESTE 1",
-            # "apropObra[0].planilhaOrc.unidConstObra.unidConstObraStr": "1 - HABITA��O",
-            # "apropObra[0].planilhaOrc.planilhaOrcStr": "00.000.000.001 - Estaca Helice cont�nua",
-            # "apropObra[0].vlApropObra": "103,00",
-            # "apropObra[0].peApropObra": "100,000000000000",
 
 
             "entity.cdOrigemStr": "Caixa e Bancos",
@@ -182,7 +162,20 @@ class SiengeDriver(object):
         # return self
 
     def gen_df(self, filepath):
-        self.df_extrato = pd.read_excel(filepath, skiprows=1)
+
+        dfflag = pd.read_excel(filepath, nrows=5, header=None)
+        primeira_celula = str(dfflag.iat[0, 0]).lower()
+        if 'agencia' in primeira_celula:
+            self.flagscaixasantander = 'santander'
+            print(primeira_celula)
+
+            self.df_extrato = pd.read_excel(filepath, skiprows=2)
+
+        if 'extrato' in primeira_celula:
+            self.flagscaixasantander = 'caixa'
+            print(primeira_celula)
+
+            self.df_extrato = pd.read_excel(filepath, skiprows=1)
         # print(self.df_extrato)
         
         
@@ -328,16 +321,15 @@ class SiengeDriver(object):
 
         }
 
+        # print ("data2")
 
+        # requests insert
         response = requests.post('https://habrasconstrutora.sienge.com.br/sienge/CXA/saveMovimento.do?origem=insert', cookies=self.cookie, headers=headers, data=data2)
-
-        # print(response.text)
-
         soup = BeautifulSoup(response.text, 'html.parser')
         elements = soup.find_all(class_='spwAlertaSucesso')
-        # print("response", response.text)
-
         return 1 if elements else 0
+
+        # return 1
 
 
 
@@ -381,7 +373,7 @@ iconfile.close()
 
 class Application:
     def __init__(self, master=None):
-        # self.flagcaixasantander = 2
+        # self.flagcaixasantander = '2'
         self.master = master
 
         self.endabrir = ""
@@ -394,12 +386,23 @@ class Application:
         self.btn_buscarempresa = tk.Button(self.master, text="Buscar conta na empresa", command=self.buscar_contas_empresas)
         self.btn_buscarempresa.pack() 
 
-
+        self.lbl_origem = tk.Label(self.master, text="Conta que sera lancada os valores")
+        self.lbl_origem.pack()
         self.opcoes = ["selecione a empresa primeiro"]
         self.combo_selecionado = tk.StringVar()
         self.combo = ttk.Combobox(root, textvariable=self.combo_selecionado)
         self.combo['values'] = self.opcoes
         self.combo.pack()
+
+        self.lbl_arquivo1 = tk.Label(self.master, text="Conta de destino se aplicacao, origem se resgate. Caso o lancamento seja aplicacao ou resgate. Funciona apenas para Santander.")
+        self.lbl_arquivo1.pack()
+        self.opcoes2 = ["selecione a empresa primeiro"]
+        self.combo_selecionado2 = tk.StringVar()
+        self.combo2 = ttk.Combobox(root, textvariable=self.combo_selecionado2)
+        self.combo2['values'] = self.opcoes2
+        self.combo2.pack()
+
+
 
 
         # self.opcoescc = ["selecione a empresa primeiro"]
@@ -419,7 +422,7 @@ class Application:
         self.lbl_arquivo1.pack()
 
 
-        self.btn_arquivo1 = tk.Button(self.master, text="Abrir o arquivo de extrato da caixa", command=self.selecionar_arquivo1)
+        self.btn_arquivo1 = tk.Button(self.master, text="Abrir o arquivo de extrato", command=self.selecionar_arquivo1)
         self.btn_arquivo1.pack()
 
         self.lbl_arquivo1 = tk.Label(self.master, text="")
@@ -455,6 +458,7 @@ class Application:
         # print(df_contas)
         
         self.combo['values'] = df_contas["accountNumber"].tolist()
+        self.combo2['values'] = df_contas["accountNumber"].tolist()
 
         # self.combo['values'] = ["frangob", "brócolisb", "laranjab"]
 
@@ -494,57 +498,122 @@ class Application:
         # df = sienge_api.df_extrato
         # df.to_excel('dfextrato.xlsx')
 
-    def incluir_valores_payload_envia(self, row, historico, nome_historico, planofin_arg, conta_arg, df_cc, cdempresa, cdempresaview, nomeCC):
+    def incluir_valores_payload_envia_caixa(self, row, historico, nome_historico, planofin_arg, conta_arg, df_cc, cdempresa, cdempresaview, nomeCC):
 
-        if isinstance(historico, str) and nome_historico.lower() in historico.lower():
-                valor = abs(row['Valor Lançamento'])
-                data_lancamento = row['Data Lançamento'].strftime('%d/%m/%Y')
-                planofin = planofin_arg
-                nudoc = data_lancamento.replace("/", "")
-                conta = conta_arg #self.combo_selecionado.get()
-                cdempresaview = cdempresaview #self.entry_empresa.get()
-                
-                
+        # if isinstance(historico, str) and nome_historico.lower() in historico.lower():
+            valor = abs(row['Valor Lançamento'])
+            data_lancamento = row['Data Lançamento'].strftime('%d/%m/%Y')
+            planofin = planofin_arg
+            nudoc = data_lancamento.replace("/", "")
+            conta = conta_arg #self.combo_selecionado.get()
+            cdempresaview = cdempresaview #self.entry_empresa.get()
+            
+            
 
 
-                filtrocc = df_cc.loc[df_cc['nmempreend'].str.contains(nomeCC, case=False, na=False), 'cdcentrocusto']
-                filtroccview = df_cc.loc[df_cc['nmempreend'].str.contains(nomeCC, case=False, na=False), 'cdempreendview']
+            filtrocc = df_cc.loc[df_cc['nmempreend'].str.contains(nomeCC, case=False, na=False), 'cdcentrocusto']
+            filtroccview = df_cc.loc[df_cc['nmempreend'].str.contains(nomeCC, case=False, na=False), 'cdempreendview']
 
-                if not filtrocc.empty:
-                    centrocusto = filtrocc.iloc[0]
+            if not filtrocc.empty:
+                centrocusto = filtrocc.iloc[0]
+                # print('cdempresaview', cdempresaview, type(cdempresaview))
+                if cdempresaview == '2':
+                    # print('cdempresaview', cdempresaview, type(cdempresaview))
+                    centrocusto = 593
+                    centrocustoview = 563
+                else:
                     centrocustoview = filtroccview.iloc[0]
 
-                    sienge_api.data2["apropFin[0].vlApropriado"] = valor
-                    sienge_api.data2["entity.dtMovimento"] = data_lancamento
-                    sienge_api.data2["apropFin[0].apropFinPK.cdConta"] = planofin
-                    sienge_api.data2["entity.nuDocumentoByOrigem"] = nudoc    
-                    sienge_api.data2["apropFin[0].apropFinPK.cdCentroCusto"] = centrocusto
-                    sienge_api.data2["entity.deComplHist"] = historico
-                    sienge_api.data2["entity.cdEmpresa"] = cdempresa
-                    sienge_api.data2["entity.nuConta"] = conta
-                    sienge_api.data2["entity.vlMovimento"] = valor
+                sienge_api.data2["apropFin[0].vlApropriado"] = valor
+                sienge_api.data2["entity.dtMovimento"] = data_lancamento
+                sienge_api.data2["apropFin[0].apropFinPK.cdConta"] = planofin
+                sienge_api.data2["entity.nuDocumentoByOrigem"] = nudoc    
+                sienge_api.data2["apropFin[0].apropFinPK.cdCentroCusto"] = centrocusto
+                sienge_api.data2["entity.deComplHist"] = historico
+                sienge_api.data2["entity.cdEmpresa"] = cdempresa
+                sienge_api.data2["entity.nuConta"] = conta
+                sienge_api.data2["entity.vlMovimento"] = valor
 
-                    string_log = ("conta = " + str(sienge_api.data2["entity.nuConta"]) + 
-                          ", descricao = " + str(sienge_api.data2["entity.deComplHist"]) + 
-                          ", valor = " + str(sienge_api.data2["entity.vlMovimento"]) + 
-                          ", data_lanc = " + str(sienge_api.data2["entity.dtMovimento"]) + 
-                          ", planofin = " + str(sienge_api.data2["apropFin[0].apropFinPK.cdConta"]) + 
-                          ", centrocusto = " + str(sienge_api.data2["apropFin[0].apropFinPK.cdCentroCusto"]) + " " + str(centrocustoview) +
-                          ", nudoc = " + str(sienge_api.data2["entity.nuDocumentoByOrigem"]) + 
-                          ", empresa = " + str(sienge_api.data2["entity.cdEmpresa"]) + " " + str(cdempresaview)) 
-                    # print(string_log)
+                string_log = ("banco = " + str(sienge_api.flagscaixasantander) +
+                        ", conta = " + str(sienge_api.data2["entity.nuConta"]) + 
+                        ", descricao = " + str(sienge_api.data2["entity.deComplHist"]) + 
+                        ", valor = " + str(sienge_api.data2["entity.vlMovimento"]) + 
+                        ", data_lanc = " + str(sienge_api.data2["entity.dtMovimento"]) + 
+                        ", planofin = " + str(sienge_api.data2["apropFin[0].apropFinPK.cdConta"]) + 
+                        ", centrocusto_cod_int = " + str(sienge_api.data2["apropFin[0].apropFinPK.cdCentroCusto"]) + ", centrocusto = " + str(centrocustoview) +
+                        ", nudoc = " + str(sienge_api.data2["entity.nuDocumentoByOrigem"]) + 
+                        ", empresa_cod_int = " + str(sienge_api.data2["entity.cdEmpresa"]) + ", empresa = " + str(cdempresaview)) 
+                # print(string_log)
 
-                    if sienge_api.upload_movement(sienge_api.data2) == 1:
-                        print(string_log, "SUCCESS")
-                        logging.info(string_log + " SUCCESS")
-                    else:
-                        print(string_log, "FAIL")
-                        logging.info(string_log + " FAIL")
-
-
+                if sienge_api.upload_movement(sienge_api.data2) == 1:
+                    print(string_log, "SUCCESS")
+                    logging.info(string_log + " SUCCESS")
                 else:
-                    centrocusto = 'nao encontrado'
-                    print( "conta = " + str(conta) + ", descricao = " + historico + ", valor = " + str(abs(valor)) + ", data_lanc = " + data_lancamento + ", planofin = " + str(planofin) + ", centrocusto = " + str(centrocusto) + ", nudoc = " + nudoc + ", empresa =" + cdempresaview, "FAIL")
+                    print(string_log, "FAIL")
+                    logging.info(string_log + " FAIL")
+
+
+            else:
+                centrocusto = 'nao encontrado'
+                print( "banco = " + str(sienge_api.flagscaixasantander) + ", conta = " + str(conta) + ", descricao = " + historico + ", valor = " + str(abs(valor)) + ", data_lanc = " + data_lancamento + ", planofin = " + str(planofin) + ", centrocusto = " + str(centrocusto) + ", nudoc = " + nudoc + ", empresa =" + cdempresaview, "FAIL")
+                logging.info("banco = " + str(sienge_api.flagscaixasantander) + ", conta = " + str(conta) + ", descricao = " + historico + ", valor = " + str(abs(valor)) + ", data_lanc = " + data_lancamento + ", planofin = " + str(planofin) + ", centrocusto = " + str(centrocusto) + ", nudoc = " + nudoc + ", empresa =" + cdempresaview, "FAIL")
+
+    def incluir_valores_payload_envia_santander(self, row, historico, nome_historico, planofin_arg, conta_arg, df_cc, cdempresa, cdempresaview, nomeCC):
+
+        valor = abs(row['Valor (R$)'])
+        data_lancamento = row['Data'] #.strftime('%d/%m/%Y')
+        planofin = planofin_arg
+        nudoc = data_lancamento.replace("/", "")
+        conta = conta_arg #self.combo_selecionado.get()
+        cdempresaview = cdempresaview #self.entry_empresa.get()
+        
+
+        filtrocc = df_cc.loc[df_cc['nmempreend'].str.contains(nomeCC, case=False, na=False), 'cdcentrocusto']
+        filtroccview = df_cc.loc[df_cc['nmempreend'].str.contains(nomeCC, case=False, na=False), 'cdempreendview']
+
+        if not filtrocc.empty:
+            centrocusto = filtrocc.iloc[0]
+            # print('cdempresaview', cdempresaview, type(cdempresaview))
+            if cdempresaview == '2':
+                # print('cdempresaview', cdempresaview, type(cdempresaview))
+                centrocusto = 593
+                centrocustoview = 563
+            else:
+                centrocustoview = filtroccview.iloc[0]
+
+            sienge_api.data2["apropFin[0].vlApropriado"] = valor
+            sienge_api.data2["entity.dtMovimento"] = data_lancamento
+            sienge_api.data2["apropFin[0].apropFinPK.cdConta"] = planofin
+            sienge_api.data2["entity.nuDocumentoByOrigem"] = nudoc    
+            sienge_api.data2["apropFin[0].apropFinPK.cdCentroCusto"] = centrocusto
+            sienge_api.data2["entity.deComplHist"] = historico
+            sienge_api.data2["entity.cdEmpresa"] = cdempresa
+            sienge_api.data2["entity.nuConta"] = conta
+            sienge_api.data2["entity.vlMovimento"] = valor
+
+            string_log = ("banco = " + str(sienge_api.flagscaixasantander) +
+                    ", conta = " + str(sienge_api.data2["entity.nuConta"]) + 
+                    ", descricao = " + str(sienge_api.data2["entity.deComplHist"]) + 
+                    ", valor = " + str(sienge_api.data2["entity.vlMovimento"]) + 
+                    ", data_lanc = " + str(sienge_api.data2["entity.dtMovimento"]) + 
+                    ", planofin = " + str(sienge_api.data2["apropFin[0].apropFinPK.cdConta"]) + 
+                    ", centrocusto_cod_int = " + str(sienge_api.data2["apropFin[0].apropFinPK.cdCentroCusto"]) + ", centrocusto = " + str(centrocustoview) +
+                    ", nudoc = " + str(sienge_api.data2["entity.nuDocumentoByOrigem"]) + 
+                    ", empresa_cod_int = " + str(sienge_api.data2["entity.cdEmpresa"]) + ", empresa = " + str(cdempresaview)) 
+            # print(string_log)
+
+            if sienge_api.upload_movement(sienge_api.data2) == 1:
+                print(string_log, "SUCCESS")
+                logging.info(string_log + " SUCCESS")
+            else:
+                print(string_log, "FAIL")
+                logging.info(string_log + " FAIL")
+
+
+        else:
+            centrocusto = 'nao encontrado'
+            print( "banco = " + str(sienge_api.flagscaixasantander) + ", conta = " + str(conta) + ", descricao = " + historico + ", valor = " + str(abs(valor)) + ", data_lanc = " + data_lancamento + ", planofin = " + str(planofin) + ", centrocusto = " + str(centrocusto) + ", nudoc = " + nudoc + ", empresa =" + cdempresaview, "FAIL")
+            logging.info("banco = " + str(sienge_api.flagscaixasantander) + ", conta = " + str(conta) + ", descricao = " + historico + ", valor = " + str(abs(valor)) + ", data_lanc = " + data_lancamento + ", planofin = " + str(planofin) + ", centrocusto = " + str(centrocusto) + ", nudoc = " + nudoc + ", empresa =" + cdempresaview, "FAIL")
 
 
 
@@ -558,19 +627,62 @@ class Application:
 
         # print(cdempresa)
 
-        for index, row in df.iterrows():
-            historico = row['Histórico']
+        print(sienge_api.flagscaixasantander)
 
-            self.incluir_valores_payload_envia(row, historico, 'DEB TARIFA', 23211, self.combo_selecionado.get(), df_cc, cdempresa, self.entry_empresa.get(), 'GASTOS')
+        if sienge_api.flagscaixasantander == 'caixa':
 
-            self.incluir_valores_payload_envia(row, historico, 'MENSALIDADE', 23211, self.combo_selecionado.get(), df_cc, cdempresa, self.entry_empresa.get(), 'GASTOS')
+            for index, row in df.iterrows():
+                historico = row['Histórico']
+                # print('out', historico)
+                if isinstance(historico, str) and 'DEB TARIFA'.lower() in historico.lower():
+                    self.incluir_valores_payload_envia_caixa(row, historico, 'DEB TARIFA', 23211, self.combo_selecionado.get(), df_cc, cdempresa, self.entry_empresa.get(), 'GASTOS')
+                elif isinstance(historico, str) and 'MENSALIDADE CESTA SERVICO'.lower() in historico.lower():
+                    self.incluir_valores_payload_envia_caixa(row, historico, 'MENSALIDADE CESTA SERVICO', 23211, self.combo_selecionado.get(), df_cc, cdempresa, self.entry_empresa.get(), 'GASTOS')
+                elif isinstance(historico, str) and 'COB BX 063'.lower() in historico.lower():
+                    self.incluir_valores_payload_envia_caixa(row, historico, 'COB BX 063', 23220, self.combo_selecionado.get(), df_cc, cdempresa, self.entry_empresa.get(), 'COMERCIAL')
+                elif isinstance(historico, str) and 'COB ALT055'.lower() in historico.lower():
+                    self.incluir_valores_payload_envia_caixa(row, historico, 'COB ALT055', 23220, self.combo_selecionado.get(), df_cc, cdempresa, self.entry_empresa.get(), 'COMERCIAL')
 
-            self.incluir_valores_payload_envia(row, historico, 'COB BX 063', 23220, self.combo_selecionado.get(), df_cc, cdempresa, self.entry_empresa.get(), 'COMERCIAL')
-                              
-            self.incluir_valores_payload_envia(row, historico, 'COB ALT055', 23220, self.combo_selecionado.get(), df_cc, cdempresa, self.entry_empresa.get(), 'COMERCIAL')
+                # self.incluir_valores_payload_envia(row, historico, 'MENSALIDADE', 23211, self.combo_selecionado.get(), df_cc, cdempresa, self.entry_empresa.get(), 'GASTOS')
+
+                # self.incluir_valores_payload_envia(row, historico, 'COB BX 063', 23220, self.combo_selecionado.get(), df_cc, cdempresa, self.entry_empresa.get(), 'COMERCIAL')
+                                
+                # self.incluir_valores_payload_envia(row, historico, 'COB ALT055', 23220, self.combo_selecionado.get(), df_cc, cdempresa, self.entry_empresa.get(), 'COMERCIAL')
+
+        if sienge_api.flagscaixasantander == 'santander':
+            print ("santander \n", df)
+            for index, row in df.iterrows():
+                historico = row['Histórico']
+                print(historico)
+                if isinstance(historico, str) and 'TAR PIX'.lower() in historico.lower():
+                    self.incluir_valores_payload_envia_santander(row, historico, 'TAR PIX', 23211, self.combo_selecionado.get(), df_cc, cdempresa, self.entry_empresa.get(), 'GASTOS')
+
+                elif isinstance(historico, str) and 'TAR EMISSAO'.lower() in historico.lower():
+                    self.incluir_valores_payload_envia_santander(row, historico, 'TAR EMISSAO', 23211, self.combo_selecionado.get(), df_cc, cdempresa, self.entry_empresa.get(), 'GASTOS')
 
 
-#23213
+                elif isinstance(historico, str) and 'TARIFA MANUTENCAO'.lower() in historico.lower():
+                    self.incluir_valores_payload_envia_santander(row, historico, 'TARIFA MANUTENCAO', 23211, self.combo_selecionado.get(), df_cc, cdempresa, self.entry_empresa.get(), 'GASTOS')
+
+
+                elif isinstance(historico, str) and 'SEGURO CHEQUE'.lower() in historico.lower():
+                    self.incluir_valores_payload_envia_santander(row, historico, 'SEGURO CHEQUE', 23211, self.combo_selecionado.get(), df_cc, cdempresa, self.entry_empresa.get(), 'GASTOS')
+
+                elif isinstance(historico, str) and 'JUROS SALDO'.lower() in historico.lower():
+                    self.incluir_valores_payload_envia_santander(row, historico, 'JUROS SALDO', 23211, self.combo_selecionado.get(), df_cc, cdempresa, self.entry_empresa.get(), 'GASTOS')
+
+                elif isinstance(historico, str) and 'IOF IMPOSTO'.lower() in historico.lower():
+                    self.incluir_valores_payload_envia_santander(row, historico, 'IOF IMPOSTO', 23213, self.combo_selecionado.get(), df_cc, cdempresa, self.entry_empresa.get(), 'GASTOS')
+
+                elif isinstance(historico, str) and 'IOF ADICIONAL'.lower() in historico.lower():
+                    self.incluir_valores_payload_envia_santander(row, historico, 'IOF ADICIONAL', 23213, self.combo_selecionado.get(), df_cc, cdempresa, self.entry_empresa.get(), 'GASTOS')
+
+
+
+
+
+
+#23213      
 
 
 
