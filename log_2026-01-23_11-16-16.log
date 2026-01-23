@@ -1,0 +1,6 @@
+23/01/2026 11:16:16 - INFO - Aplicação iniciada
+23/01/2026 11:16:32 - INFO - ====== WebDriver manager ======
+23/01/2026 11:16:34 - INFO - Get LATEST chromedriver version for google-chrome
+23/01/2026 11:16:34 - INFO - Get LATEST chromedriver version for google-chrome
+23/01/2026 11:16:34 - INFO - Driver [C:\Users\flavio.nikkuni\.wdm\drivers\chromedriver\win64\143.0.7499.192\chromedriver-win32/chromedriver.exe] found in cache
+23/01/2026 11:18:40 - INFO - banco = santander, conta = 0000000103, descricao = APLICACAO CONTAMAX                                          , valor = 102125.89, data_lanc = 23/01/2026, empresa_destino = 15, conta_destino = 0000000155, nudoc = 23012026, empresa_cod_int = 15, empresa = 14 SUCCESS

@@ -1,0 +1,12 @@
+23/01/2026 14:02:21 - INFO - Aplicação iniciada
+23/01/2026 14:11:06 - INFO - ====== WebDriver manager ======
+23/01/2026 14:11:08 - INFO - Get LATEST chromedriver version for google-chrome
+23/01/2026 14:11:09 - INFO - Get LATEST chromedriver version for google-chrome
+23/01/2026 14:11:09 - INFO - Driver [C:\Users\flavio.nikkuni\.wdm\drivers\chromedriver\win64\143.0.7499.192\chromedriver-win32/chromedriver.exe] found in cache
+23/01/2026 14:12:07 - INFO - banco = caixa, conta = 182-2, descricao = DEB TARIFA, valor = 15, data_lanc = 20/01/2026, planofin = 23211, centrocusto_cod_int = 593, centrocusto = 563, nudoc = 20012026, empresa_cod_int = 2, empresa = 2 SUCCESS
+23/01/2026 14:12:08 - INFO - banco = caixa, conta = 182-2, descricao = DEB TARIFA, valor = 5, data_lanc = 20/01/2026, planofin = 23211, centrocusto_cod_int = 593, centrocusto = 563, nudoc = 20012026, empresa_cod_int = 2, empresa = 2 SUCCESS
+23/01/2026 14:13:40 - INFO - banco = santander, conta = 0013007159, descricao = RESGATE CONTAMAX AUTOMATICO                                 , valor = 32326.17, data_lanc = 20/01/2026, empresa_destino = 17, conta_destino = 13007159-4, nudoc = 20012026, empresa_cod_int = 17, empresa = 16 SUCCESS
+23/01/2026 14:13:41 - INFO - banco = santander, conta = 13007159-4, descricao = TAR EMISSAO TED CIP PGTO FORNEC                             , valor = 36.02, data_lanc = 21/01/2026, planofin = 23211, centrocusto_cod_int = 250, centrocusto = 234, nudoc = 21012026, empresa_cod_int = 17, empresa = 16 SUCCESS
+23/01/2026 14:13:42 - INFO - banco = santander, conta = 0013007159, descricao = RESGATE CONTAMAX AUTOMATICO                                 , valor = 85172.94, data_lanc = 21/01/2026, empresa_destino = 17, conta_destino = 13007159-4, nudoc = 21012026, empresa_cod_int = 17, empresa = 16 SUCCESS
+23/01/2026 14:13:43 - INFO - banco = santander, conta = 13007159-4, descricao = TAR PIX PGTO FORNEC - OUTRA INST                            , valor = 1.5, data_lanc = 22/01/2026, planofin = 23211, centrocusto_cod_int = 250, centrocusto = 234, nudoc = 22012026, empresa_cod_int = 17, empresa = 16 SUCCESS
+23/01/2026 14:13:44 - INFO - banco = santander, conta = 13007159-4, descricao = APLICACAO CONTAMAX                                          , valor = 359.19, data_lanc = 22/01/2026, empresa_destino = 17, conta_destino = 0013007159, nudoc = 22012026, empresa_cod_int = 17, empresa = 16 SUCCESS

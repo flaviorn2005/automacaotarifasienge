@@ -1,0 +1,1970 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<meta http-equiv="X-UA-Compatible" content="IE=8" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+		<meta http-equiv="expires" content="mon, 06 Jan 1990 00:00:01 GMT">
+		<meta HTTP-EQUIV="Cache-Control" content="no-store, must-revalidate">
+		<meta HTTP-EQUIV="Pragma" content="no-cache">
+		<base href="https://habrasconstrutora.sienge.com.br:443/sienge/"/>
+
+		<link rel="stylesheet" type="text/css" href="/sienge/css/elastic/elastic.css?9.0.-7" />
+		<link rel="stylesheet" type="text/css" href="/sienge/css/ui/base.css?9.0.-7" />
+		<link rel="stylesheet" type="text/css" href="/sienge/css/ui/base/ui.all.css?9.0.-7" />
+		<link rel="stylesheet" type="text/css" href="/sienge/skins/softblue/softblue.css?9.0.-7" id="skin"/>
+		<link rel="stylesheet" type="text/css" href="/sienge/css/spwConcatenado.css?9.0.-7"/>
+		<link rel="stylesheet" type="text/css" href="/sienge/tema/sienge/css/tema.css?9.0.-7"/>
+		<link rel="stylesheet" type="text/css" href="/sienge/tema/sienge/css/html.css?9.0.-7">
+		<link rel="stylesheet" type="text/css" href="/sienge/tema/sienge/css/sieStyles.css?9.0.-7"/>
+
+		<!-- estilos SIENGE -->
+		<link rel="stylesheet" type="text/css" href="/sienge/css/sieSpwSobrescrito.css?9.0.-7"/>
+		<link rel="stylesheet" type="text/css" href="/sienge/css/sieMain.css?9.0.-7"/>
+		<link rel="stylesheet" type="text/css" href="/sienge/css/gridFormManual.css?9.0.-7"/>
+		<link rel="stylesheet" type="text/css" href="/sienge/css/jquery.alerts.css"/>
+
+		<script language="javascript" type="text/JavaScript" src="/sienge/js/jQuery/jquery-1.4.2.js?9.0.-7"></script>
+		<script language="javascript" type="text/JavaScript" src="/sienge/js/jQuery/jquery.string.1.0.js?9.0.-7"></script>
+		<script language="javascript" type="text/JavaScript" src="/sienge/js/jQuery/jquery.utilitarios.0.1.js?9.0.-7"></script>
+		<script language="javascript" type="text/JavaScript" src="/sienge/js/jQuery/jquery-ui-1.7.2.js?9.0.-7"></script>
+		<script language="javascript" type="text/JavaScript" src="/sienge/js/jQuery/jquery.alerts.js?9.0.-7"></script>
+		<script language="javascript" type="text/JavaScript" src="/sienge/js/jQuery/plugin/jquery.center.js?9.0.-7"></script>
+		<script language="javascript" type="text/JavaScript" src="/sienge/js/jQuery/plugin/jquery.timer.js?9.0.-7"></script>
+	    <script language="javascript" type="text/JavaScript" src="/sienge/js/prototype.js?9.0.-7"></script>
+
+		<script type="text/javascript">var localeJS = "pt_BR";</script>
+<script type="text/javascript" src="/sienge/js/spwResourceMsg.js"></script> 
+<script type="text/javascript" src="/sienge/js/spwResourceMap_pt.js"></script>
+
+		<script language="javascript" type="text/JavaScript" src="js/masks.js?9.0.-7"></script>
+		<script language="javascript" type="text/JavaScript" src="js/main.js?9.0.-7"></script>
+		<script language="javascript" type="text/JavaScript" src="js/showLayer.js?9.0.-7"></script>
+		<script language="javascript" type="text/JavaScript" src="js/hiddenLayer.js?9.0.-7"></script>
+		<script language="javascript" type="text/JavaScript" src="/sienge/js/spwConcatenado.js?9.0.-7"></script>
+		<script language="javascript" type="text/JavaScript" src="/sienge/js/date.js?9.0.-7"></script>
+		<script language="javascript" type='text/javascript' src='/sienge/dwr/util.js?9.0.-7'></script>
+		<script language="javascript" type="text/JavaScript" src="/sienge/js/manhattanConcatenado.js?9.0.-7"></script>
+		<script type="text/javascript" src="/sienge/js/elastic/elastic.js?9.0.-7"></script>
+
+		<!-- scripts SIENGE -->
+		<script language="javascript" type="text/JavaScript" src="js/siePlanoFin.js?9.0.-7"></script>
+		<script language="javascript" type="text/JavaScript" src="js/sieDateUtils.js?9.0.-7"></script>
+		<script language="javascript" type="text/JavaScript" src="js/sieTextUtils.js?9.0.-7"></script>
+		<script language="javascript" type="text/JavaScript" src="js/sieNumberUtils.js?9.0.-7"></script>
+		<script language="javascript" type="text/JavaScript" src="js/sieCalcUtils.js?9.0.-7"></script>
+		<script language="javascript" type="text/JavaScript" src="js/sieGridUtils.js?9.0.-7"></script>
+		<script language="javascript" type="text/JavaScript" src="js/sieMain.js?9.0.-7"></script>
+		<script language="javascript" type="text/JavaScript" src="js/sieSpwSobreescrito.js?9.0.-7"></script>
+		<script language="javascript" type="text/JavaScript" src="js/sieAssinaturas.js?9.0.-7"></script>
+		<script language="javascript" type="text/JavaScript" src="js/scoFuncoes.js?9.0.-7"></script>
+		<script language="javascript" type="text/JavaScript" src="js/onDOMReady.js?9.0.-7"></script>
+		<script language="javascript" type="text/JavaScript" src="js/localizadorRegistrosNaGrid.js?9.0.-7"></script>
+		<script language="javascript" type="text/JavaScript" src="js/sieBIRT.js?9.0.-7"></script>
+		<script language="javascript" type="text/JavaScript" src="js/sie/barraProgresso.js?9.0.-7"></script>
+		<script language="javascript" type='text/javascript' src='js/mixpanel.js'></script>
+		<script language="javascript" type="text/JavaScript" src="js/inputSelectMultiplaSelecaoReference.js?9.0.-7"></script>
+		<script language="javascript" type="text/JavaScript" src="js/aprimorarTextAreaComLlm.js?9.0.-7"></script>
+
+		
+		
+		
+		
+		<link rel="icon" type="image/png" href="imagens/base/sienge.png">
+		
+
+
+		
+		
+		<link rel="stylesheet" href="/sienge/sienge8/src/css/skin/skin-blue.css?9.0.-7" id="themeColor">
+		<link rel="stylesheet" href="/sienge/sienge8/src/css/skin/skin-contrast-3.css?9.0.-7" id="themeContrast">
+		<link rel="stylesheet" type="text/css" href="/sienge/sienge8/src/css/sienge8.css?9.0.-7"/>
+
+
+
+<script type='text/javascript' src='/sienge/dwr/engine.js'></script>
+<script type='text/javascript' src='/sienge/dwr/interface/DwrCad.js'></script>
+<script type='text/javascript' src='/sienge/dwr/interface/DwrCrc.js'></script>
+<script type='text/javascript' src='/sienge/dwr/interface/DwrCxa.js'></script>
+<script type='text/javascript' src='/sienge/dwr/interface/DwrCtb.js'></script>
+
+<html>
+	<head>
+		<meta http-equiv="Content-Type"
+			content="text/html; charset=windows-1252">
+		<title></title>
+	</head>
+	
+  <body class="fundo" onload="carregaDados();desabilitaInputsSelec();setMascaraForReferencia();DWRUtil.useLoadingMessage();onLoad();">
+  		<script type="text/javascript">
+	jQuery('html').click(function(){
+			var valorInput = jQuery('#buscar', top.document).val();
+			jQuery('#q', top.document).val(valorInput);
+			
+			if(jQuery.browser.msie){
+				jQuery('#resultados', top.document).hide();
+				jQuery('#menuacoes', top.document).hide();
+			}else{
+				jQuery('#resultados', top.document).slideUp();
+				jQuery('#menuacoes', top.document).slideUp();
+			}
+		});	
+</script>
+
+<div id="holderConteudo1"><div id="holderConteudo2">
+
+		<div class="fundoSuperior"><span class="icoTitSuperior">&nbsp;</span>Cadastro de Movimentações </div>
+		<br>
+		
+			<table cellpadding="0" cellspacing="0" class="menuContexto">
+    <tr>
+        <td nowrap><a href="CXA/listMovimento.do?session=true" onclick="BENV_exibeProcessando(); if (this.getAttribute('alreadyProcessed')) {event.preventDefault()}; this.setAttribute('alreadyProcessed', true);">Movimentações </a></td>
+        <td width="5" align="center"><img src="/sienge/tema/sienge/imagens/separador.gif" width="17" height="13"></td>
+    </tr>
+</table>
+<table cellpadding="0" cellspacing="0" class="menuContexto">
+    <tr>
+        <td nowrap><b>Cadastro</b></td>
+<td width="40">&nbsp;</td>
+    </tr>
+</table>
+<div style="clear:both"></div>
+
+		
+		
+		<br/>
+		
+			
+		    
+		    	
+					
+						<!-- BEGIN MESSAGE -->
+<div class="spwAlertaAviso">
+<img src="imagens/base/ico32_spwAlerta.png" ><span>Informação</span>           <p>Período contábil bloqueado. Informações contábeis não podem ser alteradas.<br/><a href="/sienge/8/index.html#/contabilidade/apoio/bloqueio-data-contabil/solicitar-abertura-contabil/15/flNotasFiscaisAvulsas?cdOrigemFato=&dtContabil=&dtEmissao=/" target="_blank">Solicitar permissão</a></p>
+<img src="imagens/base/botFechar.png" name="fecharAlertas" class="spwAlertaFechar"/>
+</div>
+<script>
+var fecharDivs = function(){
+   jQuery(this).parents('div:first').slideUp('slow'); 
+};
+jQuery('[name=fecharAlertas]').click(fecharDivs);
+</script>
+<!-- END MESSAGE -->
+
+					
+					
+				
+		    
+		
+		<br>
+
+		<form name="movCxaBcoForm" method="post" action="/sienge/CXA/saveMovimento.do?origem=insert" autocomplete="off" onsubmit="return applySubmit(this, eval('function spwSubmit(t, e){decodificaInputMulSelOnSubmit();if (!IS_enableSubmit) return false; return validaConsulta(t)} spwSubmit(this, event);'));">
+		<input type="hidden" name="entity.cdOrigem" value="BC" id="entity.cdOrigem">
+		<input type="hidden" name="bloqueiaBtAdicionarApropFinanc" value="" id="bloqueiaBtAdicionarApropFinanc">
+		
+		
+		<table border="0" width="100%">
+			<!-- EMPRESA -->
+			<tr>
+				<td width="150" align="right">
+					<font class="label">Empresa*</font><b>:</b>
+				</td>
+				<td colspan="4" width="*">
+						
+							
+							
+						<script>
+
+var empresaDBNomeCamposArray = new Array();
+ empresaDBNomeCamposArray[0] = 'entity.empresa.cdEmpresaView';
+ empresaDBNomeCamposArray[1] = 'entity.empresa.nmEmpresa';
+ empresaDBNomeCamposArray[2] = 'entity.empresa.empresaPK.cdEmpresa';
+ empresaDBNomeCamposArray[3] = 'entity.empresa.nuCNPJ';
+ var entity_contaCorrente_empresa_cdEmpresaViewNomeCamposArray = empresaDBNomeCamposArray;
+ var entity_contaCorrente_empresa_nmEmpresaNomeCamposArray = empresaDBNomeCamposArray;</script>
+
+<table class="spwInputSelect" width="100%" border="0" cellspacing="0" cellpadding="0" id="empresaDB" idPai="null" filtroPai="null" url="spjGenericSearch.do?spwProxySearchURL=%2FsearchEmpresaAut.jsp&moduleName=%2FCAD" input-select="empresaAut" property="null" name="entity.contaCorrente.empresa.cdEmpresaView" title="Consulta de Empresas" ctxPath="/sienge" multiplaSelecao="false"  useAction="false" bindings=""  entityPKClass="empresaPK" idIframe="" altura="300" largura="500" useModulo="true" desabilitarSelecionados="false" carregaFilho="false" consultaSearchAoAbrir="true"><tbody>
+    <tr>
+							<td width="65">
+            <input type="text" name="entity.contaCorrente.empresa.cdEmpresaView" size="65" id="entity.contaCorrente.empresa.cdEmpresaView" value="" formatType="NUMBER" formato="4" obrigatorio="true" rotulo="Empresa" allowZero="true" desformataOnSubmit="false" onkeypress="CN_KPS(this, event);" onblur="CN_BLR(this);" onkeydown="CN_KDN(this, event);" onmousemove="CN_MMOV(this, event);" onmouseout="CN_MOUT(this, event);" onmouseover="CN_MOV(this, event);" onfocus="CN_OFC(this, event);" onchange="IS_request('empresaAut','/AjaxServlet.ajax', 'empresaDB', 'entity.contaCorrente.empresa.cdEmpresaView', this.value,'/sienge','spjGenericSearch.do?spwProxySearchURL=%2FsearchEmpresaAut.jsp&moduleName=%2FCAD', 'null', 'Consulta de Empresas','300','500', '', 'false', event, 'InputSelectAutoComplete', '','false'); limpaInputContaCorrente()" style="width:100%" input-select="empresaDB" idIframe=""></td>
+							<td >
+            <input type="text" name="entity.contaCorrente.empresa.nmEmpresa" id="entity.contaCorrente.empresa.nmEmpresa" value="" formatType="TEXT" obrigatorio="true" rotulo="Empresa" onkeypress="CT_KPS(this, event);" onblur="CT_BLR(this);" onkeydown="CT_KDN(this, event);" onmousemove="CT_MMOV(this, event);" onmouseout="CT_MOUT(this, event);" onmouseover="CT_MOV(this, event);" onfocus="C_OFC(this, event);" onchange="IS_request('empresaAut','/AjaxServlet.ajax', 'empresaDB', 'entity.contaCorrente.empresa.nmEmpresa', this.value,'/sienge','spjGenericSearch.do?spwProxySearchURL=%2FsearchEmpresaAut.jsp&moduleName=%2FCAD', 'null', 'Consulta de Empresas','300','500', '', 'false', event, 'InputSelectAutoComplete', '','false'); limpaInputContaCorrente()" style="width:100%" input-select="empresaDB" idIframe=""></td>
+						
+        <td width="20" align="center"><img src="/sienge/imagens/base/botProcurar.png" width="16" height="17" border="0" title="Abre a consulta" onmouseover="IH_mOver(this)" onmouseout="IH_mOut(this)" onclick="IS_request('empresaAut','/AjaxServlet.ajax', 'empresaDB', 'entity.contaCorrente.empresa.cdEmpresaView','','/sienge','spjGenericSearch.do?spwProxySearchURL=%2FsearchEmpresaAut.jsp&moduleName=%2FCAD', 'null', 'Consulta de Empresas','300','500', '', 'true', event, 'InputSelectSearchGrid','','false')" ><img src="/sienge/imagens/base/botProcurar-d.png" width="16" height="17" border="0" style="display:none" >
+        </td>
+    </tr>
+</tbody>
+</table>
+<script>
+
+</script>
+
+						<input type="hidden" name="entity.cdEmpresa" value="15" id="entity.cdEmpresa">
+				</td>
+				<td></td>
+			</tr>
+			<!-- CONTA CORRENTE -->
+			<tr>
+				<td width="150" align="right">
+					<font class="label">Conta corrente*</font><b>:</b>
+				</td>
+				<td colspan="4" width="*">
+					
+						
+						
+					<script>
+
+var contaCorrenteCompletoNomeCamposArray = new Array();
+ contaCorrenteCompletoNomeCamposArray[0] = 'entity.contaCorrente.contaCorrentePK.cdEmpresa';
+ contaCorrenteCompletoNomeCamposArray[1] = 'entity.contaCorrente.contaCorrentePK.nuConta';
+ contaCorrenteCompletoNomeCamposArray[2] = 'entity.contaCorrente.nmConta';
+ contaCorrenteCompletoNomeCamposArray[3] = 'entity.contaCorrente.empresa.cdEmpresaView';
+ contaCorrenteCompletoNomeCamposArray[4] = 'entity.contaCorrente.banco.nmBanco';
+ contaCorrenteCompletoNomeCamposArray[5] = 'entity.contaCorrente.cdAgencia';
+ contaCorrenteCompletoNomeCamposArray[6] = 'entity.contaCorrente.nmAgencia';
+ contaCorrenteCompletoNomeCamposArray[7] = 'entity.nuSeqNossoNumero';
+ contaCorrenteCompletoNomeCamposArray[8] = 'entity.contaCorrente.flTipoContaStr';
+ contaCorrenteCompletoNomeCamposArray[9] = 'entity.contaCorrente.flTipoConta';
+ contaCorrenteCompletoNomeCamposArray[10] = 'entity.contaCorrente.cdBanco';
+ contaCorrenteCompletoNomeCamposArray[11] = 'entity.nuRemessaCob';
+ contaCorrenteCompletoNomeCamposArray[12] = 'entity.contaCorrente.flMsgBloqueto';
+ contaCorrenteCompletoNomeCamposArray[13] = 'entity.contaCorrente.flMsgRemessa';
+ contaCorrenteCompletoNomeCamposArray[14] = 'entity.cdBancoLayCobEsc';
+ contaCorrenteCompletoNomeCamposArray[15] = 'entity.nuLayoutCobEsc';
+ contaCorrenteCompletoNomeCamposArray[16] = 'entity.nmPathCobranca';
+ contaCorrenteCompletoNomeCamposArray[17] = 'entity.contaCorrente.deObservacao';
+ contaCorrenteCompletoNomeCamposArray[18] = 'entity.contaCorrente.nuLayoutPagEsc';
+ contaCorrenteCompletoNomeCamposArray[19] = 'entity.contaCorrente.cdMensagemRemessa';
+ contaCorrenteCompletoNomeCamposArray[20] = 'entity.contaCorrente.cdMensagemBoleto';
+ contaCorrenteCompletoNomeCamposArray[21] = 'entity.contaCorrente.nuContaNuAgenciaForExportacao';
+ contaCorrenteCompletoNomeCamposArray[22] = 'entity.contaCorrente.nmArquivoRemessa';
+ contaCorrenteCompletoNomeCamposArray[23] = 'entity.contaCorrente.cdLayoutCobranca';
+ contaCorrenteCompletoNomeCamposArray[24] = 'entity.contaCorrente.uuidBoleto';
+ contaCorrenteCompletoNomeCamposArray[25] = 'entity.contaCorrente.uuidCarne';
+ contaCorrenteCompletoNomeCamposArray[26] = 'entity.contaCorrente.uuidLayout';
+ contaCorrenteCompletoNomeCamposArray[27] = 'entity.contaCorrente.flUtilizaInfTitulo';
+ contaCorrenteCompletoNomeCamposArray[28] = 'entity.contaCorrente.flSiengeCapital';
+ var entity_nuContaNomeCamposArray = contaCorrenteCompletoNomeCamposArray;
+ var entity_contaCorrente_nmContaNomeCamposArray = contaCorrenteCompletoNomeCamposArray;</script>
+
+<table class="spwInputSelect" width="100%" border="0" cellspacing="0" cellpadding="0" id="contaCorrenteCompleto" idPai="empresaDB" filtroPai="entity.cdEmpresa" url="spjGenericSearch.do?spwProxySearchURL=%2FsearchContaCorrenteCompleto.jsp&moduleName=%2FCAD" input-select="contaCorrenteAutorizadas" property="null" name="entity.nuConta" title="Consulta de Contas Correntes" ctxPath="/sienge" multiplaSelecao="false"  useAction="false" bindings=""  entityPKClass="contacorrentePK" idIframe="" altura="300" largura="580" useModulo="true" desabilitarSelecionados="false" carregaFilho="false" consultaSearchAoAbrir="true"><tbody>
+    <tr>
+						<td width="130">
+            <input type="text" name="entity.nuConta" maxlength="10" size="130" id="entity.nuConta" value="0000000103" formatType="TEXT" obrigatorio="true" rotulo="Conta corrente" onkeypress="CT_KPS(this, event);" onblur="CT_BLR(this);" onkeydown="CT_KDN(this, event);" onmousemove="CT_MMOV(this, event);" onmouseout="CT_MOUT(this, event);" onmouseover="CT_MOV(this, event);" onfocus="C_OFC(this, event);" onchange="IS_request('contaCorrenteAutorizadas','/AjaxServlet.ajax', 'contaCorrenteCompleto', 'entity.nuConta', this.value,'/sienge','spjGenericSearch.do?spwProxySearchURL=%2FsearchContaCorrenteCompleto.jsp&moduleName=%2FCAD', 'null', 'Consulta de Contas Correntes','300','580', '', 'false', event, 'InputSelectAutoComplete', '','false'); " style="width:100%" input-select="contaCorrenteCompleto" idIframe=""></td>
+						<td width="*">
+            <input type="text" name="entity.contaCorrente.nmConta" size="*" id="entity.contaCorrente.nmConta" value="" formatType="TEXT" obrigatorio="true" rotulo="Conta corrente" onkeypress="CT_KPS(this, event);" onblur="CT_BLR(this);" onkeydown="CT_KDN(this, event);" onmousemove="CT_MMOV(this, event);" onmouseout="CT_MOUT(this, event);" onmouseover="CT_MOV(this, event);" onfocus="C_OFC(this, event);" onchange="IS_request('contaCorrenteAutorizadas','/AjaxServlet.ajax', 'contaCorrenteCompleto', 'entity.contaCorrente.nmConta', this.value,'/sienge','spjGenericSearch.do?spwProxySearchURL=%2FsearchContaCorrenteCompleto.jsp&moduleName=%2FCAD', 'null', 'Consulta de Contas Correntes','300','580', '', 'false', event, 'InputSelectAutoComplete', '','false'); " style="width:100%" input-select="contaCorrenteCompleto" idIframe=""></td>
+					
+        <td width="20" align="center"><img src="/sienge/imagens/base/botProcurar.png" width="16" height="17" border="0" title="Abre a consulta" onmouseover="IH_mOver(this)" onmouseout="IH_mOut(this)" onclick="IS_request('contaCorrenteAutorizadas','/AjaxServlet.ajax', 'contaCorrenteCompleto', 'entity.nuConta','','/sienge','spjGenericSearch.do?spwProxySearchURL=%2FsearchContaCorrenteCompleto.jsp&moduleName=%2FCAD', 'null', 'Consulta de Contas Correntes','300','580', '', 'true', event, 'InputSelectSearchGrid','','false')" ><img src="/sienge/imagens/base/botProcurar-d.png" width="16" height="17" border="0" style="display:none" >
+        </td>
+    </tr>
+</tbody>
+</table>
+<script>
+IS_registraFilho('empresaDB', 'contaCorrenteCompleto');
+</script>
+
+					<input type="hidden" name="entity.contaCorrente.cdBanco" value="" id="entity.contaCorrente.cdBanco">
+					<input type="hidden" name="entity.contaCorrente.flTipoConta" value="" id="entity.contaCorrente.flTipoConta">
+					<input type="hidden" name="entity.contaCorrente.flTipoContaStr" value="" id="entity.contaCorrente.flTipoContaStr">
+					<input type="hidden" name="entity.contaCorrente.nmAgencia" value="" id="entity.contaCorrente.nmAgencia">
+					<input type="hidden" name="entity.contaCorrente.banco.nmBanco" value="" id="entity.contaCorrente.banco.nmBanco">
+				</td>
+				<td width="100" />
+			</tr>
+			<!-- Data -->
+			<tr>
+				<td width="150" align="right">
+					<font class="label">Data*</font><b>:</b>
+				</td>
+				<td width="*">
+					
+<table border="0" cellspacing="0" cellpadding="0" class="tableCalendario">
+	<tr>
+		<td>
+			<input type="text" name="entity.dtMovimento" size="9" value="08/12/2025" formatType="DATE" locale="pt_BR" obrigatorio="true" rotulo="Data" onkeypress="CD_KPS(this, event);" onblur="CD_BLR(this);" onkeydown="CD_KDN(this, event);" onmousemove="CD_MMOV(this, event);" onmouseout="CD_MOUT(this, event);" onmouseover="CD_MOV(this, event);" onfocus="CD_OFC(this, event);" id="entity.dtMovimento">
+		</td>
+		<td>
+			<img onclick="spPopCal._popUpCalendar(this,$('entity.dtMovimento'),'dd/MM/yyyy', '/sienge/imagens/')" onmouseover="IH_mOver(this)" onmouseout="IH_mOut(this)" width="16" height="16" style="vertical-align: bottom;" id="entity.dtMovimento_tpAgendamentoImg " src="/sienge/imagens/base/spwCalendarIcon.png"/>
+		</td>
+	</tr>
+</table>
+
+				</td>
+				<td width="*">
+					<div id="divCkConciliacao" style="display:none">
+						<input type="checkbox" name="entity.flConciliacao" value="S" disabled="disabled" id="entity.flConciliacao"><font class="label">Conciliado</font>
+					</div>
+				</td>
+				<td width="*" align="right">
+					<div id="divTxConciliacao" style="display:none">
+						<font class="label">Data conciliação</font><b>:</b>
+					</div>
+				</td>
+				<td width="*">
+					<div id="divDtConciliacao" style="display:none">
+						<input type="text" name="entity.dtConciliacaoStr" size="9" value="" formatType="DATE" locale="pt_BR" onkeypress="CD_KPS(this, event);" onblur="CD_BLR(this);" onkeydown="CD_KDN(this, event);" onmousemove="CD_MMOV(this, event);" onmouseout="CD_MOUT(this, event);" onmouseover="CD_MOV(this, event);" onfocus="CD_OFC(this, event);" id="entity.dtConciliacaoStr">
+					</div>
+				</td>
+				<td width="100" />
+			</tr>
+			<!-- OPERAÇÃO -->
+			<tr>
+				<td width="150" align="right">
+					<font class="label">Operação*</font><b>:</b>
+				</td>
+				<td colspan="4" width="*">
+					
+						
+						
+					<script>
+
+var operacaoNomeCamposArray = new Array();
+ operacaoNomeCamposArray[0] = 'entity.operacaoPK.cdOperacao';
+ operacaoNomeCamposArray[1] = 'entity.deOperacao';
+ operacaoNomeCamposArray[2] = 'entity.cdHistoricoPadrao';
+ operacaoNomeCamposArray[3] = 'entity.histPadrao.deHistoricoPadrao';
+ operacaoNomeCamposArray[4] = 'entity.flApropriacao';
+ operacaoNomeCamposArray[5] = 'entity.tpOperacao';
+ operacaoNomeCamposArray[6] = 'entity.flUso';
+ var entity_cdOperacaoNomeCamposArray = operacaoNomeCamposArray;
+ var entity_operacao_deOperacaoNomeCamposArray = operacaoNomeCamposArray;</script>
+
+<table class="spwInputSelect" width="100%" border="0" cellspacing="0" cellpadding="0" id="operacao" idPai="null" filtroPai="null" url="spjGenericSearch.do?spwProxySearchURL=%2FsearchOperacao.jsp&moduleName=%2FCAD" input-select="operacao" property="null" name="entity.cdOperacao" title="Consulta de Operações" ctxPath="/sienge" multiplaSelecao="false"  useAction="false" bindings=""  entityPKClass="operacaoPK" idIframe="" altura="300" largura="500" useModulo="true" desabilitarSelecionados="false" carregaFilho="false" consultaSearchAoAbrir="true"><tbody>
+    <tr>
+						<td width="65">
+            <input type="text" name="entity.cdOperacao" size="65" id="entity.cdOperacao" value="4" formatType="NUMBER" formato="2" obrigatorio="true" rotulo="Operação" allowZero="true" desformataOnSubmit="false" onkeypress="CN_KPS(this, event);" onblur="CN_BLR(this);" onkeydown="CN_KDN(this, event);" onmousemove="CN_MMOV(this, event);" onmouseout="CN_MOUT(this, event);" onmouseover="CN_MOV(this, event);" onfocus="CN_OFC(this, event);" onchange="IS_request('operacao','/AjaxServlet.ajax', 'operacao', 'entity.cdOperacao', this.value,'/sienge','spjGenericSearch.do?spwProxySearchURL=%2FsearchOperacao.jsp&moduleName=%2FCAD', 'null', 'Consulta de Operações','300','500', '', 'false', event, 'InputSelectAutoComplete', '','false'); " style="width:100%" id="entity.cdOperacao" input-select="operacao" idIframe=""></td>
+						<td width="*">
+            <input type="text" name="entity.operacao.deOperacao" size="*" id="entity.operacao.deOperacao" value="" formatType="TEXT" onkeypress="CT_KPS(this, event);" onblur="CT_BLR(this);" onkeydown="CT_KDN(this, event);" onmousemove="CT_MMOV(this, event);" onmouseout="CT_MOUT(this, event);" onmouseover="CT_MOV(this, event);" onfocus="C_OFC(this, event);" onchange="IS_request('operacao','/AjaxServlet.ajax', 'operacao', 'entity.operacao.deOperacao', this.value,'/sienge','spjGenericSearch.do?spwProxySearchURL=%2FsearchOperacao.jsp&moduleName=%2FCAD', 'null', 'Consulta de Operações','300','500', '', 'false', event, 'InputSelectAutoComplete', '','false'); " style="width:100%" id="entity.operacao.deOperacao" input-select="operacao" idIframe=""></td>
+					
+        <td width="20" align="center"><img src="/sienge/imagens/base/botProcurar.png" width="16" height="17" border="0" title="Abre a consulta" onmouseover="IH_mOver(this)" onmouseout="IH_mOut(this)" onclick="IS_request('operacao','/AjaxServlet.ajax', 'operacao', 'entity.cdOperacao','','/sienge','spjGenericSearch.do?spwProxySearchURL=%2FsearchOperacao.jsp&moduleName=%2FCAD', 'null', 'Consulta de Operações','300','500', '', 'true', event, 'InputSelectSearchGrid','','false')" ><img src="/sienge/imagens/base/botProcurar-d.png" width="16" height="17" border="0" style="display:none" >
+        </td>
+    </tr>
+</tbody>
+</table>
+<script>
+
+</script>
+
+					<input type="hidden" name="entity.operacao.flApropriacao" value="N" id="entity.operacao.flApropriacao">
+					<input type="hidden" name="entity.operacao.tpOperacao" value="" id="entity.operacao.tpOperacao">
+					<input type="hidden" name="entity.operacao.flUso" value="" id="entity.operacao.flUso">
+				</td>
+				<td width="100" />
+			</tr>
+			<!-- HISTORICO -->
+			<tr>
+				<td width="150" align="right">
+					<font class="label">Histórico*</font><b>:</b>
+				</td>
+				<td colspan="4" width="*">
+					
+						
+						
+					<script>
+
+var histPadraoNomeCamposArray = new Array();
+ histPadraoNomeCamposArray[0] = 'entity.histPadraoPK.cdHistoricoPadrao';
+ histPadraoNomeCamposArray[1] = 'entity.deHistoricoPadrao';
+ var entity_cdHistoricoPadraoNomeCamposArray = histPadraoNomeCamposArray;
+ var entity_histPadrao_deHistoricoPadraoNomeCamposArray = histPadraoNomeCamposArray;</script>
+
+<table class="spwInputSelect" width="100%" border="0" cellspacing="0" cellpadding="0" id="histPadrao" idPai="null" filtroPai="null" url="CAD/searchHistPadrao.do" input-select="histPadrao" property="null" name="entity.cdHistoricoPadrao" title="Consulta de Históricos Padrões" ctxPath="/sienge" multiplaSelecao="false"  useAction="true" bindings=""  entityPKClass="histpadraoPK" idIframe="" altura="300" largura="500" useModulo="true" desabilitarSelecionados="false" carregaFilho="false" consultaSearchAoAbrir="true"><tbody>
+    <tr>
+						<td width="65">
+            <input type="text" name="entity.cdHistoricoPadrao" size="65" id="entity.cdHistoricoPadrao" value="16" formatType="NUMBER" formato="3" obrigatorio="true" rotulo="Histórico" allowZero="true" desformataOnSubmit="false" onkeypress="CN_KPS(this, event);" onblur="CN_BLR(this);" onkeydown="CN_KDN(this, event);" onmousemove="CN_MMOV(this, event);" onmouseout="CN_MOUT(this, event);" onmouseover="CN_MOV(this, event);" onfocus="CN_OFC(this, event);" onchange="IS_request('histPadrao','/AjaxServlet.ajax', 'histPadrao', 'entity.cdHistoricoPadrao', this.value,'/sienge','CAD/searchHistPadrao.do', 'null', 'Consulta de Históricos Padrões','300','500', '', 'false', event, 'InputSelectAutoComplete', '','false'); " style="width:100%" input-select="histPadrao" idIframe=""></td>
+						<td >
+            <input type="text" name="entity.histPadrao.deHistoricoPadrao" id="entity.histPadrao.deHistoricoPadrao" value="" formatType="TEXT" rotulo="Histórico" onkeypress="CT_KPS(this, event);" onblur="CT_BLR(this);" onkeydown="CT_KDN(this, event);" onmousemove="CT_MMOV(this, event);" onmouseout="CT_MOUT(this, event);" onmouseover="CT_MOV(this, event);" onfocus="C_OFC(this, event);" onchange="IS_request('histPadrao','/AjaxServlet.ajax', 'histPadrao', 'entity.histPadrao.deHistoricoPadrao', this.value,'/sienge','CAD/searchHistPadrao.do', 'null', 'Consulta de Históricos Padrões','300','500', '', 'false', event, 'InputSelectAutoComplete', '','false'); " style="width:100%" input-select="histPadrao" idIframe=""></td>
+					
+        <td width="20" align="center"><img src="/sienge/imagens/base/botProcurar.png" width="16" height="17" border="0" title="Abre a consulta" onmouseover="IH_mOver(this)" onmouseout="IH_mOut(this)" onclick="abrirConsultaPorLink(this,'CAD/searchHistPadrao.do',500,300,'Consulta de Históricos Padrões','histPadrao','false','histPadrao','','','false')" ><img src="/sienge/imagens/base/botProcurar-d.png" width="16" height="17" border="0" style="display:none" >
+        </td>
+    </tr>
+</tbody>
+</table>
+<script>
+
+</script>
+
+				</td>
+				<td width="100" />
+			</tr>
+			<!-- DOCUMENTO -->
+			<tr>
+				<td width="150" align="right">
+					<font class="label">Documento*</font><b>:</b>
+				</td>
+				<td colspan="2">
+					
+						
+						
+					<script>
+
+var documentoNomeCamposArray = new Array();
+ documentoNomeCamposArray[0] = 'entity.cdDocumento';
+ documentoNomeCamposArray[1] = 'entity.documento.nmDocumento';
+ documentoNomeCamposArray[2] = 'entity.documento.flFiscal';
+ documentoNomeCamposArray[3] = 'entity.cdModeloDoc';
+ var entity_cdDocumentoByOrigemNomeCamposArray = documentoNomeCamposArray;
+ var entity_documentoByOrigem_nmDocumentoNomeCamposArray = documentoNomeCamposArray;</script>
+
+<table class="spwInputSelect" width="100%" border="0" cellspacing="0" cellpadding="0" id="documento" idPai="null" filtroPai="null" url="spjGenericSearch.do?spwProxySearchURL=%2FsearchDocumentoAut.jsp&moduleName=%2FCAD" input-select="documentoAut" property="null" name="entity.cdDocumentoByOrigem" title="Consulta de Documentos" ctxPath="/sienge" multiplaSelecao="false"  useAction="false" bindings=""  entityPKClass="documentoPK" idIframe="" altura="300" largura="500" useModulo="true" desabilitarSelecionados="false" carregaFilho="false" consultaSearchAoAbrir="true"><tbody>
+    <tr>
+						<td width="65">
+            <input type="text" name="entity.cdDocumentoByOrigem" maxlength="4" size="65" id="entity.cdDocumentoByOrigem" value="AV" formatType="TEXT" obrigatorio="true" rotulo="Documento" onkeypress="CT_KPS(this, event);" onblur="CT_BLR(this);" onkeydown="CT_KDN(this, event);" onmousemove="CT_MMOV(this, event);" onmouseout="CT_MOUT(this, event);" onmouseover="CT_MOV(this, event);" onfocus="C_OFC(this, event);" onchange="IS_request('documentoAut','/AjaxServlet.ajax', 'documento', 'entity.cdDocumentoByOrigem', this.value,'/sienge','spjGenericSearch.do?spwProxySearchURL=%2FsearchDocumentoAut.jsp&moduleName=%2FCAD', 'false', 'Consulta de Documentos','300','500', '', 'false', event, 'InputSelectAutoComplete', '','false'); " style="width:100%" id="entity.cdDocumentoByOrigem" input-select="documento" idIframe=""></td>
+						<td >
+            <input type="text" name="entity.documentoByOrigem.nmDocumento" id="entity.documentoByOrigem.nmDocumento" value="" formatType="TEXT" onkeypress="CT_KPS(this, event);" onblur="CT_BLR(this);" onkeydown="CT_KDN(this, event);" onmousemove="CT_MMOV(this, event);" onmouseout="CT_MOUT(this, event);" onmouseover="CT_MOV(this, event);" onfocus="C_OFC(this, event);" onchange="IS_request('documentoAut','/AjaxServlet.ajax', 'documento', 'entity.documentoByOrigem.nmDocumento', this.value,'/sienge','spjGenericSearch.do?spwProxySearchURL=%2FsearchDocumentoAut.jsp&moduleName=%2FCAD', 'false', 'Consulta de Documentos','300','500', '', 'false', event, 'InputSelectAutoComplete', '','false'); " style="width:100%" input-select="documento" idIframe=""></td>
+					
+        <td width="20" align="center"><img src="/sienge/imagens/base/botProcurar.png" width="16" height="17" border="0" title="Abre a consulta" onmouseover="IH_mOver(this)" onmouseout="IH_mOut(this)" onclick="IS_request('documentoAut','/AjaxServlet.ajax', 'documento', 'entity.cdDocumentoByOrigem','','/sienge','spjGenericSearch.do?spwProxySearchURL=%2FsearchDocumentoAut.jsp&moduleName=%2FCAD', 'false', 'Consulta de Documentos','300','500', '', 'true', event, 'InputSelectSearchGrid','','false')" ><img src="/sienge/imagens/base/botProcurar-d.png" width="16" height="17" border="0" style="display:none" >
+        </td>
+    </tr>
+</tbody>
+</table>
+<script>
+
+</script>
+
+					<input type="hidden" name="entity.documentoByOrigem.flFiscal" value="N" id="entity.documentoByOrigem.flFiscal">
+				</td>
+				<td align="right">
+					<font class="label">Número do documento*</font><b>:</b>
+				</td>
+				<td align="left">
+					<input type="text" name="entity.nuDocumentoByOrigem" value="08122025" formatType="TEXT" formato="20" obrigatorio="true" rotulo="Número do documento" onkeypress="CT_KPS(this, event);" onblur="CT_BLR(this);" onkeydown="CT_KDN(this, event);" onmousemove="CT_MMOV(this, event);" onmouseout="CT_MOUT(this, event);" onmouseover="CT_MOV(this, event);" onfocus="C_OFC(this, event);" style="width: 100%;" id="entity.nuDocumentoByOrigem">
+				</td>
+				<td width="100" />
+			</tr>
+
+		</table>
+		
+     <div id="divOperacaoCtb">
+         <table width="100%" border="0">
+           <!-- ##############################
+                  OPERACAO CONTABIL CTB
+            ################################ -->
+            <tr>
+              <td align="right" width="150">
+                <div id="labelOperacaoCtb" style="display:none">
+                	<font class="label">Operação contábil</font><b>:</b>
+                </div>
+                <div id="labelOperacaoCtbObrigatorio" style="display:none">
+                	<font class="label">Operação contábil*</font><b>:</b>
+                </div>
+              </td>
+              <td width="*">
+                
+                    
+                    
+                <script>
+
+var operacaoCtbNomeCamposArray = new Array();
+ operacaoCtbNomeCamposArray[0] = 'entity.operacaoCtb.operacaoCtbPK.cdOperacaoCtb';
+ operacaoCtbNomeCamposArray[1] = 'entity.operacaoCtb.operacaoCtbPK.cdEmpresa';
+ operacaoCtbNomeCamposArray[2] = 'entity.operacaoCtb.deOperacaoCtb';
+ var entity_cdOperacaoCtbNomeCamposArray = operacaoCtbNomeCamposArray;
+ var entity_operacaoCtb_deOperacaoCtbNomeCamposArray = operacaoCtbNomeCamposArray;</script>
+
+<table class="spwInputSelect" width="100%" border="0" cellspacing="0" cellpadding="0" id="operacaoCtb" idPai="null" filtroPai="null" url="spjGenericSearch.do?spwProxySearchURL=%2FsearchOperacaoCtb.jsp&moduleName=%2FCTB" input-select="operacaoCtb" property="null" name="entity.cdOperacaoCtb" title="Consulta de Operações Contábeis" ctxPath="/sienge" multiplaSelecao="false"  useAction="false" bindings="&bind_entity.operacaoCtb.operacaoCtbPK.cdOperacaoCtb=entity.cdOperacaoCtb&bind_entity.operacaoCtb.deOperacaoCtb=entity.operacaoCtb.deOperacaoCtb"  entityPKClass="operacaoctbPK" idIframe="" altura="300" largura="500" useModulo="true" desabilitarSelecionados="false" carregaFilho="false" consultaSearchAoAbrir="true"><tbody>
+    <tr>
+                    <td width="65">
+            <input type="text" name="entity.cdOperacaoCtb" size="65" id="entity.cdOperacaoCtb" bindingReference="entity.operacaoCtb.operacaoCtbPK.cdOperacaoCtb" value="" formatType="NUMBER" formato="4" rotulo="Operação contábil" allowZero="true" desformataOnSubmit="false" onkeypress="CN_KPS(this, event);" onblur="CN_BLR(this);" onkeydown="CN_KDN(this, event);" onmousemove="CN_MMOV(this, event);" onmouseout="CN_MOUT(this, event);" onmouseover="CN_MOV(this, event);" onfocus="CN_OFC(this, event);" onchange="IS_request('operacaoCtb','/AjaxServlet.ajax', 'operacaoCtb', 'entity.cdOperacaoCtb', this.value,'/sienge','spjGenericSearch.do?spwProxySearchURL=%2FsearchOperacaoCtb.jsp&moduleName=%2FCTB', 'null', 'Consulta de Operações Contábeis','300','500', '&bind_entity.operacaoCtb.operacaoCtbPK.cdOperacaoCtb=entity.cdOperacaoCtb&bind_entity.operacaoCtb.deOperacaoCtb=entity.operacaoCtb.deOperacaoCtb', 'false', event, 'InputSelectAutoComplete', '','false'); " style="width:100%" input-select="operacaoCtb" idIframe=""></td>
+                    <td >
+            <input type="text" name="entity.operacaoCtb.deOperacaoCtb" id="entity.operacaoCtb.deOperacaoCtb" bindingReference="entity.operacaoCtb.deOperacaoCtb" value="" formatType="TEXT" rotulo="Operação contábil" onkeypress="CT_KPS(this, event);" onblur="CT_BLR(this);" onkeydown="CT_KDN(this, event);" onmousemove="CT_MMOV(this, event);" onmouseout="CT_MOUT(this, event);" onmouseover="CT_MOV(this, event);" onfocus="C_OFC(this, event);" onchange="IS_request('operacaoCtb','/AjaxServlet.ajax', 'operacaoCtb', 'entity.operacaoCtb.deOperacaoCtb', this.value,'/sienge','spjGenericSearch.do?spwProxySearchURL=%2FsearchOperacaoCtb.jsp&moduleName=%2FCTB', 'null', 'Consulta de Operações Contábeis','300','500', '&bind_entity.operacaoCtb.operacaoCtbPK.cdOperacaoCtb=entity.cdOperacaoCtb&bind_entity.operacaoCtb.deOperacaoCtb=entity.operacaoCtb.deOperacaoCtb', 'false', event, 'InputSelectAutoComplete', '','false'); " style="width:100%" input-select="operacaoCtb" idIframe=""></td>
+                
+        <td width="20" align="center"><img src="/sienge/imagens/base/botProcurar.png" width="16" height="17" border="0" title="Abre a consulta" onmouseover="IH_mOver(this)" onmouseout="IH_mOut(this)" onclick="IS_request('operacaoCtb','/AjaxServlet.ajax', 'operacaoCtb', 'entity.cdOperacaoCtb','','/sienge','spjGenericSearch.do?spwProxySearchURL=%2FsearchOperacaoCtb.jsp&moduleName=%2FCTB', 'null', 'Consulta de Operações Contábeis','300','500', '&bind_entity.operacaoCtb.operacaoCtbPK.cdOperacaoCtb=entity.cdOperacaoCtb&bind_entity.operacaoCtb.deOperacaoCtb=entity.operacaoCtb.deOperacaoCtb', 'true', event, 'InputSelectSearchGrid','','false')" ><img src="/sienge/imagens/base/botProcurar-d.png" width="16" height="17" border="0" style="display:none" >
+        </td>
+    </tr>
+</tbody>
+</table>
+<script>
+
+</script>
+
+                <input type="hidden" name="entity.operacaoCtb.cdSistemaCtb" value="2" id="entity.operacaoCtb.cdSistemaCtb">
+              </td>
+              <td width="100"/>
+            </tr>
+           </table>
+       </div>
+       
+       <input type="hidden" name="paramUsaRegraCtb" value="N" id="paramUsaRegraCtb">
+		
+		<table class="form">
+	
+			<tr>
+				<td id="tdComplemento">
+					<font class="label">Complemento</font><b>:</b>
+				</td>
+				<td>
+					<div class="spj-textarea-group" data-spj-textarea-enhance="true"><textarea name="entity.deComplHist" rows="3" formatType="TEXT" formato="500" rotulo="Complemento" onkeypress="CT_KPS(this, event);" onblur="CT_BLR(this);" onkeydown="CT_KDN(this, event);" onmousemove="CT_MMOV(this, event);" onmouseout="CT_MOUT(this, event);" onmouseover="CT_MOV(this, event);" onfocus="C_OFC(this, event);" style="width:100%" id="entity.deComplHist">APLICACAO CONTAMAX                                          </textarea><div class="spj-textarea-actions"><button type="button" class="spj-btn spj-btn--icon spj-enhance-btn" aria-label="Melhorar" onclick="aprimorarTexto(this);"><img src="/sienge/imagens/base/botaoIA.png"></button></div></div>
+				</td>
+				<td></td>
+			</tr>
+			<tr>
+				<td>
+					<font class="label">Valor*</font><b>:</b>
+				</td>
+				<td>
+					<input type="text" name="entity.vlMovimento" value="102.125,89" formatType="NUMBER" formato="$12.2" obrigatorio="true" rotulo="Valor" allowZero="true" desformataOnSubmit="false" onkeypress="CN_KPS(this, event);" onblur="CN_BLR(this);" onkeydown="CN_KDN(this, event);" onmousemove="CN_MMOV(this, event);" onmouseout="CN_MOUT(this, event);" onmouseover="CN_MOV(this, event);" onfocus="CN_OFC(this, event);" onchange="validaValorMov(this)" style="width: 169px;" class="aR" id="entity.vlMovimento">
+				</td>
+				<td></td>
+			</tr>
+		
+</table>
+		
+		<div id="divCredor" style="display:none">
+			<table border="0" width="100%">
+				<tr>
+					<td width="150" align="right">
+						<font class="label">Credor*</font><b>:</b>
+					</td>
+					<td colspan="4" width="*">
+						
+							
+							
+						<script>
+
+var credorDBNomeCamposArray = new Array();
+ credorDBNomeCamposArray[0] = 'entity.credorPK.cdCredor';
+ credorDBNomeCamposArray[1] = 'entity.nmCredor';
+ credorDBNomeCamposArray[2] = 'entity.tpCredor';
+ credorDBNomeCamposArray[3] = 'entity.flFisJur';
+ credorDBNomeCamposArray[4] = 'entity.nuCPFCNPJ';
+ credorDBNomeCamposArray[5] = 'reference.cdCredorFaturComis';
+ credorDBNomeCamposArray[6] = 'entity.peComissao';
+ var credor_credorPK_cdCredorNomeCamposArray = credorDBNomeCamposArray;
+ var credor_nmCredorNomeCamposArray = credorDBNomeCamposArray;</script>
+
+<table class="spwInputSelect" width="100%" border="0" cellspacing="0" cellpadding="0" id="credorDB" idPai="null" filtroPai="null" url="spjGenericSearch.do?spwProxySearchURL=%2FsearchCredor.jsp&moduleName=%2FCAD" input-select="credorDB" property="null" name="credor.credorPK.cdCredor" title="Consulta de Credores" ctxPath="/sienge" multiplaSelecao="false"  useAction="false" bindings=""  entityPKClass="credorPK" idIframe="" altura="400" largura="700" useModulo="true" desabilitarSelecionados="false" carregaFilho="false" consultaSearchAoAbrir="true"><tbody>
+    <tr>
+							<td width="65">
+            <input type="text" name="credor.credorPK.cdCredor" size="65" id="credor.credorPK.cdCredor" value="" formatType="TEXT" rotulo="Credor" onkeypress="CT_KPS(this, event);" onblur="CT_BLR(this);" onkeydown="CT_KDN(this, event);" onmousemove="CT_MMOV(this, event);" onmouseout="CT_MOUT(this, event);" onmouseover="CT_MOV(this, event);" onfocus="C_OFC(this, event);" onchange="IS_request('credorDB','/AjaxServlet.ajax', 'credorDB', 'credor.credorPK.cdCredor', this.value,'/sienge','spjGenericSearch.do?spwProxySearchURL=%2FsearchCredor.jsp&moduleName=%2FCAD', 'null', 'Consulta de Credores','400','700', '', 'false', event, 'InputSelectAutoComplete', '','false'); " style="width:100%" id="credor.credorPK.cdCredor" input-select="credorDB" idIframe=""></td>
+							<td >
+            <input type="text" name="credor.nmCredor" id="credor.nmCredor" value="" formatType="TEXT" onkeypress="CT_KPS(this, event);" onblur="CT_BLR(this);" onkeydown="CT_KDN(this, event);" onmousemove="CT_MMOV(this, event);" onmouseout="CT_MOUT(this, event);" onmouseover="CT_MOV(this, event);" onfocus="C_OFC(this, event);" onchange="IS_request('credorDB','/AjaxServlet.ajax', 'credorDB', 'credor.nmCredor', this.value,'/sienge','spjGenericSearch.do?spwProxySearchURL=%2FsearchCredor.jsp&moduleName=%2FCAD', 'null', 'Consulta de Credores','400','700', '', 'false', event, 'InputSelectAutoComplete', '','false'); " style="width:100%" input-select="credorDB" idIframe=""></td>
+						
+        <td width="20" align="center"><img src="/sienge/imagens/base/botProcurar.png" width="16" height="17" border="0" title="Abre a consulta" onmouseover="IH_mOver(this)" onmouseout="IH_mOut(this)" onclick="IS_request('credorDB','/AjaxServlet.ajax', 'credorDB', 'credor.credorPK.cdCredor','','/sienge','spjGenericSearch.do?spwProxySearchURL=%2FsearchCredor.jsp&moduleName=%2FCAD', 'null', 'Consulta de Credores','400','700', '', 'true', event, 'InputSelectSearchGrid','','false')" ><img src="/sienge/imagens/base/botProcurar-d.png" width="16" height="17" border="0" style="display:none" >
+        </td>
+    </tr>
+</tbody>
+</table>
+<script>
+
+</script>
+
+					</td>
+					<td width="100" />
+				</tr>
+			</table>
+		</div>
+
+		<!-- EMPRESA DESTINO -->
+		<div id="divEmpresaDest" style="display:none">
+			<table border="0" width="100%">
+				<tr>
+					<td width="150" align="right">
+						<div id="rotuloEmpresaDest" style="display:none">
+							<font class="label">Empresa destino*</font><b>:</b>
+						</div>
+						<div id="rotuloEmpresaOri" style="display:none">
+							<font class="label">Empresa origem*</font><b>:</b>
+						</div>
+						
+					</td>
+					<td colspan="4" width="*">
+						
+							
+							
+						<script>
+
+var empresaDestDBNomeCamposArray = new Array();
+ empresaDestDBNomeCamposArray[0] = 'entity.empresa.cdEmpresaView';
+ empresaDestDBNomeCamposArray[1] = 'entity.empresa.nmEmpresa';
+ empresaDestDBNomeCamposArray[2] = 'entity.empresa.empresaPK.cdEmpresa';
+ empresaDestDBNomeCamposArray[3] = 'entity.empresa.nuCNPJ';
+ var empresaDest_cdEmpresaViewNomeCamposArray = empresaDestDBNomeCamposArray;
+ var empresaDest_nmEmpresaNomeCamposArray = empresaDestDBNomeCamposArray;</script>
+
+<table class="spwInputSelect" width="100%" border="0" cellspacing="0" cellpadding="0" id="empresaDestDB" idPai="null" filtroPai="null" url="spjGenericSearch.do?spwProxySearchURL=%2FsearchEmpresaAut.jsp&moduleName=%2FCAD" input-select="empresaAut" property="null" name="empresaDest.cdEmpresaView" title="Consulta de Empresas" ctxPath="/sienge" multiplaSelecao="false"  useAction="false" bindings=""  entityPKClass="empresaPK" idIframe="" altura="300" largura="500" useModulo="true" desabilitarSelecionados="false" carregaFilho="false" consultaSearchAoAbrir="true"><tbody>
+    <tr>
+							<td width="65">
+            <input type="text" name="empresaDest.cdEmpresaView" size="65" id="empresaDest.cdEmpresaView" value="" formatType="NUMBER" formato="4" rotulo="Empresa destino" allowZero="true" desformataOnSubmit="false" onkeypress="CN_KPS(this, event);" onblur="CN_BLR(this);" onkeydown="CN_KDN(this, event);" onmousemove="CN_MMOV(this, event);" onmouseout="CN_MOUT(this, event);" onmouseover="CN_MOV(this, event);" onfocus="CN_OFC(this, event);" onchange="IS_request('empresaAut','/AjaxServlet.ajax', 'empresaDestDB', 'empresaDest.cdEmpresaView', this.value,'/sienge','spjGenericSearch.do?spwProxySearchURL=%2FsearchEmpresaAut.jsp&moduleName=%2FCAD', 'null', 'Consulta de Empresas','300','500', '', 'false', event, 'InputSelectAutoComplete', '','false'); " style="width:100%" input-select="empresaDestDB" idIframe=""></td>
+							<td >
+            <input type="text" name="empresaDest.nmEmpresa" id="empresaDest.nmEmpresa" value="" formatType="TEXT" rotulo="Empresa destino" onkeypress="CT_KPS(this, event);" onblur="CT_BLR(this);" onkeydown="CT_KDN(this, event);" onmousemove="CT_MMOV(this, event);" onmouseout="CT_MOUT(this, event);" onmouseover="CT_MOV(this, event);" onfocus="C_OFC(this, event);" onchange="IS_request('empresaAut','/AjaxServlet.ajax', 'empresaDestDB', 'empresaDest.nmEmpresa', this.value,'/sienge','spjGenericSearch.do?spwProxySearchURL=%2FsearchEmpresaAut.jsp&moduleName=%2FCAD', 'null', 'Consulta de Empresas','300','500', '', 'false', event, 'InputSelectAutoComplete', '','false'); " style="width:100%" input-select="empresaDestDB" idIframe=""></td>
+						
+        <td width="20" align="center"><img src="/sienge/imagens/base/botProcurar.png" width="16" height="17" border="0" title="Abre a consulta" onmouseover="IH_mOver(this)" onmouseout="IH_mOut(this)" onclick="IS_request('empresaAut','/AjaxServlet.ajax', 'empresaDestDB', 'empresaDest.cdEmpresaView','','/sienge','spjGenericSearch.do?spwProxySearchURL=%2FsearchEmpresaAut.jsp&moduleName=%2FCAD', 'null', 'Consulta de Empresas','300','500', '', 'true', event, 'InputSelectSearchGrid','','false')" ><img src="/sienge/imagens/base/botProcurar-d.png" width="16" height="17" border="0" style="display:none" >
+        </td>
+    </tr>
+</tbody>
+</table>
+<script>
+
+</script>
+
+						<input type="hidden" name="empresaDest.empresaPK.cdEmpresa" value="15" id="empresaDest.empresaPK.cdEmpresa">
+					</td>
+					<td width="100" />
+				</tr>
+			</table>
+		</div>
+
+		<!-- CONTA DESTINO -->
+		<div id="divContaDest" style="display:none">
+			<table border="0" width="100%">
+				<tr>
+					<td width="150" align="right">
+						<div id="rotuloContaDest" style="display:none">
+							<font class="label">Conta corrente destino*</font><b>:</b>
+						</div>
+						<div id="rotuloContaOri" style="display:none">
+							<font class="label">Conta corrente origem*</font><b>:</b>
+						</div>
+					</td>
+					<td colspan="4" width="*">
+						
+							
+							
+						<script>
+
+var contaCorrenteMovimentacaoDestNomeCamposArray = new Array();
+ contaCorrenteMovimentacaoDestNomeCamposArray[0] = 'entity.contaCorrentePK.cdEmpresa';
+ contaCorrenteMovimentacaoDestNomeCamposArray[1] = 'entity.contaCorrentePK.nuConta';
+ contaCorrenteMovimentacaoDestNomeCamposArray[2] = 'entity.nmConta';
+ contaCorrenteMovimentacaoDestNomeCamposArray[3] = 'entity.flTipoConta';
+ contaCorrenteMovimentacaoDestNomeCamposArray[4] = 'entity.flUtilizaTipoOperacao';
+ contaCorrenteMovimentacaoDestNomeCamposArray[5] = 'entity.nuTipoOperacao';
+ contaCorrenteMovimentacaoDestNomeCamposArray[6] = 'entity.cdBanco';
+ var contaDest_contaCorrentePK_nuContaNomeCamposArray = contaCorrenteMovimentacaoDestNomeCamposArray;
+ var contaDest_nmContaNomeCamposArray = contaCorrenteMovimentacaoDestNomeCamposArray;</script>
+
+<table class="spwInputSelect" width="100%" border="0" cellspacing="0" cellpadding="0" id="contaCorrenteMovimentacaoDest" idPai="empresaDestDB" filtroPai="empresaDest.empresaPK.cdEmpresa" url="spjGenericSearch.do?spwProxySearchURL=%2FsearchContaCorrenteForMov.jsp&moduleName=%2FCAD" input-select="contaCorrenteMovimentacaoAutorizadas" property="null" name="contaDest.contaCorrentePK.nuConta" title="Consulta de Contas Correntes" ctxPath="/sienge" multiplaSelecao="false"  useAction="false" bindings=""  entityPKClass="contacorrentePK" idIframe="" altura="300" largura="500" useModulo="true" desabilitarSelecionados="false" carregaFilho="false" consultaSearchAoAbrir="true"><tbody>
+    <tr>
+							<td width="130">
+            <input type="text" name="contaDest.contaCorrentePK.nuConta" maxlength="10" size="130" id="contaDest.contaCorrentePK.nuConta" value="0000000155" formatType="TEXT" rotulo="Conta corrente destino" onkeypress="CT_KPS(this, event);" onblur="CT_BLR(this);" onkeydown="CT_KDN(this, event);" onmousemove="CT_MMOV(this, event);" onmouseout="CT_MOUT(this, event);" onmouseover="CT_MOV(this, event);" onfocus="C_OFC(this, event);" onchange="IS_request('contaCorrenteMovimentacaoAutorizadas','/AjaxServlet.ajax', 'contaCorrenteMovimentacaoDest', 'contaDest.contaCorrentePK.nuConta', this.value,'/sienge','spjGenericSearch.do?spwProxySearchURL=%2FsearchContaCorrenteForMov.jsp&moduleName=%2FCAD', 'null', 'Consulta de Contas Correntes','300','500', '', 'false', event, 'InputSelectAutoComplete', '','false'); " style="width:100%" id="contaDest.contaCorrentePK.nuConta" input-select="contaCorrenteMovimentacaoDest" idIframe=""></td>
+							<td width="*">
+            <input type="text" name="contaDest.nmConta" size="*" id="contaDest.nmConta" value="" formatType="TEXT" rotulo="Conta corrente destino" onkeypress="CT_KPS(this, event);" onblur="CT_BLR(this);" onkeydown="CT_KDN(this, event);" onmousemove="CT_MMOV(this, event);" onmouseout="CT_MOUT(this, event);" onmouseover="CT_MOV(this, event);" onfocus="C_OFC(this, event);" onchange="IS_request('contaCorrenteMovimentacaoAutorizadas','/AjaxServlet.ajax', 'contaCorrenteMovimentacaoDest', 'contaDest.nmConta', this.value,'/sienge','spjGenericSearch.do?spwProxySearchURL=%2FsearchContaCorrenteForMov.jsp&moduleName=%2FCAD', 'null', 'Consulta de Contas Correntes','300','500', '', 'false', event, 'InputSelectAutoComplete', '','false'); " style="width:100%" id="contaDest.nmConta" input-select="contaCorrenteMovimentacaoDest" idIframe=""></td>
+						
+        <td width="20" align="center"><img src="/sienge/imagens/base/botProcurar.png" width="16" height="17" border="0" title="Abre a consulta" onmouseover="IH_mOver(this)" onmouseout="IH_mOut(this)" onclick="IS_request('contaCorrenteMovimentacaoAutorizadas','/AjaxServlet.ajax', 'contaCorrenteMovimentacaoDest', 'contaDest.contaCorrentePK.nuConta','','/sienge','spjGenericSearch.do?spwProxySearchURL=%2FsearchContaCorrenteForMov.jsp&moduleName=%2FCAD', 'null', 'Consulta de Contas Correntes','300','500', '', 'true', event, 'InputSelectSearchGrid','','false')" ><img src="/sienge/imagens/base/botProcurar-d.png" width="16" height="17" border="0" style="display:none" >
+        </td>
+    </tr>
+</tbody>
+</table>
+<script>
+IS_registraFilho('empresaDestDB', 'contaCorrenteMovimentacaoDest');
+</script>
+
+						<input type="hidden" name="contaDest.flTipoConta" value="B" id="contaDest.flTipoConta">
+					</td>
+					<td width="100" />
+				</tr>
+			</table>
+		</div>
+		<div id="divCliente" style="display:none">
+			<table border="0" width="100%">
+				 <tr>
+					  <td align="right" width="150">
+			          		
+
+
+
+
+<font class="label">Cliente*</font><b>:</b>
+			          </td>
+			          <td>
+				      		
+								
+									
+							<script>
+
+var clienteDBNomeCamposArray = new Array();
+ clienteDBNomeCamposArray[0] = 'entity.cliente.clientePK.cdCliente';
+ clienteDBNomeCamposArray[1] = 'entity.cliente.nmCliente';
+ clienteDBNomeCamposArray[2] = 'entity.cliente.nuCPFCNPJ';
+ clienteDBNomeCamposArray[3] = 'cdPreCliente';
+ var cliente_clientePK_cdClienteNomeCamposArray = clienteDBNomeCamposArray;
+ var cliente_nmClienteNomeCamposArray = clienteDBNomeCamposArray;</script>
+
+<table class="spwInputSelect" width="100%" border="0" cellspacing="0" cellpadding="0" id="clienteDB" idPai="null" filtroPai="null" url="spjGenericSearch.do?spwProxySearchURL=%2FsearchCliente.jsp&moduleName=%2FCAD" input-select="clienteDB" property="null" name="cliente.clientePK.cdCliente" title="Consulta de Clientes" ctxPath="/sienge" multiplaSelecao="false"  useAction="false" bindings="&bind_entity.cliente.clientePK.cdCliente=cliente.clientePK.cdCliente&bind_entity.cliente.nmCliente=cliente.nmCliente"  entityPKClass="clientePK" idIframe="" altura="300" largura="500" useModulo="true" desabilitarSelecionados="false" carregaFilho="false" consultaSearchAoAbrir="true"><tbody>
+    <tr>
+								<td width="65">
+            <input type="text" name="cliente.clientePK.cdCliente" size="65" id="cliente.clientePK.cdCliente" bindingReference="entity.cliente.clientePK.cdCliente" value="" formatType="NUMBER" formato="7" obrigatorio="true" rotulo="Cliente" allowZero="true" desformataOnSubmit="false" onkeypress="CN_KPS(this, event);" onblur="CN_BLR(this);" onkeydown="CN_KDN(this, event);" onmousemove="CN_MMOV(this, event);" onmouseout="CN_MOUT(this, event);" onmouseover="CN_MOV(this, event);" onfocus="CN_OFC(this, event);" onchange="IS_request('clienteDB','/AjaxServlet.ajax', 'clienteDB', 'cliente.clientePK.cdCliente', this.value,'/sienge','spjGenericSearch.do?spwProxySearchURL=%2FsearchCliente.jsp&moduleName=%2FCAD', 'null', 'Consulta de Clientes','300','500', '&bind_entity.cliente.clientePK.cdCliente=cliente.clientePK.cdCliente&bind_entity.cliente.nmCliente=cliente.nmCliente', 'false', event, 'InputSelectAutoComplete', '','false'); " style="width:100%" input-select="clienteDB" idIframe=""></td>
+								<td >
+            <input type="text" name="cliente.nmCliente" id="cliente.nmCliente" bindingReference="entity.cliente.nmCliente" value="" formatType="TEXT" obrigatorio="true" rotulo="Cliente" onkeypress="CT_KPS(this, event);" onblur="CT_BLR(this);" onkeydown="CT_KDN(this, event);" onmousemove="CT_MMOV(this, event);" onmouseout="CT_MOUT(this, event);" onmouseover="CT_MOV(this, event);" onfocus="C_OFC(this, event);" onchange="IS_request('clienteDB','/AjaxServlet.ajax', 'clienteDB', 'cliente.nmCliente', this.value,'/sienge','spjGenericSearch.do?spwProxySearchURL=%2FsearchCliente.jsp&moduleName=%2FCAD', 'null', 'Consulta de Clientes','300','500', '&bind_entity.cliente.clientePK.cdCliente=cliente.clientePK.cdCliente&bind_entity.cliente.nmCliente=cliente.nmCliente', 'false', event, 'InputSelectAutoComplete', '','false'); " style="width:100%" input-select="clienteDB" idIframe=""></td>	
+							
+        <td width="20" align="center"><img src="/sienge/imagens/base/botProcurar.png" width="16" height="17" border="0" title="Abre a consulta" onmouseover="IH_mOver(this)" onmouseout="IH_mOut(this)" onclick="IS_request('clienteDB','/AjaxServlet.ajax', 'clienteDB', 'cliente.clientePK.cdCliente','','/sienge','spjGenericSearch.do?spwProxySearchURL=%2FsearchCliente.jsp&moduleName=%2FCAD', 'null', 'Consulta de Clientes','300','500', '&bind_entity.cliente.clientePK.cdCliente=cliente.clientePK.cdCliente&bind_entity.cliente.nmCliente=cliente.nmCliente', 'true', event, 'InputSelectSearchGrid','','false')" ><img src="/sienge/imagens/base/botProcurar-d.png" width="16" height="17" border="0" style="display:none" >
+        </td>
+    </tr>
+</tbody>
+</table>
+<script>
+
+</script>
+
+					  </td>
+				      <td width="100">&nbsp;</td>
+				 </tr>
+			</table>
+		</div>
+		<br>
+
+		<!-- ###########################################################-->
+		<!-- ############# APROPRIACAO POR CENTRO DE CUSTO #############-->
+		<!-- ###########################################################-->
+		<div id="divApropFin" style="display:none">
+			
+<div class="subTitulo">
+ Apropriação de Despesas por Centro de Custo
+ <span name="divFiltro">
+<img name="toggleFiltro" src="/sienge/imagens/base/toggleUp.png" onmouseover="IH_toggleOver(this)" onmouseout="IH_toggleOut(this)" />
+</span>
+</div>
+<div id="subtituloApropFin" subtitleDiv="true"  style="display:block;" >
+				<style type="text/css"><!--
+.heightLayerApropFin { height:184px}
+.heightTableApropFin { height:185px}
+@media print{
+   .heightLayerApropFin { height:auto; }
+   .heightTableApropFin { height:auto; }
+}
+table#tabelaApropFin tr td { 
+ border-bottom: 1px solid #f2f2f2; 
+} 
+.heightTableApropFin { 
+ border-left: 1px solid #C1C1C1; 
+}
+#laApropFin {
+ background: #FFF; 
+}
+--></style>
+<div class="wrapperGridHeader sienge-grid grid"> 
+<div class="wrapperGridFooter"> 
+<table width="100%" border="0" cellpadding="0" style="table-layout:fixed" cellspacing="0" class="spwTabelaGrid" nmGrid="ApropFin" indexed="true" mapped="false" postAllRows="true" tipoGrid="Grid" id="ApropFin">
+  <tr>
+    <td>
+      <table width="100%" border="0" cellpadding="1" cellspacing="0" bordercolor="#CCCCCC" height="19px" style="table-layout:fixed">
+        <tr>
+  <td width="11" class="spwCabecalhoGrid noPrint"  >&nbsp;</td>
+        <td  id="ApropFin0"  style="display: none"  class="spwCabecalhoGrid "  onmouseover="cabecalhoGrid_mOver(this);" onmouseout="cabecalhoGrid_mOut(this);" onmousedown="cabecalhoGrid_Click(this);" onclick="sortGrid(document,this, 'ApropFin0');"  > <b></b></td>
+        <td  id="ApropFin1"  width="*"  class="spwCabecalhoGrid "  onmouseover="cabecalhoGrid_mOver(this);" onmouseout="cabecalhoGrid_mOut(this);" onmousedown="cabecalhoGrid_Click(this);" onclick="sortGrid(document,this, 'ApropFin1');"  > <b>Centro de custo</b></td>
+        <td  id="ApropFin2"  width="0%"  style="display: none"  class="spwCabecalhoGrid "  onmouseover="cabecalhoGrid_mOver(this);" onmouseout="cabecalhoGrid_mOut(this);" onmousedown="cabecalhoGrid_Click(this);" onclick="sortGrid(document,this, 'ApropFin2');"  > <b></b></td>
+        <td  id="ApropFin3"  width="0%"  style="display: none"  class="spwCabecalhoGrid "  onmouseover="cabecalhoGrid_mOver(this);" onmouseout="cabecalhoGrid_mOut(this);" onmousedown="cabecalhoGrid_Click(this);" onclick="sortGrid(document,this, 'ApropFin3');"  > <b></b></td>
+        <td  id="ApropFin4"  width="0%"  style="display: none"  class="spwCabecalhoGrid "  onmouseover="cabecalhoGrid_mOver(this);" onmouseout="cabecalhoGrid_mOut(this);" onmousedown="cabecalhoGrid_Click(this);" onclick="sortGrid(document,this, 'ApropFin4');"  > <b></b></td>
+        <td  id="ApropFin5"  width="0%"  style="display: none"  class="spwCabecalhoGrid "  onmouseover="cabecalhoGrid_mOver(this);" onmouseout="cabecalhoGrid_mOut(this);" onmousedown="cabecalhoGrid_Click(this);" onclick="sortGrid(document,this, 'ApropFin5');"  > <b></b></td>
+        <td  id="ApropFin6"  width="37%"  class="spwCabecalhoGrid "  onmouseover="cabecalhoGrid_mOver(this);" onmouseout="cabecalhoGrid_mOut(this);" onmousedown="cabecalhoGrid_Click(this);" onclick="sortGrid(document,this, 'ApropFin6');"  > <b>Plano financeiro</b></td>
+        <td  id="ApropFin7"  width="0%"  style="display: none"  class="spwCabecalhoGrid "  onmouseover="cabecalhoGrid_mOver(this);" onmouseout="cabecalhoGrid_mOut(this);" onmousedown="cabecalhoGrid_Click(this);" onclick="sortGrid(document,this, 'ApropFin7');"  > <b></b></td>
+        <td  id="ApropFin8"  width="0%"  style="display: none"  class="spwCabecalhoGrid "  onmouseover="cabecalhoGrid_mOver(this);" onmouseout="cabecalhoGrid_mOut(this);" onmousedown="cabecalhoGrid_Click(this);" onclick="sortGrid(document,this, 'ApropFin8');"  > <b></b></td>
+        <td  id="ApropFin9"  width="0%"  style="display: none"  class="spwCabecalhoGrid "  onmouseover="cabecalhoGrid_mOver(this);" onmouseout="cabecalhoGrid_mOut(this);" onmousedown="cabecalhoGrid_Click(this);" onclick="sortGrid(document,this, 'ApropFin9');"  > <b></b></td>
+        <td  id="ApropFin10"  width="142"  class="spwCabecalhoGrid aR"  onmouseover="cabecalhoGrid_mOver(this);" onmouseout="cabecalhoGrid_mOut(this);" onmousedown="cabecalhoGrid_Click(this);" onclick="sortGrid(document,this, 'ApropFin10');"  > <b>Valor</b></td>
+        <td  id="ApropFin11"  width="112"  class="spwCabecalhoGrid aR"  onmouseover="cabecalhoGrid_mOver(this);" onmouseout="cabecalhoGrid_mOut(this);" onmousedown="cabecalhoGrid_Click(this);" onclick="sortGrid(document,this, 'ApropFin11');"  > <b>Percentual</b></td>
+        <td  width="20" class="spwCabecalhoGrid noPrint">&nbsp;</td>
+  <td width="17" class="spwCabecalhoGrid noPrint">&nbsp;</td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+       <div class="spwLayerGrid heightLayerApropFin" id="laApropFin" >
+      <table width="100%" class="heightTableApropFin" cellspacing=0 cellpadding=0>
+	   <tr><td valign="top">
+      <table width="100%" border="0" cellpadding="0" cellspacing="0">
+        <tr>
+          <td valign="top">
+            <table width="100%" border="0" cellpadding="1" cellspacing="0" bordercolor="#CCCCCC" style="table-layout:fixed" id="tabelaApropFin">
+<tr id="linhaApropFin_-1" linha="true"  style="display: none" >
+  <td width="11" class="spwCelulaGrid noPrint spwLinhaGridImpar" >
+    <img src="/sienge/imagens/base/estado.gif" width="9" height="9px" id="apropFin[-1].estadoApropFin_-1" estado="true">
+    <input id="apropFin[-1].status_-1" type="hidden" value="" >
+  </td>
+<td  class="spwCelulaGrid "  style="display: none"  ><input type="text" id="apropFin[-1].apropFinPK.nuLancamento_-1" value="null" formatType="TEXT" onkeypress="CT_KPS(this, event);" onblur="CGRID_BLR(this);CT_BLR(this);GF_onblur(this,event)" onkeydown="CGRID_KDN(this, event);CT_KDN(this, event);" onmousemove="CT_MMOV(this, event);" onmouseout="CT_MOUT(this, event);" onmouseover="CT_MOV(this, event);" onfocus="CGRID_FCS(this);C_OFC(this, event);GF_onfocus(this,event);" onchange="CGRID_CHG(this);" class="null spwLinhaGridImpar"><input type="hidden" id="apropFin[-1].centroCusto.empreend.obra.tpNivelApropriacao_-1" value=""><input type="hidden" id="apropFin[-1].centroCusto.empreend.tpRegistro_-1" value=""></td><td  class="spwCelulaGrid "  width="*"  ><input type="text" id="apropFin[-1].empreendStr_-1" value="null" formatType="TEXT" obrigatorio="true" rotulo="Centro de custo" onkeypress="CT_KPS(this, event);" onblur="CGRID_BLR(this);CT_BLR(this);GF_onblur(this,event)" onkeydown="CGRID_KDN(this, event);CT_KDN(this, event);" onmousemove="CT_MMOV(this, event);" onmouseout="CT_MOUT(this, event);" onmouseover="CT_MOV(this, event);" onfocus="CGRID_FCS(this);C_OFC(this, event);GF_onfocus(this,event);" readonly="readonly" style="width:100%" class="spwCampoTextoGrid alignLeft disabled spwLinhaGridImpar" onchange="CGRID_CHG(this);" tabindex="-1"></td><td  class="spwCelulaGrid "  width="0%"  style="display: none"  ><input type="text" id="apropFin[-1].apropFinPK.cdCentroCusto_-1" value="null" formatType="TEXT" onkeypress="CT_KPS(this, event);" onblur="CGRID_BLR(this);CT_BLR(this);GF_onblur(this,event)" onkeydown="CGRID_KDN(this, event);CT_KDN(this, event);" onmousemove="CT_MMOV(this, event);" onmouseout="CT_MOUT(this, event);" onmouseover="CT_MOV(this, event);" onfocus="CGRID_FCS(this);C_OFC(this, event);GF_onfocus(this,event);" onchange="CGRID_CHG(this);" class="null spwLinhaGridImpar"></td><td  class="spwCelulaGrid "  width="0%"  style="display: none"  ><input type="text" id="apropFin[-1].centroCusto.cdProjeto_-1" value="null" formatType="TEXT" onkeypress="CT_KPS(this, event);" onblur="CGRID_BLR(this);CT_BLR(this);GF_onblur(this,event)" onkeydown="CGRID_KDN(this, event);CT_KDN(this, event);" onmousemove="CT_MMOV(this, event);" onmouseout="CT_MOUT(this, event);" onmouseover="CT_MOV(this, event);" onfocus="CGRID_FCS(this);C_OFC(this, event);GF_onfocus(this,event);" onchange="CGRID_CHG(this);" class="null spwLinhaGridImpar"></td><td  class="spwCelulaGrid "  width="0%"  style="display: none"  ><input type="text" id="apropFin[-1].centroCusto.empreend.cdEmpreendView_-1" value="null" formatType="TEXT" onkeypress="CT_KPS(this, event);" onblur="CGRID_BLR(this);CT_BLR(this);GF_onblur(this,event)" onkeydown="CGRID_KDN(this, event);CT_KDN(this, event);" onmousemove="CT_MMOV(this, event);" onmouseout="CT_MOUT(this, event);" onmouseover="CT_MOV(this, event);" onfocus="CGRID_FCS(this);C_OFC(this, event);GF_onfocus(this,event);" onchange="CGRID_CHG(this);" class="null spwLinhaGridImpar"></td><td  class="spwCelulaGrid "  width="0%"  style="display: none"  ><input type="text" id="apropFin[-1].centroCusto.empreend.nmEmpreend_-1" value="null" formatType="TEXT" onkeypress="CT_KPS(this, event);" onblur="CGRID_BLR(this);CT_BLR(this);GF_onblur(this,event)" onkeydown="CGRID_KDN(this, event);CT_KDN(this, event);" onmousemove="CT_MMOV(this, event);" onmouseout="CT_MOUT(this, event);" onmouseover="CT_MOV(this, event);" onfocus="CGRID_FCS(this);C_OFC(this, event);GF_onfocus(this,event);" onchange="CGRID_CHG(this);" class="null spwLinhaGridImpar"></td><td  class="spwCelulaGrid "  width="37%"  ><input type="text" id="apropFin[-1].planoFinStr_-1" value="null" formatType="TEXT" obrigatorio="true" rotulo="Plano financeiro" onkeypress="CT_KPS(this, event);" onblur="CGRID_BLR(this);CT_BLR(this);GF_onblur(this,event)" onkeydown="CGRID_KDN(this, event);CT_KDN(this, event);" onmousemove="CT_MMOV(this, event);" onmouseout="CT_MOUT(this, event);" onmouseover="CT_MOV(this, event);" onfocus="CGRID_FCS(this);C_OFC(this, event);GF_onfocus(this,event);" readonly="readonly" style="width:100%" class="spwCampoTextoGrid alignLeft disabled spwLinhaGridImpar" onchange="CGRID_CHG(this);" tabindex="-1"></td><td  class="spwCelulaGrid "  width="0%"  style="display: none"  ><input type="text" id="apropFin[-1].planoFin.cdContaMask_-1" value="null" formatType="TEXT" onkeypress="CT_KPS(this, event);" onblur="CGRID_BLR(this);CT_BLR(this);GF_onblur(this,event)" onkeydown="CGRID_KDN(this, event);CT_KDN(this, event);" onmousemove="CT_MMOV(this, event);" onmouseout="CT_MOUT(this, event);" onmouseover="CT_MOV(this, event);" onfocus="CGRID_FCS(this);C_OFC(this, event);GF_onfocus(this,event);" onchange="CGRID_CHG(this);" class="null spwLinhaGridImpar"></td><td  class="spwCelulaGrid "  width="0%"  style="display: none"  ><input type="text" id="apropFin[-1].apropFinPK.cdConta_-1" value="null" formatType="TEXT" onkeypress="CT_KPS(this, event);" onblur="CGRID_BLR(this);CT_BLR(this);GF_onblur(this,event)" onkeydown="CGRID_KDN(this, event);CT_KDN(this, event);" onmousemove="CT_MMOV(this, event);" onmouseout="CT_MOUT(this, event);" onmouseover="CT_MOV(this, event);" onfocus="CGRID_FCS(this);C_OFC(this, event);GF_onfocus(this,event);" onchange="CGRID_CHG(this);" class="null spwLinhaGridImpar"></td><td  class="spwCelulaGrid "  width="0%"  style="display: none"  ><input type="text" id="apropFin[-1].planoFin.nmConta_-1" value="null" formatType="TEXT" onkeypress="CT_KPS(this, event);" onblur="CGRID_BLR(this);CT_BLR(this);GF_onblur(this,event)" onkeydown="CGRID_KDN(this, event);CT_KDN(this, event);" onmousemove="CT_MMOV(this, event);" onmouseout="CT_MOUT(this, event);" onmouseover="CT_MOV(this, event);" onfocus="CGRID_FCS(this);C_OFC(this, event);GF_onfocus(this,event);" onchange="CGRID_CHG(this);" class="null spwLinhaGridImpar"></td><td  class="spwCelulaGrid aR"  width="142"  ><input type="text" id="apropFin[-1].vlApropriado_-1" value="null" formatType="NUMBER" formato="-$.2" obrigatorio="true" rotulo="Valor" allowZero="true" desformataOnSubmit="false" onkeypress="CN_KPS(this, event);" onblur="CGRID_BLR(this);CN_BLR(this);GF_onblur(this,event)" onkeydown="CGRID_KDN(this, event);CN_KDN(this, event);" onmousemove="CN_MMOV(this, event);" onmouseout="CN_MOUT(this, event);" onmouseover="CN_MOV(this, event);" onfocus="CGRID_FCS(this);CN_OFC(this, event);GF_onfocus(this,event);" onchange="CGRID_CHG(this);calculaPeApropriadoApropFin(this, event);" style="width:100%" class="spwCampoTextoGrid aR spwLinhaGridImpar" id="vlApropriado"></td><td  class="spwCelulaGrid aR"  width="112"  ><input type="text" id="apropFin[-1].peApropriado_-1" value="null" formatType="NUMBER" formato="-$3.12" obrigatorio="true" rotulo="Percentual" allowZero="true" desformataOnSubmit="false" onkeypress="CN_KPS(this, event);" onblur="CGRID_BLR(this);CN_BLR(this);GF_onblur(this,event)" onkeydown="CGRID_KDN(this, event);CN_KDN(this, event);" onmousemove="CN_MMOV(this, event);" onmouseout="CN_MOUT(this, event);" onmouseover="CN_MOV(this, event);" onfocus="CGRID_FCS(this);CN_OFC(this, event);GF_onfocus(this,event);" onchange="CGRID_CHG(this);calculaVlApropriadoApropFin(this, event);" style="width:100%" class="spwCampoTextoGrid aR spwLinhaGridImpar"></td><td  class="spwCelulaGrid noPrint " width="20"><img src="/sienge/imagens/base/botExcluirGrid.png" id="apropFin[-1].excluir_-1"  onclick="BEG_KPS(this);" width="16" height="16" border="0"  class="spwImagemExcluirGrid" onmouseover="IH_mOver(this)" onmouseout="IH_mOut(this)" title="Exclui o registro" disableOnCreate="false"></td></tr>
+<tr height="1px" id="trWidthBaseApropFin" class="noPrint">
+<td width="11" ></td>
+  <td width="*"></td>
+  <td width="37%"></td>
+  <td width="142"></td>
+  <td width="112"></td>
+  <td width="20"></td>
+</tr>
+            </table>
+          </td>
+        </tr>
+      </table>
+      </td></tr>
+      </table>
+      </div>
+    </td>
+  </tr>
+<tr>
+<td>
+<table id="ApropFinForm" width="100%" class="spwGridForm" border="0" cellpadding="1" cellspacing="0" style="display:none;" editable="true">
+<tr>
+<td align="right" width="150">
+</td>
+<td colspan="4" align="right">
+<img src="/sienge/imagens/base/gridFormToggle-c.png" onclick="GF_toggle(this)"onmouseover="IH_toggleOver(this)" onmouseout="IH_toggleOut(this)"divId="ApropFinForm" width="15" height="15px" title="Encolher" id="ApropFinFormToggle">
+</td>
+</tr>
+<tr>
+<td width="100%">
+
+					<table width="100%" >
+						<tr>
+							<td>
+								<table width="100%">
+									<tr>
+										<td align="right" width="150"><font class="label">Centro de custo*</font><b>:</b></td>
+										<td>
+											
+												
+												
+											<script>
+
+var empreendCentroCustoNomeCamposArray = new Array();
+ empreendCentroCustoNomeCamposArray[0] = 'entity.cdEmpreendView';
+ empreendCentroCustoNomeCamposArray[1] = 'entity.nmEmpreend';
+ empreendCentroCustoNomeCamposArray[2] = 'entity.empreendPK.cdEmpreend';
+ empreendCentroCustoNomeCamposArray[3] = 'entity.centroCusto.centroCustoPK.cdCentroCusto';
+ empreendCentroCustoNomeCamposArray[4] = 'entity.centroCusto.cdProjeto';
+ empreendCentroCustoNomeCamposArray[5] = 'entity.nuCnpj';
+ empreendCentroCustoNomeCamposArray[6] = 'entity.obra.tpNivelApropriacao';
+ empreendCentroCustoNomeCamposArray[7] = 'entity.tpRegistro';
+ var centroCusto_empreend_cdEmpreendViewNomeCamposArray = empreendCentroCustoNomeCamposArray;
+ var centroCusto_empreend_nmEmpreendNomeCamposArray = empreendCentroCustoNomeCamposArray;</script>
+
+<table class="spwInputSelect" width="100%" border="0" cellspacing="0" cellpadding="0" id="empreendCentroCusto" idPai="null" filtroPai="null" url="spjGenericSearch.do?spwProxySearchURL=%2FsearchEmpreendCentroCustoComNivelApropriacaoObra.jsp&moduleName=%2FCAD" input-select="empreendCentroCustoComNivelApropriacaoObra" property="null" name="centroCusto.empreend.cdEmpreendView" title="Consulta de Centros de Custo" ctxPath="/sienge" multiplaSelecao="false"  useAction="false" bindings=""  entityPKClass="empreendPK" idIframe="" altura="300" largura="500" useModulo="true" desabilitarSelecionados="false" carregaFilho="false" consultaSearchAoAbrir="true"><tbody>
+    <tr>
+												<td width="65">
+            <input type="text"  size="65" id="centroCusto.empreend.cdEmpreendView" value="" formatType="NUMBER" formato="5" obrigatorio="true" rotulo="Centro de custo" allowZero="true" desformataOnSubmit="false" onkeypress="CN_KPS(this, event);" onblur="CN_BLR(this);" onkeydown="CN_KDN(this, event);" onmousemove="CN_MMOV(this, event);" onmouseout="CN_MOUT(this, event);" onmouseover="CN_MOV(this, event);" onfocus="CN_OFC(this, event);" onchange="IS_request('empreendCentroCustoComNivelApropriacaoObra','/AjaxServlet.ajax', 'empreendCentroCusto', 'centroCusto.empreend.cdEmpreendView', this.value,'/sienge','spjGenericSearch.do?spwProxySearchURL=%2FsearchEmpreendCentroCustoComNivelApropriacaoObra.jsp&moduleName=%2FCAD', 'null', 'Consulta de Centros de Custo','300','500', '', 'false', event, 'InputSelectAutoComplete', '','false'); " style="width:100%" input-select="empreendCentroCusto" idIframe="" isInput="true" modified="false"></td>
+												<td >
+            <input type="text"  id="centroCusto.empreend.nmEmpreend" value="" formatType="TEXT" obrigatorio="true" rotulo="Centro de custo" onkeypress="CT_KPS(this, event);" onblur="CT_BLR(this);" onkeydown="CT_KDN(this, event);" onmousemove="CT_MMOV(this, event);" onmouseout="CT_MOUT(this, event);" onmouseover="CT_MOV(this, event);" onfocus="C_OFC(this, event);" onchange="IS_request('empreendCentroCustoComNivelApropriacaoObra','/AjaxServlet.ajax', 'empreendCentroCusto', 'centroCusto.empreend.nmEmpreend', this.value,'/sienge','spjGenericSearch.do?spwProxySearchURL=%2FsearchEmpreendCentroCustoComNivelApropriacaoObra.jsp&moduleName=%2FCAD', 'null', 'Consulta de Centros de Custo','300','500', '', 'false', event, 'InputSelectAutoComplete', '','false'); " style="width:100%" input-select="empreendCentroCusto" idIframe="" isInput="true" modified="false"></td>
+											
+        <td width="20" align="center"><img src="/sienge/imagens/base/botProcurar.png" width="16" height="17" border="0" title="Abre a consulta" onmouseover="IH_mOver(this)" onmouseout="IH_mOut(this)" onclick="IS_request('empreendCentroCustoComNivelApropriacaoObra','/AjaxServlet.ajax', 'empreendCentroCusto', 'centroCusto.empreend.cdEmpreendView','','/sienge','spjGenericSearch.do?spwProxySearchURL=%2FsearchEmpreendCentroCustoComNivelApropriacaoObra.jsp&moduleName=%2FCAD', 'null', 'Consulta de Centros de Custo','300','500', '', 'true', event, 'InputSelectSearchGrid','','false')" ><img src="/sienge/imagens/base/botProcurar-d.png" width="16" height="17" border="0" style="display:none" >
+        </td>
+    </tr>
+</tbody>
+</table>
+<script>
+
+</script>
+
+											<input type="hidden"  value="" style="width:100%" id="apropFinPK.cdCentroCusto" isInput="true" modified="false">
+											<input type="hidden"  value="" style="width:100%" id="centroCusto.cdProjeto" isInput="true" modified="false"> 
+											
+											<input type="hidden"  value="" style="width:100%" id="centroCusto.empreend.obra.tpNivelApropriacao" isInput="true" modified="false">
+											<input type="hidden"  value="" style="width:100%" id="centroCusto.empreend.tpRegistro" isInput="true" modified="false">
+											 
+										</td>
+										<td width="100">&nbsp;</td>
+									</tr>
+									<tr>
+										<td align="right" width="150"><font class="label">Plano financeiro*</font><b>:</b></td>
+										<td>
+											
+												
+												
+											<script>
+
+var planoFinForMovNomeCamposArray = new Array();
+ planoFinForMovNomeCamposArray[0] = 'entity.cdContaMask';
+ planoFinForMovNomeCamposArray[1] = 'entity.nmConta';
+ planoFinForMovNomeCamposArray[2] = 'entity.tpConta';
+ planoFinForMovNomeCamposArray[3] = 'entity.flRedutora';
+ planoFinForMovNomeCamposArray[4] = 'entity.flAdiantamento';
+ planoFinForMovNomeCamposArray[5] = 'entity.planoFinPK.cdConta';
+ planoFinForMovNomeCamposArray[6] = 'entity.cdContaNmConta';
+ var planoFin_cdContaMaskNomeCamposArray = planoFinForMovNomeCamposArray;
+ var planoFin_nmContaNomeCamposArray = planoFinForMovNomeCamposArray;</script>
+
+<table class="spwInputSelect" width="100%" border="0" cellspacing="0" cellpadding="0" id="planoFinForMov" idPai="null" filtroPai="null" url="CAD/searchPlanoFinForParam.do" input-select="planoFinForMov" property="null" name="planoFin.cdContaMask" title="Consulta de Plano de Contas" ctxPath="/sienge" multiplaSelecao="false"  useAction="true" bindings=""  entityPKClass="planofinPK" idIframe="" altura="300" largura="500" useModulo="true" desabilitarSelecionados="false" carregaFilho="false" consultaSearchAoAbrir="true"><tbody>
+    <tr>
+												<td width="20%">
+            <input type="text"  size="20%" id="planoFin.cdContaMask" value="" formatType="TEXT" obrigatorio="true" rotulo="Plano financeiro" onkeypress="CT_KPS(this, event);" onblur="CT_BLR(this);maskPlanoFin_ONBLR(this)" onkeydown="CT_KDN(this, event);limitMaxLength(event,this)" onmousemove="CT_MMOV(this, event);" onmouseout="CT_MOUT(this, event);" onmouseover="CT_MOV(this, event);" onfocus="C_OFC(this, event);maskPlanoFin_ONFCS(this)" onchange="IS_request('planoFinForMov','/AjaxServlet.ajax', 'planoFinForMov', 'planoFin.cdContaMask', this.value,'/sienge','CAD/searchPlanoFinForParam.do', 'false', 'Consulta de Plano de Contas','300','500', '', 'false', event, 'InputSelectAutoComplete', '','false'); " style="width:100%" input-select="planoFinForMov" idIframe="" isInput="true" modified="false"></td>
+												<td >
+            <input type="text"  id="planoFin.nmConta" value="" formatType="TEXT" obrigatorio="true" rotulo="Plano financeiro" onkeypress="CT_KPS(this, event);" onblur="CT_BLR(this);" onkeydown="CT_KDN(this, event);" onmousemove="CT_MMOV(this, event);" onmouseout="CT_MOUT(this, event);" onmouseover="CT_MOV(this, event);" onfocus="C_OFC(this, event);" onchange="IS_request('planoFinForMov','/AjaxServlet.ajax', 'planoFinForMov', 'planoFin.nmConta', this.value,'/sienge','CAD/searchPlanoFinForParam.do', 'false', 'Consulta de Plano de Contas','300','500', '', 'false', event, 'InputSelectAutoComplete', '','false'); " style="width:100%" input-select="planoFinForMov" idIframe="" isInput="true" modified="false"></td>
+											
+        <td width="20" align="center"><img src="/sienge/imagens/base/botProcurar.png" width="16" height="17" border="0" title="Abre a consulta" onmouseover="IH_mOver(this)" onmouseout="IH_mOut(this)" onclick="abrirConsultaPorLink(this,'CAD/searchPlanoFinForParam.do',500,300,'Consulta de Plano de Contas','planoFinForMov','false','planoFinForMov','','','false')" ><img src="/sienge/imagens/base/botProcurar-d.png" width="16" height="17" border="0" style="display:none" >
+        </td>
+    </tr>
+</tbody>
+</table>
+<script>
+
+</script>
+
+											<input type="hidden"  value="" id="planoFin.flRedutora" isInput="true" modified="false">
+											<input type="hidden"  value="" id="planoFin.tpConta" isInput="true" modified="false">
+											<input type="hidden"  value="" id="apropFinPK.cdConta" isInput="true" modified="false">											
+										</td>
+										<td width="100">&nbsp;</td>
+									</tr>
+									<tr>
+										<td align="right" width="150"><font class="label">Valor*</font><b>:</b></td>
+										<td>
+											<input type="text" id="vlApropriado" value="" formatType="NUMBER" formato="-$12.2" obrigatorio="true" rotulo="Valor" allowZero="true" desformataOnSubmit="false" onkeypress="CN_KPS(this, event);" onblur="CN_BLR(this);" onkeydown="CN_KDN(this, event);" onmousemove="CN_MMOV(this, event);" onmouseout="CN_MOUT(this, event);" onmouseover="CN_MOV(this, event);" onfocus="CN_OFC(this, event);" onchange="calculaPeApropriadoApropFinGridForm(this)" style="width: 169px;" class="aR" isInput="true" modified="false">
+										</td>
+										<td width="100">&nbsp;</td>
+									</tr>
+									<tr>
+										<td align="right" width="150"><font class="label">Percentual*</font><b>:</b></td>
+										<td>
+											<input type="text" id="peApropriado" value="" formatType="NUMBER" formato="3.12" obrigatorio="true" rotulo="Percentual" allowZero="true" desformataOnSubmit="false" onkeypress="CN_KPS(this, event);" onblur="CN_BLR(this);" onkeydown="CN_KDN(this, event);" onmousemove="CN_MMOV(this, event);" onmouseout="CN_MOUT(this, event);" onmouseover="CN_MOV(this, event);" onfocus="CN_OFC(this, event);" onchange="calculaVlApropriadoApropFin(this, event)" style="width: 169px;" class="aR" isInput="true" modified="false">
+										</td>
+										<td width="100">&nbsp;</td>
+									</tr>
+								</table>
+								<br>
+							</td>
+						</tr>
+					</table>
+			</td><td></td>
+</tr>
+<tr>
+<td align="right">
+<span class="spwButtonMain"onclick="onClickButtonSpan(event);" onmouseout="onMouseOutButtonSpan(event)" onmouseover="onMouseOverButtonSpan(event)"><span> 	<button type="button" id="ApropFinFormConfirmar" accesskey="C" class="spwBtButtonDefault"  onmouseover="B_mOver(this)" onmouseout="B_mOut(this)" onclick="GF_inserirNovaLinha('ApropFin');" style="margin: 2"><u>C</u>onfirmar
+</span></span></td><td></td>
+</tr>
+<tr height="15"><td></td><td></td></tr></table>
+</td>
+</tr>
+  <tr>
+    <td>
+      <table width="100%" border="0" cellpadding="1" cellspacing="0" class="spwRodapeGridRound" >
+        <tr >
+          <td>&nbsp;Quantidade de registros: <b id="textQtLinhasApropFin">0</b></td>
+          <td align="right">          <span class="spwButtonGridMain"onclick="onClickButtonSpan(event);" onmouseout="onMouseOutButtonSpan(event)" onmouseover="onMouseOverButtonSpan(event)"><span><input type="button" id="btNovaLinhaApropFin"  value="Adicionar" onClick='GF_abrirGridForm("ApropFin")' class="spwBotaoGrid" fieldFocus="apropFin[-1].apropFinPK.nuLancamento_-1" onmouseover="B_mOver(this)" onmouseout="B_mOut(this)"></span></span>&nbsp;          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+</div></div> 
+			<br>
+			
+</div>
+<script>
+jQuery(function() {var alternarMostrarEsconder = function() {if (jQuery(this).parents('div.subTitulo').next('div').is(':visible')) {		jQuery(this).parents('div.subTitulo').next('div').slideUp();  
+		jQuery(this).attr('src','/sienge/imagens/base/toggleDown.png');  
+		IH_mOver(this); 
+	} else {		jQuery(this).parents('div.subTitulo').next('div').slideDown();		jQuery(this).attr('src','/sienge/imagens/base/toggleUp.png'); 		IH_mOver(this); 
+	}};jQuery('img[name=toggleFiltro]').unbind('click');jQuery('img[name=toggleFiltro]').click(alternarMostrarEsconder); 
+});</script>
+
+		</div>
+
+		<!-- ###########################################################-->
+		<!-- ######## APROPRIACAO DE RECEITAS POR CENTRO DE CUSTO ######-->
+		<!-- ###########################################################-->
+		<div id="divApropFinReceita" style="display:none">
+			
+<div class="subTitulo">
+ Apropriação de Receitas por Centro de Custo
+ <span name="divFiltro">
+<img name="toggleFiltro" src="/sienge/imagens/base/toggleUp.png" onmouseover="IH_toggleOver(this)" onmouseout="IH_toggleOut(this)" />
+</span>
+</div>
+<div id="label.header.cxa.aprop.receitas.centro.custo" subtitleDiv="true"  style="display:block;" >
+				<style type="text/css"><!--
+.heightLayerApropFinReceita { height:184px}
+.heightTableApropFinReceita { height:185px}
+@media print{
+   .heightLayerApropFinReceita { height:auto; }
+   .heightTableApropFinReceita { height:auto; }
+}
+table#tabelaApropFinReceita tr td { 
+ border-bottom: 1px solid #f2f2f2; 
+} 
+.heightTableApropFinReceita { 
+ border-left: 1px solid #C1C1C1; 
+}
+#laApropFinReceita {
+ background: #FFF; 
+}
+--></style>
+<div class="wrapperGridHeader sienge-grid grid"> 
+<div class="wrapperGridFooter"> 
+<table width="100%" border="0" cellpadding="0" style="table-layout:fixed" cellspacing="0" class="spwTabelaGrid" nmGrid="ApropFinReceita" indexed="true" mapped="false" postAllRows="true" tipoGrid="Grid" id="ApropFinReceita">
+  <tr>
+    <td>
+      <table width="100%" border="0" cellpadding="1" cellspacing="0" bordercolor="#CCCCCC" height="19px" style="table-layout:fixed">
+        <tr>
+  <td width="11" class="spwCabecalhoGrid noPrint"  >&nbsp;</td>
+        <td  id="ApropFinReceita0"  style="display: none"  class="spwCabecalhoGrid "  onmouseover="cabecalhoGrid_mOver(this);" onmouseout="cabecalhoGrid_mOut(this);" onmousedown="cabecalhoGrid_Click(this);" onclick="sortGrid(document,this, 'ApropFinReceita0');"  > <b></b></td>
+        <td  id="ApropFinReceita1"  width="*"  class="spwCabecalhoGrid "  onmouseover="cabecalhoGrid_mOver(this);" onmouseout="cabecalhoGrid_mOut(this);" onmousedown="cabecalhoGrid_Click(this);" onclick="sortGrid(document,this, 'ApropFinReceita1');"  > <b>Centro de custo</b></td>
+        <td  id="ApropFinReceita2"  width="37%"  class="spwCabecalhoGrid "  onmouseover="cabecalhoGrid_mOver(this);" onmouseout="cabecalhoGrid_mOut(this);" onmousedown="cabecalhoGrid_Click(this);" onclick="sortGrid(document,this, 'ApropFinReceita2');"  > <b>Plano financeiro</b></td>
+        <td  id="ApropFinReceita3"  width="142"  class="spwCabecalhoGrid aR"  onmouseover="cabecalhoGrid_mOver(this);" onmouseout="cabecalhoGrid_mOut(this);" onmousedown="cabecalhoGrid_Click(this);" onclick="sortGrid(document,this, 'ApropFinReceita3');"  > <b>Valor</b></td>
+        <td  id="ApropFinReceita4"  width="112"  class="spwCabecalhoGrid aR"  onmouseover="cabecalhoGrid_mOver(this);" onmouseout="cabecalhoGrid_mOut(this);" onmousedown="cabecalhoGrid_Click(this);" onclick="sortGrid(document,this, 'ApropFinReceita4');"  > <b>Percentual</b></td>
+        <td  width="20" class="spwCabecalhoGrid noPrint">&nbsp;</td>
+  <td width="17" class="spwCabecalhoGrid noPrint">&nbsp;</td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+       <div class="spwLayerGrid heightLayerApropFinReceita" id="laApropFinReceita" >
+      <table width="100%" class="heightTableApropFinReceita" cellspacing=0 cellpadding=0>
+	   <tr><td valign="top">
+      <table width="100%" border="0" cellpadding="0" cellspacing="0">
+        <tr>
+          <td valign="top">
+            <table width="100%" border="0" cellpadding="1" cellspacing="0" bordercolor="#CCCCCC" style="table-layout:fixed" id="tabelaApropFinReceita">
+<tr id="linhaApropFinReceita_-1" linha="true"  style="display: none" >
+  <td width="11" class="spwCelulaGrid noPrint spwLinhaGridImpar" >
+    <img src="/sienge/imagens/base/estado.gif" width="9" height="9px" id="apropFinReceita[-1].estadoApropFinReceita_-1" estado="true">
+    <input id="apropFinReceita[-1].status_-1" type="hidden" value="" >
+  </td>
+<td  class="spwCelulaGrid "  style="display: none"  ><input type="hidden" id="apropFinReceita[-1].apropFin.apropFinPK.nuLancamento_-1" value=""><input type="hidden" id="apropFinReceita[-1].apropFin.apropFinPK.cdCentroCusto_-1" value=""><input type="hidden" id="apropFinReceita[-1].apropFin.apropFinPK.cdConta_-1" value=""><input type="hidden" id="apropFinReceita[-1].apropFin.centroCusto.empreend.cdEmpreendView_-1" value=""><input type="hidden" id="apropFinReceita[-1].apropFin.centroCusto.empreend.nmEmpreend_-1" value=""><input type="hidden" id="apropFinReceita[-1].apropFin.planoFin.cdContaMask_-1" value=""><input type="hidden" id="apropFinReceita[-1].apropFin.planoFin.nmConta_-1" value=""></td><td  class="spwCelulaGrid "  width="*"  ><input type="text" id="apropFinReceita[-1].apropFin.centroCusto.empreend.nmEmpreendFormatado_-1" value="null" formatType="TEXT" obrigatorio="true" rotulo="Plano financeiro" onkeypress="CT_KPS(this, event);" onblur="CGRID_BLR(this);CT_BLR(this);GF_onblur(this,event)" onkeydown="CGRID_KDN(this, event);CT_KDN(this, event);" onmousemove="CT_MMOV(this, event);" onmouseout="CT_MOUT(this, event);" onmouseover="CT_MOV(this, event);" onfocus="CGRID_FCS(this);C_OFC(this, event);GF_onfocus(this,event);" disabled="disabled" readonly="readonly" style="width:100%" class="spwCampoTextoGrid alignLeft disabled spwLinhaGridImpar" onchange="CGRID_CHG(this);" tabindex="-1"></td><td  class="spwCelulaGrid "  width="37%"  ><input type="text" id="apropFinReceita[-1].apropFin.planoFin.labelPlanoFin_-1" value="null" formatType="TEXT" obrigatorio="true" rotulo="Plano financeiro" onkeypress="CT_KPS(this, event);" onblur="CGRID_BLR(this);CT_BLR(this);GF_onblur(this,event)" onkeydown="CGRID_KDN(this, event);CT_KDN(this, event);" onmousemove="CT_MMOV(this, event);" onmouseout="CT_MOUT(this, event);" onmouseover="CT_MOV(this, event);" onfocus="CGRID_FCS(this);C_OFC(this, event);GF_onfocus(this,event);" disabled="disabled" readonly="readonly" style="width:100%" class="spwCampoTextoGrid alignLeft disabled spwLinhaGridImpar" onchange="CGRID_CHG(this);" tabindex="-1"></td><td  class="spwCelulaGrid aR"  width="142"  ><input type="text" id="apropFinReceita[-1].apropFin.vlApropriado_-1" value="null" formatType="NUMBER" formato="-$.2" obrigatorio="true" rotulo="Valor" allowZero="true" desformataOnSubmit="false" onkeypress="CN_KPS(this, event);" onblur="CGRID_BLR(this);CN_BLR(this);GF_onblur(this,event)" onkeydown="CGRID_KDN(this, event);CN_KDN(this, event);" onmousemove="CN_MMOV(this, event);" onmouseout="CN_MOUT(this, event);" onmouseover="CN_MOV(this, event);" onfocus="CGRID_FCS(this);CN_OFC(this, event);GF_onfocus(this,event);" onchange="CGRID_CHG(this);calculaPeApropriadoApropFinReceita(this, event);" style="width:100%" class="spwCampoTextoGrid aR spwLinhaGridImpar" id="apropFin.vlApropriado"></td><td  class="spwCelulaGrid aR"  width="112"  ><input type="text" id="apropFinReceita[-1].apropFin.peApropriado_-1" value="null" formatType="NUMBER" formato="-$3.12" obrigatorio="true" rotulo="Percentual" allowZero="true" desformataOnSubmit="false" onkeypress="CN_KPS(this, event);" onblur="CGRID_BLR(this);CN_BLR(this);GF_onblur(this,event)" onkeydown="CGRID_KDN(this, event);CN_KDN(this, event);" onmousemove="CN_MMOV(this, event);" onmouseout="CN_MOUT(this, event);" onmouseover="CN_MOV(this, event);" onfocus="CGRID_FCS(this);CN_OFC(this, event);GF_onfocus(this,event);" onchange="CGRID_CHG(this);calculaVlApropriadoApropFinReceita(this, event);" style="width:100%" class="spwCampoTextoGrid aR spwLinhaGridImpar" id="apropFin.peApropriado"></td><td  class="spwCelulaGrid noPrint " width="20"><img src="/sienge/imagens/base/botExcluirGrid.png" id="apropFinReceita[-1].excluir_-1"  onclick="BEG_KPS(this);" width="16" height="16" border="0"  class="spwImagemExcluirGrid" onmouseover="IH_mOver(this)" onmouseout="IH_mOut(this)" title="Exclui o registro" disableOnCreate="false"></td></tr>
+<tr height="1px" id="trWidthBaseApropFinReceita" class="noPrint">
+<td width="11" ></td>
+  <td width="*"></td>
+  <td width="37%"></td>
+  <td width="142"></td>
+  <td width="112"></td>
+  <td width="20"></td>
+</tr>
+            </table>
+          </td>
+        </tr>
+      </table>
+      </td></tr>
+      </table>
+      </div>
+    </td>
+  </tr>
+<tr>
+<td>
+<table id="ApropFinReceitaForm" width="100%" class="spwGridForm" border="0" cellpadding="1" cellspacing="0" style="display:none;" editable="true">
+<tr>
+<td align="right" width="150">
+</td>
+<td colspan="4" align="right">
+<img src="/sienge/imagens/base/gridFormToggle-c.png" onclick="GF_toggle(this)"onmouseover="IH_toggleOver(this)" onmouseout="IH_toggleOut(this)"divId="ApropFinReceitaForm" width="15" height="15px" title="Encolher" id="ApropFinReceitaFormToggle">
+</td>
+</tr>
+<tr>
+<td width="100%">
+
+						<table width="100%">
+							<tr>
+								<td align="right" width="150">
+									<font class="label">Centro de custo*</font><b>:</b>
+								</td>
+								<td>
+									
+										
+										
+										
+									<script>
+
+var empreendCentroCustoApropReceitaNomeCamposArray = new Array();
+ empreendCentroCustoApropReceitaNomeCamposArray[0] = 'entity.cdEmpreendView';
+ empreendCentroCustoApropReceitaNomeCamposArray[1] = 'entity.nmEmpreend';
+ empreendCentroCustoApropReceitaNomeCamposArray[2] = 'entity.empreendPK.cdEmpreend';
+ empreendCentroCustoApropReceitaNomeCamposArray[3] = 'entity.centroCusto.centroCustoPK.cdCentroCusto';
+ empreendCentroCustoApropReceitaNomeCamposArray[4] = 'entity.centroCusto.cdProjeto';
+ empreendCentroCustoApropReceitaNomeCamposArray[5] = 'entity.nuCnpj';
+ var apropFin_centroCusto_empreend_cdEmpreendViewNomeCamposArray = empreendCentroCustoApropReceitaNomeCamposArray;
+ var apropFin_centroCusto_empreend_nmEmpreendNomeCamposArray = empreendCentroCustoApropReceitaNomeCamposArray;</script>
+
+<table class="spwInputSelect" width="100%" border="0" cellspacing="0" cellpadding="0" id="empreendCentroCustoApropReceita" idPai="null" filtroPai="null" url="spjGenericSearch.do?spwProxySearchURL=%2FsearchCentroCustoCPG.jsp&moduleName=%2FCAD" input-select="empreendCentroCustoCPG" property="null" name="apropFin.centroCusto.empreend.cdEmpreendView" title="Consulta de Centros de Custo" ctxPath="/sienge" multiplaSelecao="false"  useAction="false" bindings="&bind_entity.cdEmpreendView=apropFin.centroCusto.empreend.cdEmpreendView&bind_entity.nmEmpreend=apropFin.centroCusto.empreend.nmEmpreend&bind_entity.empreendPK.cdEmpreend=apropFin.apropFinPK.cdCentroCusto"  entityPKClass="empreendPK" idIframe="" altura="300" largura="500" useModulo="true" desabilitarSelecionados="false" carregaFilho="false" consultaSearchAoAbrir="true"><tbody>
+    <tr>
+										<td width="65">
+            <input type="text"  size="65" id="apropFin.centroCusto.empreend.cdEmpreendView" bindingReference="entity.cdEmpreendView" value="" formatType="NUMBER" formato="5" obrigatorio="true" rotulo="Centro de custo" allowZero="true" desformataOnSubmit="false" onkeypress="CN_KPS(this, event);" onblur="CN_BLR(this);" onkeydown="CN_KDN(this, event);" onmousemove="CN_MMOV(this, event);" onmouseout="CN_MOUT(this, event);" onmouseover="CN_MOV(this, event);" onfocus="CN_OFC(this, event);" onchange="IS_request('empreendCentroCustoCPG','/AjaxServlet.ajax', 'empreendCentroCustoApropReceita', 'apropFin.centroCusto.empreend.cdEmpreendView', this.value,'/sienge','spjGenericSearch.do?spwProxySearchURL=%2FsearchCentroCustoCPG.jsp&moduleName=%2FCAD', 'null', 'Consulta de Centros de Custo','300','500', '&bind_entity.cdEmpreendView=apropFin.centroCusto.empreend.cdEmpreendView&bind_entity.nmEmpreend=apropFin.centroCusto.empreend.nmEmpreend&bind_entity.empreendPK.cdEmpreend=apropFin.apropFinPK.cdCentroCusto', 'false', event, 'InputSelectAutoComplete', '','false'); " style="width:100%" input-select="empreendCentroCustoApropReceita" idIframe="" isInput="true" modified="false"></td>
+										<td >
+            <input type="text"  id="apropFin.centroCusto.empreend.nmEmpreend" bindingReference="entity.nmEmpreend" value="" formatType="TEXT" obrigatorio="true" rotulo="Centro de custo" onkeypress="CT_KPS(this, event);" onblur="CT_BLR(this);" onkeydown="CT_KDN(this, event);" onmousemove="CT_MMOV(this, event);" onmouseout="CT_MOUT(this, event);" onmouseover="CT_MOV(this, event);" onfocus="C_OFC(this, event);" onchange="IS_request('empreendCentroCustoCPG','/AjaxServlet.ajax', 'empreendCentroCustoApropReceita', 'apropFin.centroCusto.empreend.nmEmpreend', this.value,'/sienge','spjGenericSearch.do?spwProxySearchURL=%2FsearchCentroCustoCPG.jsp&moduleName=%2FCAD', 'null', 'Consulta de Centros de Custo','300','500', '&bind_entity.cdEmpreendView=apropFin.centroCusto.empreend.cdEmpreendView&bind_entity.nmEmpreend=apropFin.centroCusto.empreend.nmEmpreend&bind_entity.empreendPK.cdEmpreend=apropFin.apropFinPK.cdCentroCusto', 'false', event, 'InputSelectAutoComplete', '','false'); " style="width:100%" input-select="empreendCentroCustoApropReceita" idIframe="" isInput="true" modified="false"></td>
+										
+									
+        <td width="20" align="center"><img src="/sienge/imagens/base/botProcurar.png" width="16" height="17" border="0" title="Abre a consulta" onmouseover="IH_mOver(this)" onmouseout="IH_mOut(this)" onclick="IS_request('empreendCentroCustoCPG','/AjaxServlet.ajax', 'empreendCentroCustoApropReceita', 'apropFin.centroCusto.empreend.cdEmpreendView','','/sienge','spjGenericSearch.do?spwProxySearchURL=%2FsearchCentroCustoCPG.jsp&moduleName=%2FCAD', 'null', 'Consulta de Centros de Custo','300','500', '&bind_entity.cdEmpreendView=apropFin.centroCusto.empreend.cdEmpreendView&bind_entity.nmEmpreend=apropFin.centroCusto.empreend.nmEmpreend&bind_entity.empreendPK.cdEmpreend=apropFin.apropFinPK.cdCentroCusto', 'true', event, 'InputSelectSearchGrid','','false')" ><img src="/sienge/imagens/base/botProcurar-d.png" width="16" height="17" border="0" style="display:none" >
+        </td>
+    </tr>
+</tbody>
+</table>
+<script>
+
+</script>
+
+									<input type="hidden"  value="" style="width:100%" id="apropFin.apropFinPK.cdCentroCusto" isInput="true" modified="false">
+								</td>
+								<td width="100">&nbsp;</td>
+							</tr>
+							<tr>
+								<td align="right" width="150">
+									<font class="label">Plano financeiro*</font><b>:</b>
+								</td>
+								<td>
+									
+										
+										
+										
+										
+										
+									<script>
+
+var planoFinForMovApropReceitaNomeCamposArray = new Array();
+ planoFinForMovApropReceitaNomeCamposArray[0] = 'entity.cdContaMask';
+ planoFinForMovApropReceitaNomeCamposArray[1] = 'entity.nmConta';
+ planoFinForMovApropReceitaNomeCamposArray[2] = 'entity.tpConta';
+ planoFinForMovApropReceitaNomeCamposArray[3] = 'entity.flRedutora';
+ planoFinForMovApropReceitaNomeCamposArray[4] = 'entity.flAdiantamento';
+ planoFinForMovApropReceitaNomeCamposArray[5] = 'entity.planoFinPK.cdConta';
+ planoFinForMovApropReceitaNomeCamposArray[6] = 'entity.cdContaNmConta';
+ var apropFin_planoFin_cdContaMaskNomeCamposArray = planoFinForMovApropReceitaNomeCamposArray;
+ var apropFin_planoFin_nmContaNomeCamposArray = planoFinForMovApropReceitaNomeCamposArray;</script>
+
+<table class="spwInputSelect" width="100%" border="0" cellspacing="0" cellpadding="0" id="planoFinForMovApropReceita" idPai="null" filtroPai="null" url="CAD/searchPlanoFinForParam.do" input-select="planoFinForMov" property="null" name="apropFin.planoFin.cdContaMask" title="Consulta de Plano de Contas" ctxPath="/sienge" multiplaSelecao="false"  useAction="true" bindings="&bind_entity.cdContaMask=apropFin.planoFin.cdContaMask&bind_entity.nmConta=apropFin.planoFin.nmConta&bind_entity.tpConta=apropFin.planoFin.tpConta&bind_entity.flRedutora=apropFin.planoFin.flRedutora&bind_entity.planoFinPK.cdConta=apropFin.apropFinPK.cdConta"  entityPKClass="planofinPK" idIframe="" altura="300" largura="500" useModulo="true" desabilitarSelecionados="false" carregaFilho="false" consultaSearchAoAbrir="true"><tbody>
+    <tr>
+										<td width="20%">
+            <input type="text"  size="20%" id="apropFin.planoFin.cdContaMask" bindingReference="entity.cdContaMask" value="" formatType="TEXT" obrigatorio="true" rotulo="Plano financeiro" onkeypress="CT_KPS(this, event);" onblur="CT_BLR(this);maskPlanoFin_ONBLR(this)" onkeydown="CT_KDN(this, event);limitMaxLength(event,this)" onmousemove="CT_MMOV(this, event);" onmouseout="CT_MOUT(this, event);" onmouseover="CT_MOV(this, event);" onfocus="C_OFC(this, event);maskPlanoFin_ONFCS(this)" onchange="IS_request('planoFinForMov','/AjaxServlet.ajax', 'planoFinForMovApropReceita', 'apropFin.planoFin.cdContaMask', this.value,'/sienge','CAD/searchPlanoFinForParam.do', 'false', 'Consulta de Plano de Contas','300','500', '&bind_entity.cdContaMask=apropFin.planoFin.cdContaMask&bind_entity.nmConta=apropFin.planoFin.nmConta&bind_entity.tpConta=apropFin.planoFin.tpConta&bind_entity.flRedutora=apropFin.planoFin.flRedutora&bind_entity.planoFinPK.cdConta=apropFin.apropFinPK.cdConta', 'false', event, 'InputSelectAutoComplete', '','false'); " style="width:100%" input-select="planoFinForMovApropReceita" idIframe="" isInput="true" modified="false"></td>
+										<td >
+            <input type="text"  id="apropFin.planoFin.nmConta" bindingReference="entity.nmConta" value="" formatType="TEXT" obrigatorio="true" rotulo="Plano financeiro" onkeypress="CT_KPS(this, event);" onblur="CT_BLR(this);" onkeydown="CT_KDN(this, event);" onmousemove="CT_MMOV(this, event);" onmouseout="CT_MOUT(this, event);" onmouseover="CT_MOV(this, event);" onfocus="C_OFC(this, event);" onchange="IS_request('planoFinForMov','/AjaxServlet.ajax', 'planoFinForMovApropReceita', 'apropFin.planoFin.nmConta', this.value,'/sienge','CAD/searchPlanoFinForParam.do', 'false', 'Consulta de Plano de Contas','300','500', '&bind_entity.cdContaMask=apropFin.planoFin.cdContaMask&bind_entity.nmConta=apropFin.planoFin.nmConta&bind_entity.tpConta=apropFin.planoFin.tpConta&bind_entity.flRedutora=apropFin.planoFin.flRedutora&bind_entity.planoFinPK.cdConta=apropFin.apropFinPK.cdConta', 'false', event, 'InputSelectAutoComplete', '','false'); " style="width:100%" input-select="planoFinForMovApropReceita" idIframe="" isInput="true" modified="false"></td>
+										
+										
+										
+									
+        <td width="20" align="center"><img src="/sienge/imagens/base/botProcurar.png" width="16" height="17" border="0" title="Abre a consulta" onmouseover="IH_mOver(this)" onmouseout="IH_mOut(this)" onclick="abrirConsultaPorLink(this,'CAD/searchPlanoFinForParam.do',500,300,'Consulta de Plano de Contas','planoFinForMovApropReceita','false','planoFinForMov','&bind_entity.cdContaMask=apropFin.planoFin.cdContaMask&bind_entity.nmConta=apropFin.planoFin.nmConta&bind_entity.tpConta=apropFin.planoFin.tpConta&bind_entity.flRedutora=apropFin.planoFin.flRedutora&bind_entity.planoFinPK.cdConta=apropFin.apropFinPK.cdConta','','false')" ><img src="/sienge/imagens/base/botProcurar-d.png" width="16" height="17" border="0" style="display:none" >
+        </td>
+    </tr>
+</tbody>
+</table>
+<script>
+
+</script>
+
+									<input type="hidden"  value="" id="apropFin.planoFin.flRedutora" isInput="true" modified="false">
+									<input type="hidden"  value="" id="apropFin.planoFin.tpConta" isInput="true" modified="false">
+									<input type="hidden"  value="" id="apropFin.apropFinPK.cdConta" isInput="true" modified="false">
+								</td>
+								<td width="100">&nbsp;</td>
+							</tr>
+							<tr>
+								<td align="right" width="150">
+									<font class="label">Valor*</font><b>:</b>
+								</td>
+								<td>
+									<input type="text" id="apropFin.vlApropriado" value="" formatType="NUMBER" formato="$12.2" obrigatorio="true" rotulo="Valor" allowZero="true" desformataOnSubmit="false" onkeypress="CN_KPS(this, event);" onblur="CN_BLR(this);" onkeydown="CN_KDN(this, event);" onmousemove="CN_MMOV(this, event);" onmouseout="CN_MOUT(this, event);" onmouseover="CN_MOV(this, event);" onfocus="CN_OFC(this, event);" onchange="calculaPeApropriadoApropFinReceitaGridForm(this)" style="width: 169px;" class="aR" isInput="true" modified="false">
+								</td>
+								<td width="100">&nbsp;</td>
+							</tr>
+							<tr>
+								<td align="right" width="150">
+									<font class="label">Percentual*</font><b>:</b>
+								</td>
+								<td>
+									<input type="text" id="apropFin.peApropriado" value="" formatType="NUMBER" formato="3.12" obrigatorio="true" rotulo="Percentual" allowZero="true" desformataOnSubmit="false" onkeypress="CN_KPS(this, event);" onblur="CN_BLR(this);" onkeydown="CN_KDN(this, event);" onmousemove="CN_MMOV(this, event);" onmouseout="CN_MOUT(this, event);" onmouseover="CN_MOV(this, event);" onfocus="CN_OFC(this, event);" onchange="calculaVlApropriadoApropFinReceitaGridForm(this)" style="width: 169px;" class="aR" isInput="true" modified="false">
+								</td>
+								<td width="100">&nbsp;</td>
+							</tr>
+						</table>
+					</td><td></td>
+</tr>
+<tr>
+<td align="right">
+<span class="spwButtonMain"onclick="onClickButtonSpan(event);" onmouseout="onMouseOutButtonSpan(event)" onmouseover="onMouseOverButtonSpan(event)"><span> 	<button type="button" id="ApropFinReceitaFormConfirmar" accesskey="C" class="spwBtButtonDefault"  onmouseover="B_mOver(this)" onmouseout="B_mOut(this)" onclick="GF_inserirNovaLinha('ApropFinReceita');" style="margin: 2"><u>C</u>onfirmar
+</span></span></td><td></td>
+</tr>
+<tr height="15"><td></td><td></td></tr></table>
+</td>
+</tr>
+  <tr>
+    <td>
+      <table width="100%" border="0" cellpadding="1" cellspacing="0" class="spwRodapeGridRound" >
+        <tr >
+          <td>&nbsp;Quantidade de registros: <b id="textQtLinhasApropFinReceita">0</b></td>
+          <td align="right">          <span class="spwButtonGridMain"onclick="onClickButtonSpan(event);" onmouseout="onMouseOutButtonSpan(event)" onmouseover="onMouseOverButtonSpan(event)"><span><input type="button" id="btNovaLinhaApropFinReceita"  value="Adicionar" onClick='GF_abrirGridForm("ApropFinReceita")' class="spwBotaoGrid" fieldFocus="apropFinReceita[-1].apropFin.vlApropriado_-1" onmouseover="B_mOver(this)" onmouseout="B_mOut(this)"></span></span>&nbsp;          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+</div></div> 
+				<br/>
+			
+</div>
+<script>
+jQuery(function() {var alternarMostrarEsconder = function() {if (jQuery(this).parents('div.subTitulo').next('div').is(':visible')) {		jQuery(this).parents('div.subTitulo').next('div').slideUp();  
+		jQuery(this).attr('src','/sienge/imagens/base/toggleDown.png');  
+		IH_mOver(this); 
+	} else {		jQuery(this).parents('div.subTitulo').next('div').slideDown();		jQuery(this).attr('src','/sienge/imagens/base/toggleUp.png'); 		IH_mOver(this); 
+	}};jQuery('img[name=toggleFiltro]').unbind('click');jQuery('img[name=toggleFiltro]').click(alternarMostrarEsconder); 
+});</script>
+
+		</div>
+		
+		<!-- ############################################################ -->
+		<!-- ################# APROPRIAÇÃO POR OBRA ##################### -->
+		<!-- ############################################################ -->
+		<div id="divApropObra" style="display:none">
+			
+<div class="subTitulo">
+ Apropriação de Despesas por Obra
+ <span name="divFiltro">
+<img name="toggleFiltro" src="/sienge/imagens/base/toggleDown.png" onmouseover="IH_toggleOver(this)" onmouseout="IH_toggleOut(this)" />
+</span>
+</div>
+<div id="label.header.cxa.aprop.desp.obra" subtitleDiv="true"  style="display:none;" >
+				<style type="text/css"><!--
+.heightLayerApropObra { height:184px}
+.heightTableApropObra { height:185px}
+@media print{
+   .heightLayerApropObra { height:auto; }
+   .heightTableApropObra { height:auto; }
+}
+table#tabelaApropObra tr td { 
+ border-bottom: 1px solid #f2f2f2; 
+} 
+.heightTableApropObra { 
+ border-left: 1px solid #C1C1C1; 
+}
+#laApropObra {
+ background: #FFF; 
+}
+--></style>
+<div class="wrapperGridHeader sienge-grid grid"> 
+<div class="wrapperGridFooter"> 
+<table width="100%" border="0" cellpadding="0" style="table-layout:fixed" cellspacing="0" class="spwTabelaGrid" nmGrid="ApropObra" indexed="true" mapped="false" postAllRows="true" tipoGrid="Grid" id="ApropObra">
+  <tr>
+    <td>
+      <table width="100%" border="0" cellpadding="1" cellspacing="0" bordercolor="#CCCCCC" height="19px" style="table-layout:fixed">
+        <tr>
+  <td width="11" class="spwCabecalhoGrid noPrint"  >&nbsp;</td>
+        <td  id="ApropObra0"  style="display: none"  class="spwCabecalhoGrid "  onmouseover="cabecalhoGrid_mOver(this);" onmouseout="cabecalhoGrid_mOut(this);" onmousedown="cabecalhoGrid_Click(this);" onclick="sortGrid(document,this, 'ApropObra0');"  > <b></b></td>
+        <td  id="ApropObra1"  width="23%"  class="spwCabecalhoGrid "  onmouseover="cabecalhoGrid_mOver(this);" onmouseout="cabecalhoGrid_mOut(this);" onmousedown="cabecalhoGrid_Click(this);" onclick="sortGrid(document,this, 'ApropObra1');"  > <b>Obra</b></td>
+        <td  id="ApropObra2"  width="23%"  class="spwCabecalhoGrid "  onmouseover="cabecalhoGrid_mOver(this);" onmouseout="cabecalhoGrid_mOut(this);" onmousedown="cabecalhoGrid_Click(this);" onclick="sortGrid(document,this, 'ApropObra2');"  > <b>Unidade construtiva</b></td>
+        <td  id="ApropObra3"  width="*"  class="spwCabecalhoGrid "  onmouseover="cabecalhoGrid_mOver(this);" onmouseout="cabecalhoGrid_mOut(this);" onmousedown="cabecalhoGrid_Click(this);" onclick="sortGrid(document,this, 'ApropObra3');"  > <b>Item do orçamento</b></td>
+        <td  id="ApropObra4"  width="142"  class="spwCabecalhoGrid aR"  onmouseover="cabecalhoGrid_mOver(this);" onmouseout="cabecalhoGrid_mOut(this);" onmousedown="cabecalhoGrid_Click(this);" onclick="sortGrid(document,this, 'ApropObra4');"  > <b>Valor</b></td>
+        <td  id="ApropObra5"  width="112"  class="spwCabecalhoGrid aR"  onmouseover="cabecalhoGrid_mOver(this);" onmouseout="cabecalhoGrid_mOut(this);" onmousedown="cabecalhoGrid_Click(this);" onclick="sortGrid(document,this, 'ApropObra5');"  > <b>Percentual</b></td>
+        <td  width="20" class="spwCabecalhoGrid noPrint">&nbsp;</td>
+        <td  width="20" class="spwCabecalhoGrid noPrint">&nbsp;</td>
+  <td width="17" class="spwCabecalhoGrid noPrint">&nbsp;</td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+       <div class="spwLayerGrid heightLayerApropObra" id="laApropObra" >
+      <table width="100%" class="heightTableApropObra" cellspacing=0 cellpadding=0>
+	   <tr><td valign="top">
+      <table width="100%" border="0" cellpadding="0" cellspacing="0">
+        <tr>
+          <td valign="top">
+            <table width="100%" border="0" cellpadding="1" cellspacing="0" bordercolor="#CCCCCC" style="table-layout:fixed" id="tabelaApropObra">
+<tr id="linhaApropObra_-1" linha="true"  style="display: none" >
+  <td width="11" class="spwCelulaGrid noPrint spwLinhaGridImpar" >
+    <img src="/sienge/imagens/base/estado.gif" width="9" height="9px" id="apropObra[-1].estadoApropObra_-1" estado="true">
+    <input id="apropObra[-1].status_-1" type="hidden" value="" >
+  </td>
+<td  class="spwCelulaGrid "  style="display: none"  ><input type="hidden" id="apropObra[-1].apropObraPK.nuLancamento_-1" value=""><input type="hidden" id="apropObra[-1].apropObraPK.cdObra_-1" value=""><input type="hidden" id="apropObra[-1].apropObraPK.cdUnidConstObra_-1" value=""><input type="hidden" id="apropObra[-1].apropObraPK.nuVersao_-1" value=""><input type="hidden" id="apropObra[-1].apropObraPK.nuSequencial_-1" value=""><input type="hidden" id="apropObra[-1].planilhaOrc.unidConstObra.obra.empreend.nmEmpreend_-1" value=""><input type="hidden" id="apropObra[-1].planilhaOrc.unidConstObra.obra.empreend.cdEmpreendView_-1" value=""><input type="hidden" id="apropObra[-1].planilhaOrc.unidConstObra.unidConstObraPK.cdUnidConstObra_-1" value=""><input type="hidden" id="apropObra[-1].planilhaOrc.unidConstObra.nmUnidConstObra_-1" value=""><input type="hidden" id="apropObra[-1].planilhaOrc.referencia_-1" value=""><input type="hidden" id="apropObra[-1].planilhaOrc.dePlanilha_-1" value=""><input type="hidden" id="apropObra[-1].planilhaOrc.nmItem_-1" value=""><input type="hidden" id="apropObra[-1].planilhaOrc.cdTipoObra_-1" value=""><input type="hidden" id="apropObra[-1].planilhaOrc.cdNivelPlanilha_-1" value=""><input type="hidden" id="apropObra[-1].planilhaOrc.flBloqueadoApropriacao_-1" value=""></td><td  class="spwCelulaGrid "  width="23%"  ><input type="text" id="apropObra[-1].planilhaOrc.unidConstObra.obra.empreend.empreendStr_-1" value="null" formatType="TEXT" obrigatorio="true" rotulo="Obra" onkeypress="CT_KPS(this, event);" onblur="CGRID_BLR(this);CT_BLR(this);GF_onblur(this,event)" onkeydown="CGRID_KDN(this, event);CT_KDN(this, event);" onmousemove="CT_MMOV(this, event);" onmouseout="CT_MOUT(this, event);" onmouseover="CT_MOV(this, event);" onfocus="CGRID_FCS(this);C_OFC(this, event);GF_onfocus(this,event);" readonly="readonly" style="width:100%" class="spwCampoTextoGrid alignLeft disabled spwLinhaGridImpar" onchange="CGRID_CHG(this);" tabindex="-1"></td><td  class="spwCelulaGrid "  width="23%"  ><input type="text" id="apropObra[-1].planilhaOrc.unidConstObra.unidConstObraStr_-1" value="null" formatType="TEXT" obrigatorio="true" rotulo="Unidade construtiva" onkeypress="CT_KPS(this, event);" onblur="CGRID_BLR(this);CT_BLR(this);GF_onblur(this,event)" onkeydown="CGRID_KDN(this, event);CT_KDN(this, event);" onmousemove="CT_MMOV(this, event);" onmouseout="CT_MOUT(this, event);" onmouseover="CT_MOV(this, event);" onfocus="CGRID_FCS(this);C_OFC(this, event);GF_onfocus(this,event);" readonly="readonly" style="width:100%;" class="spwCampoTextoGrid alignLeft disabled spwLinhaGridImpar" onchange="CGRID_CHG(this);" tabindex="-1"></td><td  class="spwCelulaGrid "  width="*"  ><input type="text" id="apropObra[-1].planilhaOrc.planilhaOrcStr_-1" value="null" formatType="TEXT" obrigatorio="true" rotulo="Item do orçamento" onkeypress="CT_KPS(this, event);" onblur="CGRID_BLR(this);CT_BLR(this);GF_onblur(this,event)" onkeydown="CGRID_KDN(this, event);CT_KDN(this, event);" onmousemove="CT_MMOV(this, event);" onmouseout="CT_MOUT(this, event);" onmouseover="CT_MOV(this, event);" onfocus="CGRID_FCS(this);C_OFC(this, event);GF_onfocus(this,event);" readonly="readonly" style="width:100%" class="spwCampoTextoGrid alignLeft disabled spwLinhaGridImpar" onchange="CGRID_CHG(this);" tabindex="-1"></td><td  class="spwCelulaGrid aR"  width="142"  ><input type="text" id="apropObra[-1].vlApropObra_-1" value="null" formatType="NUMBER" formato="-$.2" obrigatorio="true" rotulo="Valor" allowZero="true" desformataOnSubmit="false" onkeypress="CN_KPS(this, event);" onblur="CGRID_BLR(this);CN_BLR(this);GF_onblur(this,event)" onkeydown="CGRID_KDN(this, event);CN_KDN(this, event);" onmousemove="CN_MMOV(this, event);" onmouseout="CN_MOUT(this, event);" onmouseover="CN_MOV(this, event);" onfocus="CGRID_FCS(this);CN_OFC(this, event);GF_onfocus(this,event);" onchange="CGRID_CHG(this);calculaPeApropriadoApropObra(this, event)" style="width:100%" class="spwCampoTextoGrid aR spwLinhaGridImpar"></td><td  class="spwCelulaGrid aR"  width="112"  ><input type="text" id="apropObra[-1].peApropObra_-1" value="null" formatType="NUMBER" formato="-$3.12" obrigatorio="true" rotulo="Percentual" allowZero="true" desformataOnSubmit="false" onkeypress="CN_KPS(this, event);" onblur="CGRID_BLR(this);CN_BLR(this);GF_onblur(this,event)" onkeydown="CGRID_KDN(this, event);CN_KDN(this, event);" onmousemove="CN_MMOV(this, event);" onmouseout="CN_MOUT(this, event);" onmouseover="CN_MOV(this, event);" onfocus="CGRID_FCS(this);CN_OFC(this, event);GF_onfocus(this,event);" onchange="CGRID_CHG(this);calculaVlApropriadoApropObra(this, event)" style="width:100%" class="spwCampoTextoGrid aR spwLinhaGridImpar"></td><td  class="spwCelulaGrid noPrint " width="20"><img src="/sienge/imagens/base/botEditGrid.png" id="apropObra[-1].editar_-1"  onclick="openGridForm(this)" width="16" height="16" border="0"  class="spwImagemEditarGrid" onmouseover="IH_mOver(this)" onmouseout="IH_mOut(this)" title="Abre a edição do registro" disableOnCreate="false"></td><td  class="spwCelulaGrid noPrint " width="20"><img src="/sienge/imagens/base/botExcluirGrid.png" id="apropObra[-1].excluir_-1"  onclick="BEG_KPS(this);" width="16" height="16" border="0"  class="spwImagemExcluirGrid" onmouseover="IH_mOver(this)" onmouseout="IH_mOut(this)" title="Exclui o registro" disableOnCreate="false"></td></tr>
+<tr height="1px" id="trWidthBaseApropObra" class="noPrint">
+<td width="11" ></td>
+  <td width="23%"></td>
+  <td width="23%"></td>
+  <td width="*"></td>
+  <td width="142"></td>
+  <td width="112"></td>
+  <td width="20"></td>
+  <td width="20"></td>
+</tr>
+            </table>
+          </td>
+        </tr>
+      </table>
+      </td></tr>
+      </table>
+      </div>
+    </td>
+  </tr>
+<tr>
+<td>
+<table id="ApropObraForm" width="100%" class="spwGridForm" border="0" cellpadding="1" cellspacing="0" style="display:none;" editable="true">
+<tr>
+<td align="right" width="150">
+</td>
+<td colspan="4" align="right">
+<img src="/sienge/imagens/base/gridFormToggle-c.png" onclick="GF_toggle(this)"onmouseover="IH_toggleOver(this)" onmouseout="IH_toggleOut(this)"divId="ApropObraForm" width="15" height="15px" title="Encolher" id="ApropObraFormToggle">
+</td>
+</tr>
+<tr>
+<td width="100%">
+
+					<table width="100%" border="0">
+						<tr>
+							<td>
+								<table width="100%">
+									<tr>
+										<td align="right" width="150">
+											<font class="label">Obra*</font><b>:</b></td>
+										<td>
+											
+												
+												
+										    <script>
+
+var empreendDBMovimetacaoNomeCamposArray = new Array();
+ empreendDBMovimetacaoNomeCamposArray[0] = 'empreend.cdEmpreendView';
+ empreendDBMovimetacaoNomeCamposArray[1] = 'empreend.nmEmpreend';
+ empreendDBMovimetacaoNomeCamposArray[2] = 'empreend.empreendPK.cdEmpreend';
+ empreendDBMovimetacaoNomeCamposArray[3] = 'empreend.obra.tpNivelApropriacao';
+ empreendDBMovimetacaoNomeCamposArray[4] = 'empreend.obra.mascaraForReferencia';
+ empreendDBMovimetacaoNomeCamposArray[5] = 'empreend.obra.obraPK.cdObra';
+ var planilhaOrc_unidConstObra_obra_empreend_cdEmpreendViewNomeCamposArray = empreendDBMovimetacaoNomeCamposArray;
+ var planilhaOrc_unidConstObra_obra_empreend_nmEmpreendNomeCamposArray = empreendDBMovimetacaoNomeCamposArray;</script>
+
+<table class="spwInputSelect" width="100%" border="0" cellspacing="0" cellpadding="0" id="empreendDBMovimetacao" idPai="empresaDB" filtroPai="entity.cdEmpresa" url="spjGenericSearch.do?spwProxySearchURL=%2FsearchEmpreendObraHistoricoCotacoes.jsp&moduleName=%2FCAD" input-select="empreendDBMovimetacaoComFiltroSituacaoObraCadMovimento" property="null" name="planilhaOrc.unidConstObra.obra.empreend.cdEmpreendView" title="Consulta de Obra" ctxPath="/sienge" multiplaSelecao="false"  useAction="false" bindings=""  entityPKClass="empreendPK" idIframe="" altura="300" largura="500" useModulo="true" desabilitarSelecionados="false" carregaFilho="false" consultaSearchAoAbrir="true"><tbody>
+    <tr>
+												<td width="65">
+            <input type="text"  size="65" id="planilhaOrc.unidConstObra.obra.empreend.cdEmpreendView" value="" formatType="TEXT" formato="5" obrigatorio="true" rotulo="Obra" onkeypress="CT_KPS(this, event);" onblur="CT_BLR(this);" onkeydown="CT_KDN(this, event);" onmousemove="CT_MMOV(this, event);" onmouseout="CT_MOUT(this, event);" onmouseover="CT_MOV(this, event);" onfocus="C_OFC(this, event);" onchange="IS_request('empreendDBMovimetacaoComFiltroSituacaoObraCadMovimento','/AjaxServlet.ajax', 'empreendDBMovimetacao', 'planilhaOrc.unidConstObra.obra.empreend.cdEmpreendView', this.value,'/sienge','spjGenericSearch.do?spwProxySearchURL=%2FsearchEmpreendObraHistoricoCotacoes.jsp&moduleName=%2FCAD', 'null', 'Consulta de Obra','300','500', '', 'false', event, 'InputSelectAutoComplete', '','false'); " style="width:100%" input-select="empreendDBMovimetacao" idIframe="" isInput="true" modified="false"></td>
+												<td >
+            <input type="text"  id="planilhaOrc.unidConstObra.obra.empreend.nmEmpreend" value="" formatType="TEXT" obrigatorio="true" rotulo="Obra" onkeypress="CT_KPS(this, event);" onblur="CT_BLR(this);" onkeydown="CT_KDN(this, event);" onmousemove="CT_MMOV(this, event);" onmouseout="CT_MOUT(this, event);" onmouseover="CT_MOV(this, event);" onfocus="C_OFC(this, event);" onchange="IS_request('empreendDBMovimetacaoComFiltroSituacaoObraCadMovimento','/AjaxServlet.ajax', 'empreendDBMovimetacao', 'planilhaOrc.unidConstObra.obra.empreend.nmEmpreend', this.value,'/sienge','spjGenericSearch.do?spwProxySearchURL=%2FsearchEmpreendObraHistoricoCotacoes.jsp&moduleName=%2FCAD', 'null', 'Consulta de Obra','300','500', '', 'false', event, 'InputSelectAutoComplete', '','false'); " style="width:100%" input-select="empreendDBMovimetacao" idIframe="" isInput="true" modified="false"></td>
+										    
+        <td width="20" align="center"><img src="/sienge/imagens/base/botProcurar.png" width="16" height="17" border="0" title="Abre a consulta" onmouseover="IH_mOver(this)" onmouseout="IH_mOut(this)" onclick="IS_request('empreendDBMovimetacaoComFiltroSituacaoObraCadMovimento','/AjaxServlet.ajax', 'empreendDBMovimetacao', 'planilhaOrc.unidConstObra.obra.empreend.cdEmpreendView','','/sienge','spjGenericSearch.do?spwProxySearchURL=%2FsearchEmpreendObraHistoricoCotacoes.jsp&moduleName=%2FCAD', 'null', 'Consulta de Obra','300','500', '', 'true', event, 'InputSelectSearchGrid','','false')" ><img src="/sienge/imagens/base/botProcurar-d.png" width="16" height="17" border="0" style="display:none" >
+        </td>
+    </tr>
+</tbody>
+</table>
+<script>
+IS_registraFilho('empresaDB', 'empreendDBMovimetacao');
+</script>
+
+										    <input type="hidden"  value="" id="planilhaOrc.unidConstObra.obra.mascaraForReferencia" isInput="true" modified="false">
+										    <input type="hidden"  value="" id="apropObraPK.cdObra" isInput="true" modified="false">
+										</td>
+										<td width="100">&nbsp;</td>
+									</tr>
+									<tr>
+										<td align="right" width="150">
+											<font class="label">Unidade construtiva*</font><b>:</b></td>
+										<td>
+											
+												
+												
+											<script>
+
+var consUnidadeObraNomeCamposArray = new Array();
+ consUnidadeObraNomeCamposArray[0] = 'unidadeObra.unidConstObraPK.cdObra';
+ consUnidadeObraNomeCamposArray[1] = 'unidadeObra.unidConstObraPK.cdUnidConstObra';
+ consUnidadeObraNomeCamposArray[2] = 'unidadeObra.nmUnidConstObra';
+ consUnidadeObraNomeCamposArray[3] = 'unidadeObra.unidConstObraStr';
+ var planilhaOrc_unidConstObra_unidConstObraPK_cdUnidConstObraNomeCamposArray = consUnidadeObraNomeCamposArray;
+ var planilhaOrc_unidConstObra_nmUnidConstObraNomeCamposArray = consUnidadeObraNomeCamposArray;</script>
+
+<table class="spwInputSelect" width="100%" border="0" cellspacing="0" cellpadding="0" id="consUnidadeObra" idPai="empreendDBMovimetacao" filtroPai="apropObraPK.cdObra" url="spjGenericSearch.do?spwProxySearchURL=%2FsearchUnidConstObra.jsp&moduleName=%2FCAD" input-select="cadUnidConstObraComFiltroSituacaoLiberada" property="null" name="planilhaOrc.unidConstObra.unidConstObraPK.cdUnidConstObra" title="Consulta de Unidades Construtivas" ctxPath="/sienge" multiplaSelecao="false"  useAction="false" bindings=""  entityPKClass="unidconstobraPK" idIframe="" altura="300" largura="500" useModulo="true" desabilitarSelecionados="false" carregaFilho="false" consultaSearchAoAbrir="true"><tbody>
+    <tr>
+												<td width="65">
+            <input type="text"  size="65" id="planilhaOrc.unidConstObra.unidConstObraPK.cdUnidConstObra" value="" formatType="NUMBER" formato="4" obrigatorio="true" rotulo="Unidade construtiva" allowZero="true" desformataOnSubmit="false" onkeypress="CN_KPS(this, event);" onblur="CN_BLR(this);" onkeydown="CN_KDN(this, event);" onmousemove="CN_MMOV(this, event);" onmouseout="CN_MOUT(this, event);" onmouseover="CN_MOV(this, event);" onfocus="CN_OFC(this, event);" onchange="IS_request('cadUnidConstObraComFiltroSituacaoLiberada','/AjaxServlet.ajax', 'consUnidadeObra', 'planilhaOrc.unidConstObra.unidConstObraPK.cdUnidConstObra', this.value,'/sienge','spjGenericSearch.do?spwProxySearchURL=%2FsearchUnidConstObra.jsp&moduleName=%2FCAD', 'null', 'Consulta de Unidades Construtivas','300','500', '', 'false', event, 'InputSelectAutoComplete', '','false'); " style="width:100%" id="planilhaOrc.unidConstObra.unidConstObraPK.cdUnidConstObra" input-select="consUnidadeObra" idIframe="" isInput="true" modified="false"></td>
+												<td >
+            <input type="text"  id="planilhaOrc.unidConstObra.nmUnidConstObra" value="" formatType="TEXT" obrigatorio="true" rotulo="Unidade construtiva" onkeypress="CT_KPS(this, event);" onblur="CT_BLR(this);" onkeydown="CT_KDN(this, event);" onmousemove="CT_MMOV(this, event);" onmouseout="CT_MOUT(this, event);" onmouseover="CT_MOV(this, event);" onfocus="C_OFC(this, event);" onchange="IS_request('cadUnidConstObraComFiltroSituacaoLiberada','/AjaxServlet.ajax', 'consUnidadeObra', 'planilhaOrc.unidConstObra.nmUnidConstObra', this.value,'/sienge','spjGenericSearch.do?spwProxySearchURL=%2FsearchUnidConstObra.jsp&moduleName=%2FCAD', 'null', 'Consulta de Unidades Construtivas','300','500', '', 'false', event, 'InputSelectAutoComplete', '','false'); " style="width:100%" input-select="consUnidadeObra" idIframe="" isInput="true" modified="false"></td>
+											
+        <td width="20" align="center"><img src="/sienge/imagens/base/botProcurar.png" width="16" height="17" border="0" title="Abre a consulta" onmouseover="IH_mOver(this)" onmouseout="IH_mOut(this)" onclick="IS_request('cadUnidConstObraComFiltroSituacaoLiberada','/AjaxServlet.ajax', 'consUnidadeObra', 'planilhaOrc.unidConstObra.unidConstObraPK.cdUnidConstObra','','/sienge','spjGenericSearch.do?spwProxySearchURL=%2FsearchUnidConstObra.jsp&moduleName=%2FCAD', 'null', 'Consulta de Unidades Construtivas','300','500', '', 'true', event, 'InputSelectSearchGrid','','false')" ><img src="/sienge/imagens/base/botProcurar-d.png" width="16" height="17" border="0" style="display:none" >
+        </td>
+    </tr>
+</tbody>
+</table>
+<script>
+IS_registraFilho('empreendDBMovimetacao', 'consUnidadeObra');
+</script>
+
+										</td>
+										<td width="100">&nbsp;</td>
+									</tr>
+									<tr>
+										<td align="right" width="150">
+											<font class="label">Item do orçamento*</font><b>:</b>
+										</td>
+										<td>
+											
+												
+												
+											<script>
+
+var consOrcamentoNomeCamposArray = new Array();
+ consOrcamentoNomeCamposArray[0] = 'planilhaOrc.cdReferencia';
+ consOrcamentoNomeCamposArray[1] = 'planilhaOrc.dePlanilha';
+ consOrcamentoNomeCamposArray[2] = 'planilhaOrc.cdNivelPlanilha';
+ consOrcamentoNomeCamposArray[3] = 'planilhaOrc.cdTipoObra';
+ consOrcamentoNomeCamposArray[4] = 'planilhaOrc.planilhaOrcPK.cdObra';
+ consOrcamentoNomeCamposArray[5] = 'planilhaOrc.planilhaOrcPK.cdUnidConstObra';
+ consOrcamentoNomeCamposArray[6] = 'planilhaOrc.planilhaOrcPK.nuVersao';
+ consOrcamentoNomeCamposArray[7] = 'planilhaOrc.planilhaOrcPK.nuSequencial';
+ consOrcamentoNomeCamposArray[8] = 'planilhaOrc.flBloqueadoApropriacao';
+ var planilhaOrc_referenciaNomeCamposArray = consOrcamentoNomeCamposArray;
+ var planilhaOrc_nmItemNomeCamposArray = consOrcamentoNomeCamposArray;</script>
+
+<table class="spwInputSelect" width="100%" border="0" cellspacing="0" cellpadding="0" id="consOrcamento" idPai="consUnidadeObra" filtroPai="planilhaOrc.unidConstObra.unidConstObraPK.cdUnidConstObra" url="ORC/searchOrcamentoToApropGeral.do" input-select="orcPlanilhaOrcForApropGeral" property="null" name="planilhaOrc.referencia" title="Consulta de Itens do Orçamento" ctxPath="/sienge" multiplaSelecao="false"  useAction="true" bindings=""  entityPKClass="planilhaorcPK" idIframe="" altura="350" largura="500" useModulo="true" desabilitarSelecionados="false" carregaFilho="false" consultaSearchAoAbrir="true"><tbody>
+    <tr>
+												<td width="20%">
+            <input type="text"  size="20%" id="planilhaOrc.referencia" value="" formatType="MASK" formato="00.000.000.000" obrigatorio="true" rotulo="Item" minLength="0" onkeypress="CM_KPS(this, event);" onblur="CM_BLR(this);" onkeydown="CM_KDN(this, event);" onkeyup="CM_KUP(this, event);" onmousemove="CM_MMOV(this, event);" onmouseout="CM_MOUT(this, event);" onmouseover="CM_MOV(this, event);" onfocus="C_OFC(this, event);" onchange="IS_request('orcPlanilhaOrcForApropGeral','/AjaxServlet.ajax', 'consOrcamento', 'planilhaOrc.referencia', this.value,'/sienge','ORC/searchOrcamentoToApropGeral.do', 'null', 'Consulta de Itens do Orçamento','350','500', '', 'false', event, 'InputSelectAutoComplete', '','false'); " readonly="readonly" style="width:100%" input-select="consOrcamento" idIframe="" isInput="true" modified="false"></td>
+												<td >
+            <input type="text"  id="planilhaOrc.nmItem" value="" formatType="TEXT" obrigatorio="true" onkeypress="CT_KPS(this, event);" onblur="CT_BLR(this);" onkeydown="CT_KDN(this, event);" onmousemove="CT_MMOV(this, event);" onmouseout="CT_MOUT(this, event);" onmouseover="CT_MOV(this, event);" onfocus="C_OFC(this, event);" onchange="IS_request('orcPlanilhaOrcForApropGeral','/AjaxServlet.ajax', 'consOrcamento', 'planilhaOrc.nmItem', this.value,'/sienge','ORC/searchOrcamentoToApropGeral.do', 'null', 'Consulta de Itens do Orçamento','350','500', '', 'false', event, 'InputSelectAutoComplete', '','false'); " readonly="readonly" style="width:100%" input-select="consOrcamento" idIframe="" isInput="true" modified="false"></td>
+											
+        <td width="20" align="center"><img src="/sienge/imagens/base/botProcurar.png" width="16" height="17" border="0" title="Abre a consulta" onmouseover="IH_mOver(this)" onmouseout="IH_mOut(this)" onclick="abrirConsultaPorLink(this,'ORC/searchOrcamentoToApropGeral.do?'+getFilterValue(document.getElementById('consOrcamento'),document,'&')+'',500,350,'Consulta de Itens do Orçamento','consOrcamento','false','orcPlanilhaOrcForApropGeral','','','false')" ><img src="/sienge/imagens/base/botProcurar-d.png" width="16" height="17" border="0" style="display:none" >
+        </td>
+    </tr>
+</tbody>
+</table>
+<script>
+IS_registraFilho('consUnidadeObra', 'consOrcamento');
+</script>
+
+											<input type="hidden"  value="" id="apropObraPK.nuSequencial" isInput="true" modified="false">
+											<input type="hidden"  value="" id="planilhaOrc.cdNivelPlanilha" isInput="true" modified="false">
+											<input type="hidden"  value="" id="planilhaOrc.cdTipoObra" isInput="true" modified="false">
+											<input type="hidden"  value="" id="planilhaOrc.flBloqueadoApropriacao" isInput="true" modified="false">
+											<input type="hidden"  value="" id="planilhaOrc.planilhaOrcPK.nuVersao" isInput="true" modified="false">
+										</td>
+										<td width="100">&nbsp;</td>
+									</tr>
+									<tr>
+										<td align="right" width="150">
+											<font class="label">Valor*</font><b>:</b></td>
+										<td>
+											<input type="text" id="vlApropObra" value="" formatType="NUMBER" formato="-$12.2" obrigatorio="true" allowZero="true" desformataOnSubmit="false" onkeypress="CN_KPS(this, event);" onblur="CN_BLR(this);" onkeydown="CN_KDN(this, event);" onmousemove="CN_MMOV(this, event);" onmouseout="CN_MOUT(this, event);" onmouseover="CN_MOV(this, event);" onfocus="CN_OFC(this, event);" onchange="calculaPeApropriadoApropObraGridForm(this)" style="width: 169px;" class="aR" isInput="true" modified="false">
+										</td>
+										<td width="100">&nbsp;</td>
+									</tr>
+									<tr>
+										<td align="right" width="150">
+											<font class="label">Percentual*</font><b>:</b></td>
+										<td>
+											<input type="text" id="peApropObra" value="" formatType="NUMBER" formato="3.12" obrigatorio="true" rotulo="Percentual" allowZero="true" desformataOnSubmit="false" onkeypress="CN_KPS(this, event);" onblur="CN_BLR(this);" onkeydown="CN_KDN(this, event);" onmousemove="CN_MMOV(this, event);" onmouseout="CN_MOUT(this, event);" onmouseover="CN_MOV(this, event);" onfocus="CN_OFC(this, event);" onchange="calculaVlApropriadoApropObra(this)" style="width: 169px;" class="aR" isInput="true" modified="false">
+										</td>
+										<td width="100">&nbsp;</td>
+									</tr>
+								</table>
+								<br>
+							</td>
+						</tr>
+					</table>
+				</td><td></td>
+</tr>
+<tr>
+<td align="right">
+<span class="spwButtonMain"onclick="onClickButtonSpan(event);" onmouseout="onMouseOutButtonSpan(event)" onmouseover="onMouseOverButtonSpan(event)"><span> 	<button type="button" id="ApropObraFormConfirmar" accesskey="C" class="spwBtButtonDefault"  onmouseover="B_mOver(this)" onmouseout="B_mOut(this)" onclick="GF_inserirNovaLinha('ApropObra');" style="margin: 2"><u>C</u>onfirmar
+</span></span></td><td></td>
+</tr>
+<tr height="15"><td></td><td></td></tr></table>
+</td>
+</tr>
+  <tr>
+    <td>
+      <table width="100%" border="0" cellpadding="1" cellspacing="0" class="spwRodapeGridRound" >
+        <tr >
+          <td>&nbsp;Quantidade de registros: <b id="textQtLinhasApropObra">0</b></td>
+          <td align="right">          <span class="spwButtonGrid"onclick="onClickButtonSpan(event);" onmouseout="onMouseOutButtonSpan(event)" onmouseover="onMouseOverButtonSpan(event)"><span><input type="button" name="btApropResumo" value="Gerar Aprop." onclick="gerarApropObra()" onmouseover="B_mOver(this);" onmouseout="B_mOut(this);" class="spwBotaoDefault" id="btApropResumo"></span></span>
+          <span class="spwButtonGridMain"onclick="onClickButtonSpan(event);" onmouseout="onMouseOutButtonSpan(event)" onmouseover="onMouseOverButtonSpan(event)"><span><input type="button" id="btNovaLinhaApropObra"  value="Adicionar" onClick='GF_abrirGridForm("ApropObra")' class="spwBotaoGrid" fieldFocus="apropObra[-1].vlApropObra_-1" onmouseover="B_mOver(this)" onmouseout="B_mOut(this)"></span></span>&nbsp;          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+</div></div> 
+			<br>
+			
+</div>
+<script>
+jQuery(function() {var alternarMostrarEsconder = function() {if (jQuery(this).parents('div.subTitulo').next('div').is(':visible')) {		jQuery(this).parents('div.subTitulo').next('div').slideUp();  
+		jQuery(this).attr('src','/sienge/imagens/base/toggleDown.png');  
+		IH_mOver(this); 
+	} else {		jQuery(this).parents('div.subTitulo').next('div').slideDown();		jQuery(this).attr('src','/sienge/imagens/base/toggleUp.png'); 		IH_mOver(this); 
+	}};jQuery('img[name=toggleFiltro]').unbind('click');jQuery('img[name=toggleFiltro]').click(alternarMostrarEsconder); 
+});</script>
+
+		</div>
+
+		<!-- ################################################################## -->
+		<!-- ################# APROPRIAÇÃO POR DEPARTAMENTO ################### -->
+		<!-- ################################################################## -->
+		<div id="divApropDep" style="display:none">
+			
+<div class="subTitulo">
+ Apropriação de Despesas por Departamento
+ <span name="divFiltro">
+<img name="toggleFiltro" src="/sienge/imagens/base/toggleDown.png" onmouseover="IH_toggleOver(this)" onmouseout="IH_toggleOut(this)" />
+</span>
+</div>
+<div id="cxa.label.subtitle.apropriacoes.despesa.departamento" subtitleDiv="true"  style="display:none;" >
+
+				<style type="text/css"><!--
+.heightLayerApropDepart { height:184px}
+.heightTableApropDepart { height:185px}
+@media print{
+   .heightLayerApropDepart { height:auto; }
+   .heightTableApropDepart { height:auto; }
+}
+table#tabelaApropDepart tr td { 
+ border-bottom: 1px solid #f2f2f2; 
+} 
+.heightTableApropDepart { 
+ border-left: 1px solid #C1C1C1; 
+}
+#laApropDepart {
+ background: #FFF; 
+}
+--></style>
+<div class="wrapperGridHeader sienge-grid grid"> 
+<div class="wrapperGridFooter"> 
+<table width="100%" border="0" cellpadding="0" style="table-layout:fixed" cellspacing="0" class="spwTabelaGrid" nmGrid="ApropDepart" indexed="true" mapped="false" postAllRows="true" tipoGrid="Grid" id="ApropDepart">
+  <tr>
+    <td>
+      <table width="100%" border="0" cellpadding="1" cellspacing="0" bordercolor="#CCCCCC" height="19px" style="table-layout:fixed">
+        <tr>
+  <td width="11" class="spwCabecalhoGrid noPrint"  >&nbsp;</td>
+        <td  id="ApropDepart0"  width="0%"  style="display: none"  class="spwCabecalhoGrid "  onmouseover="cabecalhoGrid_mOver(this);" onmouseout="cabecalhoGrid_mOut(this);" onmousedown="cabecalhoGrid_Click(this);" onclick="sortGrid(document,this, 'ApropDepart0');"  > <b></b></td>
+        <td  id="ApropDepart1"  width="60%"  class="spwCabecalhoGrid "  onmouseover="cabecalhoGrid_mOver(this);" onmouseout="cabecalhoGrid_mOut(this);" onmousedown="cabecalhoGrid_Click(this);" onclick="sortGrid(document,this, 'ApropDepart1');"  > <b>Departamento</b></td>
+        <td  id="ApropDepart2"  width="20%"  class="spwCabecalhoGrid aR"  onmouseover="cabecalhoGrid_mOver(this);" onmouseout="cabecalhoGrid_mOut(this);" onmousedown="cabecalhoGrid_Click(this);" onclick="sortGrid(document,this, 'ApropDepart2');"  > <b>Valor</b></td>
+        <td  id="ApropDepart3"  width="20%"  class="spwCabecalhoGrid aR"  onmouseover="cabecalhoGrid_mOver(this);" onmouseout="cabecalhoGrid_mOut(this);" onmousedown="cabecalhoGrid_Click(this);" onclick="sortGrid(document,this, 'ApropDepart3');"  > <b>Percentual</b></td>
+        <td  width="20" class="spwCabecalhoGrid noPrint">&nbsp;</td>
+  <td width="17" class="spwCabecalhoGrid noPrint">&nbsp;</td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+       <div class="spwLayerGrid heightLayerApropDepart" id="laApropDepart" >
+      <table width="100%" class="heightTableApropDepart" cellspacing=0 cellpadding=0>
+	   <tr><td valign="top">
+      <table width="100%" border="0" cellpadding="0" cellspacing="0">
+        <tr>
+          <td valign="top">
+            <table width="100%" border="0" cellpadding="1" cellspacing="0" bordercolor="#CCCCCC" style="table-layout:fixed" id="tabelaApropDepart">
+<tr id="linhaApropDepart_-1" linha="true"  style="display: none" >
+  <td width="11" class="spwCelulaGrid noPrint spwLinhaGridImpar" >
+    <img src="/sienge/imagens/base/estado.gif" width="9" height="9px" id="apropDepart[-1].estadoApropDepart_-1" estado="true">
+    <input id="apropDepart[-1].status_-1" type="hidden" value="" >
+  </td>
+<td  class="spwCelulaGrid "  width="0%"  style="display: none"  ><input type="hidden" id="apropDepart[-1].apropDepartPK.cdDepartamento_-1" value=""><input type="hidden" id="apropDepart[-1].departamento.cdProjeto_-1" value=""><input type="hidden" id="apropDepart[-1].departamento.flCorporativo_-1" value=""><input type="hidden" id="apropDepart[-1].departamento.nmDepartamento_-1" value=""></td><td  class="spwCelulaGrid "  width="60%"  ><input type="text" id="apropDepart[-1].departamentoStr_-1" value="null" formatType="TEXT" obrigatorio="true" rotulo="Departamento" onkeypress="CT_KPS(this, event);" onblur="CGRID_BLR(this);CT_BLR(this);GF_onblur(this,event)" onkeydown="CGRID_KDN(this, event);CT_KDN(this, event);" onmousemove="CT_MMOV(this, event);" onmouseout="CT_MOUT(this, event);" onmouseover="CT_MOV(this, event);" onfocus="CGRID_FCS(this);C_OFC(this, event);GF_onfocus(this,event);" readonly="readonly" style="width:100%" class="spwCampoTextoGrid alignLeft disabled spwLinhaGridImpar" onchange="CGRID_CHG(this);" tabindex="-1"></td><td  class="spwCelulaGrid aR"  width="20%"  ><input type="text" id="apropDepart[-1].vlApropDepart_-1" value="null" formatType="NUMBER" formato="-$.2" obrigatorio="true" rotulo="Valor" allowZero="true" desformataOnSubmit="false" onkeypress="CN_KPS(this, event);" onblur="CGRID_BLR(this);CN_BLR(this);GF_onblur(this,event)" onkeydown="CGRID_KDN(this, event);CN_KDN(this, event);" onmousemove="CN_MMOV(this, event);" onmouseout="CN_MOUT(this, event);" onmouseover="CN_MOV(this, event);" onfocus="CGRID_FCS(this);CN_OFC(this, event);GF_onfocus(this,event);" onchange="CGRID_CHG(this);calculaPeApropriadoApropDepart(this, event);" style="width:100%" class="spwCampoTextoGrid aR spwLinhaGridImpar"></td><td  class="spwCelulaGrid aR"  width="20%"  ><input type="text" id="apropDepart[-1].peApropDepart_-1" value="null" formatType="NUMBER" formato="-$3.12" obrigatorio="true" rotulo="Percentual" allowZero="true" desformataOnSubmit="false" onkeypress="CN_KPS(this, event);" onblur="CGRID_BLR(this);CN_BLR(this);GF_onblur(this,event)" onkeydown="CGRID_KDN(this, event);CN_KDN(this, event);" onmousemove="CN_MMOV(this, event);" onmouseout="CN_MOUT(this, event);" onmouseover="CN_MOV(this, event);" onfocus="CGRID_FCS(this);CN_OFC(this, event);GF_onfocus(this,event);" onchange="CGRID_CHG(this);calculaVlApropriadoApropDepart(this, event);" style="width:100%" class="spwCampoTextoGrid aR spwLinhaGridImpar"></td><td  class="spwCelulaGrid noPrint " width="20"><img src="/sienge/imagens/base/botExcluirGrid.png" id="apropDepart[-1].excluir_-1"  onclick="BEG_KPS(this);" width="16" height="16" border="0"  class="spwImagemExcluirGrid" onmouseover="IH_mOver(this)" onmouseout="IH_mOut(this)" title="Exclui o registro" disableOnCreate="false"></td></tr>
+<tr height="1px" id="trWidthBaseApropDepart" class="noPrint">
+<td width="11" ></td>
+  <td width="60%"></td>
+  <td width="20%"></td>
+  <td width="20%"></td>
+  <td width="20"></td>
+</tr>
+            </table>
+          </td>
+        </tr>
+      </table>
+      </td></tr>
+      </table>
+      </div>
+    </td>
+  </tr>
+<tr>
+<td>
+<table id="ApropDepartForm" width="100%" class="spwGridForm" border="0" cellpadding="1" cellspacing="0" style="display:none;" editable="true">
+<tr>
+<td align="right" width="150">
+</td>
+<td colspan="4" align="right">
+<img src="/sienge/imagens/base/gridFormToggle-c.png" onclick="GF_toggle(this)"onmouseover="IH_toggleOver(this)" onmouseout="IH_toggleOut(this)"divId="ApropDepartForm" width="15" height="15px" title="Encolher" id="ApropDepartFormToggle">
+</td>
+</tr>
+<tr>
+<td width="100%">
+
+				<!-- PESQUISA -->
+					<table width="100%" border="0">
+						<tr>
+							<td>
+								<table width="100%">
+									<tr>
+										<td align="right" width="150"><font class="label">Departamento*</font><b>:</b></td>
+										<td>
+											
+												
+												
+																				
+																				
+																				
+																				
+											<script>
+
+var departamentoNomeCamposArray = new Array();
+ departamentoNomeCamposArray[0] = 'departamentoPK.cdDepartamento';
+ departamentoNomeCamposArray[1] = 'nmDepartamento';
+ departamentoNomeCamposArray[2] = 'diretoria.nmDiretoria';
+ departamentoNomeCamposArray[3] = 'diretoria.diretoriaPK.cdDiretoria';
+ departamentoNomeCamposArray[4] = 'flAtivo';
+ departamentoNomeCamposArray[5] = 'cdProjeto';
+ departamentoNomeCamposArray[6] = 'flCorporativo';
+ var apropDepartPK_cdDepartamentoNomeCamposArray = departamentoNomeCamposArray;
+ var departamento_nmDepartamentoNomeCamposArray = departamentoNomeCamposArray;</script>
+
+<table class="spwInputSelect" width="100%" border="0" cellspacing="0" cellpadding="0" id="departamento" idPai="null" filtroPai="null" url="spjGenericSearch.do?spwProxySearchURL=%2FsearchDepartamentoAutorizado.jsp&moduleName=%2FCAD" input-select="ecadDepartamentoAutorizado" property="null" name="apropDepartPK.cdDepartamento" title="Consulta de Departamentos" ctxPath="/sienge" multiplaSelecao="false"  useAction="false" bindings="&bind_departamentoPK.cdDepartamento=apropDepartPK.cdDepartamento&bind_nmDepartamento=departamento.nmDepartamento&bind_diretoria.diretoriaPK.cdDiretoria=departamento.diretoria.diretoriaPK.cdDiretoria&bind_diretoria.nmDiretoria=departamento.diretoria.nmDiretoria&bind_cdProjeto=departamento.cdProjeto&bind_flCorporativo=departamento.flCorporativo"  entityPKClass="departamentoPK" idIframe="" altura="300" largura="500" useModulo="true" desabilitarSelecionados="false" carregaFilho="false" consultaSearchAoAbrir="true"><tbody>
+    <tr>
+												<td width="65">
+            <input type="text"  size="65" id="apropDepartPK.cdDepartamento" bindingReference="departamentoPK.cdDepartamento" value="" formatType="NUMBER" formato="4" obrigatorio="true" rotulo="Departamento" allowZero="true" desformataOnSubmit="false" onkeypress="CN_KPS(this, event);" onblur="CN_BLR(this);" onkeydown="CN_KDN(this, event);" onmousemove="CN_MMOV(this, event);" onmouseout="CN_MOUT(this, event);" onmouseover="CN_MOV(this, event);" onfocus="CN_OFC(this, event);" onchange="IS_request('ecadDepartamentoAutorizado','/AjaxServlet.ajax', 'departamento', 'apropDepartPK.cdDepartamento', this.value,'/sienge','spjGenericSearch.do?spwProxySearchURL=%2FsearchDepartamentoAutorizado.jsp&moduleName=%2FCAD', 'false', 'Consulta de Departamentos','300','500', '&bind_departamentoPK.cdDepartamento=apropDepartPK.cdDepartamento&bind_nmDepartamento=departamento.nmDepartamento&bind_diretoria.diretoriaPK.cdDiretoria=departamento.diretoria.diretoriaPK.cdDiretoria&bind_diretoria.nmDiretoria=departamento.diretoria.nmDiretoria&bind_cdProjeto=departamento.cdProjeto&bind_flCorporativo=departamento.flCorporativo', 'false', event, 'InputSelectAutoComplete', '','false'); " style="width:100%" input-select="departamento" idIframe="" isInput="true" modified="false"></td>
+												<td >
+            <input type="text"  id="departamento.nmDepartamento" bindingReference="nmDepartamento" value="" formatType="TEXT" obrigatorio="true" onkeypress="CT_KPS(this, event);" onblur="CT_BLR(this);" onkeydown="CT_KDN(this, event);" onmousemove="CT_MMOV(this, event);" onmouseout="CT_MOUT(this, event);" onmouseover="CT_MOV(this, event);" onfocus="C_OFC(this, event);" onchange="IS_request('ecadDepartamentoAutorizado','/AjaxServlet.ajax', 'departamento', 'departamento.nmDepartamento', this.value,'/sienge','spjGenericSearch.do?spwProxySearchURL=%2FsearchDepartamentoAutorizado.jsp&moduleName=%2FCAD', 'false', 'Consulta de Departamentos','300','500', '&bind_departamentoPK.cdDepartamento=apropDepartPK.cdDepartamento&bind_nmDepartamento=departamento.nmDepartamento&bind_diretoria.diretoriaPK.cdDiretoria=departamento.diretoria.diretoriaPK.cdDiretoria&bind_diretoria.nmDiretoria=departamento.diretoria.nmDiretoria&bind_cdProjeto=departamento.cdProjeto&bind_flCorporativo=departamento.flCorporativo', 'false', event, 'InputSelectAutoComplete', '','false'); " style="width:100%" input-select="departamento" idIframe="" isInput="true" modified="false"></td>
+																				
+																				
+																				
+																				
+											
+        <td width="20" align="center"><img src="/sienge/imagens/base/botProcurar.png" width="16" height="17" border="0" title="Abre a consulta" onmouseover="IH_mOver(this)" onmouseout="IH_mOut(this)" onclick="IS_request('ecadDepartamentoAutorizado','/AjaxServlet.ajax', 'departamento', 'apropDepartPK.cdDepartamento','','/sienge','spjGenericSearch.do?spwProxySearchURL=%2FsearchDepartamentoAutorizado.jsp&moduleName=%2FCAD', 'false', 'Consulta de Departamentos','300','500', '&bind_departamentoPK.cdDepartamento=apropDepartPK.cdDepartamento&bind_nmDepartamento=departamento.nmDepartamento&bind_diretoria.diretoriaPK.cdDiretoria=departamento.diretoria.diretoriaPK.cdDiretoria&bind_diretoria.nmDiretoria=departamento.diretoria.nmDiretoria&bind_cdProjeto=departamento.cdProjeto&bind_flCorporativo=departamento.flCorporativo', 'true', event, 'InputSelectSearchGrid','','false')" ><img src="/sienge/imagens/base/botProcurar-d.png" width="16" height="17" border="0" style="display:none" >
+        </td>
+    </tr>
+</tbody>
+</table>
+<script>
+
+</script>
+
+											<input type="hidden"  value="" id="departamento.diretoria.diretoriaPK.cdDiretoria" isInput="true" modified="false">
+											<input type="hidden"  value="" id="departamento.diretoria.nmDiretoria" isInput="true" modified="false">
+											<input type="hidden"  value="" id="departamento.cdProjeto" isInput="true" modified="false">
+											<input type="hidden"  value="" id="departamento.flCorporativo" isInput="true" modified="false">
+										</td>
+										<td width="100">&nbsp;</td>
+									</tr>
+									<tr>
+										<td align="right" width="150">
+											<font class="label">Valor*</font><b>:</b></td>
+										<td>
+											<input type="text" id="vlApropDepart" value="" formatType="NUMBER" formato="$12.2" obrigatorio="true" rotulo="Valor" allowZero="true" desformataOnSubmit="false" onkeypress="CN_KPS(this, event);" onblur="CN_BLR(this);" onkeydown="CN_KDN(this, event);" onmousemove="CN_MMOV(this, event);" onmouseout="CN_MOUT(this, event);" onmouseover="CN_MOV(this, event);" onfocus="CN_OFC(this, event);" onchange="calculaPeApropriadoApropDepartGridForm(this);" style="width: 169px;" class="aR" isInput="true" modified="false">
+										</td>
+										<td width="100">&nbsp;</td>
+									</tr>
+									<tr>
+										<td align="right" width="150">
+											<font class="label">Percentual*</font><b>:</b></td>
+										<td>
+											<input type="text" id="peApropDepart" value="" formatType="NUMBER" formato="3.12" obrigatorio="true" rotulo="Percentual" allowZero="true" desformataOnSubmit="false" onkeypress="CN_KPS(this, event);" onblur="CN_BLR(this);" onkeydown="CN_KDN(this, event);" onmousemove="CN_MMOV(this, event);" onmouseout="CN_MOUT(this, event);" onmouseover="CN_MOV(this, event);" onfocus="CN_OFC(this, event);" onchange="calculaVlApropriadoApropDepart(this);" style="width: 169px;" class="aR" isInput="true" modified="false"></td>
+										<td width="100">&nbsp;</td>
+									</tr>
+								</table>
+								<br>
+							</td>
+						</tr>
+					</table>
+					</td><td></td>
+</tr>
+<tr>
+<td align="right">
+<span class="spwButtonMain"onclick="onClickButtonSpan(event);" onmouseout="onMouseOutButtonSpan(event)" onmouseover="onMouseOverButtonSpan(event)"><span> 	<button type="button" id="ApropDepartFormConfirmar" accesskey="C" class="spwBtButtonDefault"  onmouseover="B_mOver(this)" onmouseout="B_mOut(this)" onclick="GF_inserirNovaLinha('ApropDepart');" style="margin: 2"><u>C</u>onfirmar
+</span></span></td><td></td>
+</tr>
+<tr height="15"><td></td><td></td></tr></table>
+</td>
+</tr>
+  <tr>
+    <td>
+      <table width="100%" border="0" cellpadding="1" cellspacing="0" class="spwRodapeGridRound" >
+        <tr >
+          <td>&nbsp;Quantidade de registros: <b id="textQtLinhasApropDepart">0</b></td>
+          <td align="right">          <span class="spwButtonGridMain"onclick="onClickButtonSpan(event);" onmouseout="onMouseOutButtonSpan(event)" onmouseover="onMouseOverButtonSpan(event)"><span><input type="button" id="btNovaLinhaApropDepart"  value="Adicionar" onClick='GF_abrirGridForm("ApropDepart")' class="spwBotaoGrid" fieldFocus="apropDepart[-1].vlApropDepart_-1" onmouseover="B_mOver(this)" onmouseout="B_mOut(this)"></span></span>&nbsp;          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+</div></div> 
+			<br>
+			
+</div>
+<script>
+jQuery(function() {var alternarMostrarEsconder = function() {if (jQuery(this).parents('div.subTitulo').next('div').is(':visible')) {		jQuery(this).parents('div.subTitulo').next('div').slideUp();  
+		jQuery(this).attr('src','/sienge/imagens/base/toggleDown.png');  
+		IH_mOver(this); 
+	} else {		jQuery(this).parents('div.subTitulo').next('div').slideDown();		jQuery(this).attr('src','/sienge/imagens/base/toggleUp.png'); 		IH_mOver(this); 
+	}};jQuery('img[name=toggleFiltro]').unbind('click');jQuery('img[name=toggleFiltro]').click(alternarMostrarEsconder); 
+});</script>
+
+		</div>
+
+		<!-- ################################################################## -->
+		<!-- ################# INFORMAÇÕES DE CONTROLE ################### -->
+		<!-- ################################################################## -->
+		
+<div class="subTitulo">
+ Informações de Controle
+ <span name="divFiltro">
+<img name="toggleFiltro" src="/sienge/imagens/base/toggleDown.png" onmouseover="IH_toggleOver(this)" onmouseout="IH_toggleOut(this)" />
+</span>
+</div>
+<div id="label.subtitle.crc.Titulo.info.controle" subtitleDiv="true"  style="display:none;" >
+		<table width="100%" border="0">
+	       <!-- ##############################
+                     CADASTRO POR
+ 		   ################################ -->
+ 		   <tr>
+		      <td align="right" width="150">
+		      	<font class="label">Cadastrado por</font><b>:</b>
+		      </td>
+		      <td>
+		        <input type="text" name="entity.usuario.nmUsuario" value="" formatType="TEXT" obrigatorio="false" rotulo="Cadastrado por" onkeypress="CT_KPS(this, event);" onblur="CT_BLR(this);" onkeydown="CT_KDN(this, event);" onmousemove="CT_MMOV(this, event);" onmouseout="CT_MOUT(this, event);" onmouseover="CT_MOV(this, event);" onfocus="C_OFC(this, event);" readonly="readonly" style="width:100%" class="spwCampoTexto disabled" id="entity.usuario.nmUsuario">
+		      	<input type="hidden" name="entity.cdUsuario" value="" id="entity.cdUsuario">
+		      </td>
+		      <td width="100" />
+		   </tr>
+		   <!-- ##############################
+                     ALTERADO POR
+ 		   ################################ -->
+		   <tr>
+		      <td align="right" width="150">
+		      	<font class="label">Alterado por</font><b>:</b>
+		      </td>
+		      <td>
+		        <input type="text" name="entity.usuarioAlt.nmUsuario" value="" formatType="TEXT" obrigatorio="false" rotulo="Alterado por" onkeypress="CT_KPS(this, event);" onblur="CT_BLR(this);" onkeydown="CT_KDN(this, event);" onmousemove="CT_MMOV(this, event);" onmouseout="CT_MOUT(this, event);" onmouseover="CT_MOV(this, event);" onfocus="C_OFC(this, event);" readonly="readonly" style="width:100%" class="spwCampoTexto disabled" id="entity.usuarioAlt.nmUsuario">
+		      	<input type="hidden" name="entity.cdUsuarioAlt" value="" id="entity.cdUsuarioAlt">
+		      </td>
+		      <td width="100" />
+		   </tr>
+		    <!-- ##############################
+                   DATA CADASTRAMENTO
+ 		   ################################ -->
+		   <tr>
+		      <td align="right" width="150">
+		      	<font class="label">Data de cadastramento</font><b>:</b>
+		      </td>
+		      <td>
+		        <input type="text" name="entity.dtCadastroComHora" value="" formatType="TEXT" obrigatorio="false" rotulo="Cadastrado por" onkeypress="CT_KPS(this, event);" onblur="CT_BLR(this);" onkeydown="CT_KDN(this, event);" onmousemove="CT_MMOV(this, event);" onmouseout="CT_MOUT(this, event);" onmouseover="CT_MOV(this, event);" onfocus="C_OFC(this, event);" readonly="readonly" style="width: 169px" class="spwCampoTexto disabled" id="entity.dtCadastroComHora">
+		      </td>
+		      <td width="100" />
+		  </tr>
+		   <!-- ##############################
+                  DATA ULTIMA ALTERAÇÃO
+ 		   ################################ -->
+		   <tr>
+		      <td align="right" width="150">
+		      	<font class="label">Data da última alteração</font><b>:</b>
+		      </td>
+		      <td>
+		        <input type="text" name="entity.dtAlteracaoComHora" value="" formatType="TEXT" rotulo="Data da última alteração" onkeypress="CT_KPS(this, event);" onblur="CT_BLR(this);" onkeydown="CT_KDN(this, event);" onmousemove="CT_MMOV(this, event);" onmouseout="CT_MOUT(this, event);" onmouseover="CT_MOV(this, event);" onfocus="C_OFC(this, event);" readonly="readonly" style="width: 169px" class="spwCampoTexto disabled" id="entity.dtAlteracaoComHora">
+		      </td>
+		      <td width="100" />
+		   </tr>
+		   <!-- ##############################
+                  ORIGEM
+ 		   ################################ -->
+		    <tr>
+		      <td align="right" width="150">
+		      	<font class="label">Origem</font><b>:</b>
+		      </td>
+		      <td width="*">
+		      	<input type="text" name="entity.cdOrigemStr" value="Caixa e Bancos" formatType="TEXT" onkeypress="CT_KPS(this, event);" onblur="CT_BLR(this);" onkeydown="CT_KDN(this, event);" onmousemove="CT_MMOV(this, event);" onmouseout="CT_MOUT(this, event);" onmouseover="CT_MOV(this, event);" onfocus="C_OFC(this, event);" readonly="readonly" style="width:100%" class="disabled aL" id="entity.cdOrigemStr">
+		      </td>
+		      <td width="100" />
+		   </tr>
+		 </table>
+		 
+</div>
+<script>
+jQuery(function() {var alternarMostrarEsconder = function() {if (jQuery(this).parents('div.subTitulo').next('div').is(':visible')) {		jQuery(this).parents('div.subTitulo').next('div').slideUp();  
+		jQuery(this).attr('src','/sienge/imagens/base/toggleDown.png');  
+		IH_mOver(this); 
+	} else {		jQuery(this).parents('div.subTitulo').next('div').slideDown();		jQuery(this).attr('src','/sienge/imagens/base/toggleUp.png'); 		IH_mOver(this); 
+	}};jQuery('img[name=toggleFiltro]').unbind('click');jQuery('img[name=toggleFiltro]').click(alternarMostrarEsconder); 
+});</script>
+
+
+			<input type="hidden" name="entity.status" value="I" id="entity.status">
+			<input type="hidden" name="entity.tpOperacao" value="" id="entity.tpOperacao">
+			<input type="hidden" name="entity.flContabil" value="" id="entity.flContabil">
+      		<input type="hidden" name="entity.movCxaBcoPK.nuLancamento" value="" id="entity.movCxaBcoPK.nuLancamento">
+			<p align="right">
+				
+				    <span class="spwButtonMain"onclick="onClickButtonSpan(event);" onmouseout="onMouseOutButtonSpan(event)" onmouseover="onMouseOverButtonSpan(event)"><span><input type="submit" name="btSalvar" value="Salvar" onclick=" BENV_CLK(this);" onmouseover="B_mOver(this);" onmouseout="B_mOut(this);" onmouseover="B_mOver(this);" onmouseout="B_mOut(this);" class="spwBotaoDefault" id="btSalvar"></span></span>
+				
+				
+
+				<span class="spwButtonDefault" onclick="onClickButtonSpan(event);" onmouseout="onMouseOutButtonSpan(event)" onmouseover="onMouseOverButtonSpan(event)"><span><input class="spwBotao" type="button" name="btExcluir" value="Excluir" onclick="clickBtExcluir('&origem=insert')" onmouseover="B_mOver(this);" onmouseout="B_mOut(this);" class="spwBotao" id="btExcluir"></span></span>
+				
+				
+		        
+		        
+		        
+			</p>
+			<div id="divBotoesRelatorio">
+				<input type="hidden" id="flFundoRotulo" width="300" name="flFundoRotulo">
+<span class="spwButtonDefault" ><span><input id="btOpcoesRelatorio" type="button"   class="spwBotao" name="btOpcoes" value="Opções" onclick="onclickBtOpcoesRelatorio()" onmouseover="B_mOver(this);" onmouseout="B_mOut(this);" ></span></span>
+<input type="hidden" id="formatoSaidaDocumento" name="formatoSaidaDocumento">
+<input type="hidden" id="cdLogoMarcaReport" name="cdLogoMarcaReport">
+
+<script>
+
+function openPopup(pOpen) {
+		if(pOpen == 'S') { 
+			popupReport("/sienge/viewReportSPW.do");
+		}
+}
+
+openPopup('');
+
+
+
+function onclickBtOpcoesRelatorio() {
+var formatoSaida = document.getElementById("formatoSaidaDocumento").value;
+var corRotulo = document.getElementById("flFundoRotulo").value ;
+var cdLogoMarca = document.getElementById("cdLogoMarcaReport").value ;
+abrirJanela('/sienge/openOpcoesVisualizar.do?formatoSaida='+ formatoSaida + '&fundoRotulo='+corRotulo + '&cdLogoMarca='+cdLogoMarca,480,230,'Opções de Visualização')
+}
+
+function salvaOpcoes(formatoSaida,corRotulo,cdLogoMarca) {
+document.getElementById("formatoSaidaDocumento").value = formatoSaida;
+document.getElementById("flFundoRotulo").value = corRotulo;
+if (cdLogoMarca) { 
+document.getElementById("cdLogoMarcaReport").value = cdLogoMarca;
+}
+}
+</script>
+
+			</div>
+    </form>
+  </div></div>
+
+  
+ 
+	<script type='text/javascript' src='/sienge/js/cxa/cadMovimento.js'></script>
+	<script type='text/javascript' src='js/bloquearApropriacaoItemOrcamentoCheckbox.js'></script>
+	
+	<script type="text/javascript">
+		
+    	function carregaDados() {
+    		
+    		var fechamento = "N";
+    		var contabil = "";
+    		var blockForm = ""
+    		var msgHistNaoPermitido = "Histórico não permitido para operação de";
+    		var msgHistNaoPermitidoSemTipoOperacao = "Escolha a operação primeiro.";
+    		var msgApropFinDuplicado = "Apropriação duplicada! Verifique o centro de custo e conta informados.";
+    		var msgContaDestino = "Conta corrente destino";
+    		var msgContaOrigem = "Conta corrente origem";
+    		var msgEmpresaDestino = "Empresa destino";
+    		var	msgEmpresaOrigem = "Empresa origem";
+    		var msgApropObraDuplicado = "Apropriação duplicada! Verifique a obra, unidade construtiva e item do orçamento informados.";
+    		var msgApropDepDuplicado = "Apropriação duplicada! Verifique o departamento informado.";
+    		var msgVlInfMov = "É necessário informar o valor do movimento.";
+    		var msgVlSupZero = "Valor da movimentação deve ser superior a zero.";
+    		var msgVlSomaSup = "Valor total da apropriações é superior ao valor da operação ou\n total dos percentuais é superior a 100%.";
+    		var msgVlSomaInf = "Valor total da apropriações é inferior ao valor da operação ou\n total dos percentuais é inferior a 100%.";
+    		var msgSomaApropObra = "O somatório dos percentuais da Apropriação de Obra deve ser igual a 100%.";
+    		var msgObrigaApropObra = "É obrigatório informar a Apropriação de Obra.";
+    		var msgExcluirReg = "Deseja realmente excluir o registro?";
+    		var msgVlInfZero = "Valor da movimentação deve ser inferior a zero.";
+    		var parametro = "";
+    		var param1032 = 'N';
+    		var param1033 = 'S';
+  	        var cdOperacao = "";
+  	        var param665 = "N";
+  	        var bloqueiaExcluir = "";
+  	        var param844 = "N";
+  	      	var tpNivelApropriacaoObra = "0";
+  	      	var tpRegistroEmpreendimentoSomenteCentroCusto = "3";
+
+    		initVars(fechamento,contabil,blockForm,msgHistNaoPermitido, msgHistNaoPermitidoSemTipoOperacao,
+    			msgApropFinDuplicado,msgContaDestino,msgContaOrigem,msgApropObraDuplicado,msgApropDepDuplicado,
+    			msgVlInfMov,msgVlSupZero,msgVlSomaSup,msgVlSomaInf,msgSomaApropObra,msgObrigaApropObra,
+    			msgExcluirReg,msgVlInfZero,msgEmpresaOrigem,msgEmpresaDestino,parametro,param1032,param1033, 
+    			cdOperacao,param665,false,param844, tpNivelApropriacaoObra, 
+    			tpRegistroEmpreendimentoSomenteCentroCusto);
+
+    		recalculaApropriacoes();
+
+    		desabilitaInputSelect(document.getElementById('operacaoCtb'),document);
+    		    							    	
+    		if(document.getElementById('bloqueiaBtAdicionarApropFinanc').value == 'S'){		    		
+    			desabilitaCampo($("btNovaLinhaApropFin"));
+    		} else {	    			
+    			habilitaCampo($("btNovaLinhaApropFin"));
+    		}		    		
+    		
+    		if(document.getElementById('paramUsaRegraCtb').value == 'S'){
+	            document.getElementById('divOperacaoCtb').style.display = "block";
+	            document.getElementById('labelOperacaoCtb').style.display = "block";
+	            if(document.getElementById('entity.cdOperacaoCtb').value != ''){
+	                desabilitaGridApropFin();
+	            }
+	        }else{
+	            document.getElementById('divOperacaoCtb').style.display = "none";
+	            document.getElementById('labelOperacaoCtb').style.display = "none";
+	        }
+
+       		if (false){
+       			desabilitaInputSelect(document.getElementById("empresaDB"));
+       		}
+       		
+			if(true && param844 == 'S') {
+       			var label = jQuery('#'+$('tdComplemento').id+' font:first');
+       			if(label && label.html().indexOf('*') < 0){
+       				label.html(label.html()+'*');
+       			}
+       			label.closest('tr').find(':input').attr('obrigatorio', true);
+       		}
+       		
+       		document.getElementById('divBotoesRelatorio').style.display = "none";
+       		
+       		var bloqueioApropriacoes = new BloqueioApropriacao({id: 'apropObra', cursorBloqueado: false});
+			bloqueioApropriacoes.trataBloqueioDasApropriacoesGridForm();
+       		
+    	} 
+
+    	function novoMovimento() {
+	    	if (false) {
+	    		F_openPage('CXA/addMovimento.do');
+	    	} else {
+	    	   	var cdEmpresa = $("entity.cdEmpresa").value;
+	    	   	var nuConta = $("entity.nuConta").value;
+	    	   	var dtMov = $("entity.dtMovimento").value;
+	    	   	var cdOp = $("entity.cdOperacao").value;
+	    	   	var cdHist = $("entity.cdHistoricoPadrao").value;   
+    	    	var parametros = '';
+    	    	parametros += '&cdEmpresa=' + cdEmpresa;
+    	    	parametros += '&nuConta=' + nuConta;
+    	    	parametros += '&dtMov=' + dtMov;
+    	    	parametros += '&cdOp=' + cdOp;
+    	    	parametros += '&cdHist=' + cdHist;
+    	    	document.forms[0].action = 'CXA/addMovimento.do?linkInsertNew=S' + parametros;
+				sieSubmit(0);
+	    	}
+   		}
+
+    	function continuarControleEmprestimo(){
+			document.forms[0].action = "CXA/saveMovimento.do?origem=insert&acao=continuarControleEmprestimo";
+			sieSubmit(0);
+		}
+
+    	function continuarControleEmprestimoDelete() {
+    		BENV_exibeProcessando();
+			F_openPage("CXA/deleteMovimento.do?entity.movCxaBcoPK.nuLancamento=" + document.getElementById("entity.movCxaBcoPK.nuLancamento").value + "&origem=insert&acao=continuarControleEmprestimo");
+		}
+    	
+	</script>
+  
+</body>
+
+</html>
