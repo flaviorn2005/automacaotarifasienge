@@ -1,0 +1,3 @@
+02/03/2026 10:09:05 - INFO - Aplicação iniciada
+02/03/2026 10:09:21 - INFO - insercao_titulo: banco = caixa, empresa = 47, data_issueDate = 2026-02-10, data_baseDate = 2026-02-10, data_dueDate = 2026-02-10, data_billDate = 2026-02-10, numero doc = 20260210, valor = 1440.0, planofin = 23217, centro de custo = 353, obs = TCCMO 2026-02-10 insercao automatizada SUCCESS
+02/03/2026 10:09:21 - INFO - insercao_titulo: banco = caixa, empresa = 47, data_issueDate = 2026-02-20, data_baseDate = 2026-02-20, data_dueDate = 2026-02-20, data_billDate = 2026-02-20, numero doc = 20260220, valor = 300.0, planofin = 23217, centro de custo = 353, obs = TCCAV 2026-02-20 insercao automatizada SUCCESS

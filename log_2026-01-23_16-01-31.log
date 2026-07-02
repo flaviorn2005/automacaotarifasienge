@@ -1,0 +1,9 @@
+23/01/2026 16:01:31 - INFO - Aplicação iniciada
+23/01/2026 16:04:30 - INFO - ====== WebDriver manager ======
+23/01/2026 16:04:32 - INFO - Get LATEST chromedriver version for google-chrome
+23/01/2026 16:04:32 - INFO - Get LATEST chromedriver version for google-chrome
+23/01/2026 16:04:32 - INFO - Driver [C:\Users\flavio.nikkuni\.wdm\drivers\chromedriver\win64\143.0.7499.192\chromedriver-win32/chromedriver.exe] found in cache
+23/01/2026 16:04:44 - INFO - banco = caixa, conta = 0000000155, descricao = MENSALIDADE CESTA SERVICO, valor = 189.0, data_lanc = 13/01/2026, planofin = 23211, centrocusto_cod_int = 108, centrocusto = 97, nudoc = 13012026, empresa_cod_int = 15, empresa = 14 SUCCESS
+23/01/2026 16:04:44 - INFO - banco = caixa, conta = 0000000155, descricao = COB BX 063, valor = 13.3, data_lanc = 13/01/2026, planofin = 23220, centrocusto_cod_int = 105, centrocusto = 94, nudoc = 13012026, empresa_cod_int = 15, empresa = 14 SUCCESS
+23/01/2026 16:04:44 - INFO - banco = caixa, conta = 0000000155, descricao = COB ALT055, valor = 4.0, data_lanc = 13/01/2026, planofin = 23220, centrocusto_cod_int = 105, centrocusto = 94, nudoc = 13012026, empresa_cod_int = 15, empresa = 14 SUCCESS
+23/01/2026 16:04:44 - INFO - banco = caixa, conta = 0000000155, descricao = DEB TARIFA, valor = 5.29, data_lanc = 13/01/2026, planofin = 23211, centrocusto_cod_int = 108, centrocusto = 97, nudoc = 13012026, empresa_cod_int = 15, empresa = 14 SUCCESS

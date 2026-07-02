@@ -385,17 +385,17 @@ class SiengeDriver(object):
 
         }
 
-        print ("data2")
+        # print ("data2")
 
         # requests insert
         response = requests.post('https://habrasconstrutora.sienge.com.br/sienge/CXA/saveMovimento.do?origem=insert', cookies=self.cookie, headers=headers, data=data2)
-        # print(response.text)
+        print(response.text)
         # with open("resposta{}.txt".format(datetime.now().strftime("%Y-%m-%d_%H-%M-%S")), "w", encoding="utf-8") as f:
         #     f.write(response.text)
         soup = BeautifulSoup(response.text, 'html.parser')
         elements = soup.find_all(class_='spwAlertaSucesso')
         return 1 if elements else 0
-
+       
         
 
 
@@ -799,15 +799,15 @@ class Application:
                 historico = row['Histórico']
                 # print('out', historico)
                 if isinstance(historico, str) and 'DEB TARIFA'.lower() in historico.lower():
-                    self.incluir_valores_payload_envia_caixa(row, historico, 'DEB TARIFA', 23211, self.combo_selecionado.get(), df_cc, cdempresa, self.entry_empresa.get(), 'GASTOS')
+                    self.incluir_valores_payload_envia_caixa(row, historico, 'DEB TARIFA', 23211, self.combo_selecionado.get(), df_cc, cdempresa, self.entry_empresa.get(), 'GASTO')
                 elif isinstance(historico, str) and 'MENSALIDADE CESTA SERVICO'.lower() in historico.lower():
-                    self.incluir_valores_payload_envia_caixa(row, historico, 'MENSALIDADE CESTA SERVICO', 23211, self.combo_selecionado.get(), df_cc, cdempresa, self.entry_empresa.get(), 'GASTOS')
+                    self.incluir_valores_payload_envia_caixa(row, historico, 'MENSALIDADE CESTA SERVICO', 23211, self.combo_selecionado.get(), df_cc, cdempresa, self.entry_empresa.get(), 'GASTO')
                 elif isinstance(historico, str) and 'COB BX 063'.lower() in historico.lower():
                     self.incluir_valores_payload_envia_caixa(row, historico, 'COB BX 063', 23220, self.combo_selecionado.get(), df_cc, cdempresa, self.entry_empresa.get(), 'COMERCIAL')
                 elif isinstance(historico, str) and 'COB ALT055'.lower() in historico.lower():
                     self.incluir_valores_payload_envia_caixa(row, historico, 'COB ALT055', 23220, self.combo_selecionado.get(), df_cc, cdempresa, self.entry_empresa.get(), 'COMERCIAL')
 
-                # self.incluir_valores_payload_envia(row, historico, 'MENSALIDADE', 23211, self.combo_selecionado.get(), df_cc, cdempresa, self.entry_empresa.get(), 'GASTOS')
+                # self.incluir_valores_payload_envia(row, historico, 'MENSALIDADE', 23211, self.combo_selecionado.get(), df_cc, cdempresa, self.entry_empresa.get(), 'GASTO')
 
                 # self.incluir_valores_payload_envia(row, historico, 'COB BX 063', 23220, self.combo_selecionado.get(), df_cc, cdempresa, self.entry_empresa.get(), 'COMERCIAL')
                                 
@@ -819,33 +819,33 @@ class Application:
                 historico = row['Histórico']
                 # print(historico)
                 if isinstance(historico, str) and 'TAR PIX'.lower() in historico.lower():
-                    self.incluir_valores_payload_envia_santander(row, historico, 'TAR PIX', 23211, self.combo_selecionado.get(), df_cc, cdempresa, self.entry_empresa.get(), 'GASTOS')
+                    self.incluir_valores_payload_envia_santander(row, historico, 'TAR PIX', 23211, self.combo_selecionado.get(), df_cc, cdempresa, self.entry_empresa.get(), 'GASTO')
 
                 elif isinstance(historico, str) and 'TAR EMISSAO'.lower() in historico.lower():
-                    self.incluir_valores_payload_envia_santander(row, historico, 'TAR EMISSAO', 23211, self.combo_selecionado.get(), df_cc, cdempresa, self.entry_empresa.get(), 'GASTOS')
+                    self.incluir_valores_payload_envia_santander(row, historico, 'TAR EMISSAO', 23211, self.combo_selecionado.get(), df_cc, cdempresa, self.entry_empresa.get(), 'GASTO')
 
 
                 elif isinstance(historico, str) and 'TARIFA MANUTENCAO'.lower() in historico.lower():
-                    self.incluir_valores_payload_envia_santander(row, historico, 'TARIFA MANUTENCAO', 23211, self.combo_selecionado.get(), df_cc, cdempresa, self.entry_empresa.get(), 'GASTOS')
+                    self.incluir_valores_payload_envia_santander(row, historico, 'TARIFA MANUTENCAO', 23211, self.combo_selecionado.get(), df_cc, cdempresa, self.entry_empresa.get(), 'GASTO')
 
 
                 elif isinstance(historico, str) and 'SEGURO CHEQUE'.lower() in historico.lower():
-                    self.incluir_valores_payload_envia_santander(row, historico, 'SEGURO CHEQUE', 23211, self.combo_selecionado.get(), df_cc, cdempresa, self.entry_empresa.get(), 'GASTOS')
+                    self.incluir_valores_payload_envia_santander(row, historico, 'SEGURO CHEQUE', 23211, self.combo_selecionado.get(), df_cc, cdempresa, self.entry_empresa.get(), 'GASTO')
 
                 elif isinstance(historico, str) and 'JUROS SALDO'.lower() in historico.lower():
-                    self.incluir_valores_payload_envia_santander(row, historico, 'JUROS SALDO', 23211, self.combo_selecionado.get(), df_cc, cdempresa, self.entry_empresa.get(), 'GASTOS')
+                    self.incluir_valores_payload_envia_santander(row, historico, 'JUROS SALDO', 23211, self.combo_selecionado.get(), df_cc, cdempresa, self.entry_empresa.get(), 'GASTO')
 
                 elif isinstance(historico, str) and 'IOF IMPOSTO'.lower() in historico.lower():
-                    self.incluir_valores_payload_envia_santander(row, historico, 'IOF IMPOSTO', 23213, self.combo_selecionado.get(), df_cc, cdempresa, self.entry_empresa.get(), 'GASTOS')
+                    self.incluir_valores_payload_envia_santander(row, historico, 'IOF IMPOSTO', 23213, self.combo_selecionado.get(), df_cc, cdempresa, self.entry_empresa.get(), 'GASTO')
 
                 elif isinstance(historico, str) and 'IOF ADICIONAL'.lower() in historico.lower():
-                    self.incluir_valores_payload_envia_santander(row, historico, 'IOF ADICIONAL', 23213, self.combo_selecionado.get(), df_cc, cdempresa, self.entry_empresa.get(), 'GASTOS')
+                    self.incluir_valores_payload_envia_santander(row, historico, 'IOF ADICIONAL', 23213, self.combo_selecionado.get(), df_cc, cdempresa, self.entry_empresa.get(), 'GASTO')
 
                 if isinstance(historico, str) and 'APLICACAO'.lower() in historico.lower():
-                    self.incluir_valores_payload_envia_santander_transferencia(row, historico, 'APLICACAO', 'sem_planofin', self.combo_selecionado.get(), df_cc, cdempresa, self.entry_empresa.get(), 'GASTOS', self.combo_selecionado2.get())
+                    self.incluir_valores_payload_envia_santander_transferencia(row, historico, 'APLICACAO', 'sem_planofin', self.combo_selecionado.get(), df_cc, cdempresa, self.entry_empresa.get(), 'GASTO', self.combo_selecionado2.get())
 
                 elif isinstance(historico, str) and 'RESGATE'.lower() in historico.lower():
-                    self.incluir_valores_payload_envia_santander_transferencia(row, historico, 'RESGATE', 'semplanofin', self.combo_selecionado2.get(), df_cc, cdempresa, self.entry_empresa.get(), 'GASTOS', self.combo_selecionado.get())
+                    self.incluir_valores_payload_envia_santander_transferencia(row, historico, 'RESGATE', 'semplanofin', self.combo_selecionado2.get(), df_cc, cdempresa, self.entry_empresa.get(), 'GASTO', self.combo_selecionado.get())
 
 
 

@@ -1,0 +1,9 @@
+03/02/2026 16:31:32 - INFO - Aplicação iniciada
+03/02/2026 16:31:48 - INFO - ====== WebDriver manager ======
+03/02/2026 16:31:50 - INFO - Get LATEST chromedriver version for google-chrome
+03/02/2026 16:31:50 - INFO - Get LATEST chromedriver version for google-chrome
+03/02/2026 16:31:50 - INFO - Driver [C:\Users\flavio.nikkuni\.wdm\drivers\chromedriver\win64\144.0.7559.109\chromedriver-win32/chromedriver.exe] found in cache
+03/02/2026 16:32:29 - INFO - banco = caixa, conta = 118-0, descricao = DEB TARIFA, valor = 5.0, data_lanc = 23/01/2026, planofin = 23211, centrocusto_cod_int = 88, centrocusto = 77, nudoc = 23012026, empresa_cod_int = 12, empresa = 11 FAIL
+03/02/2026 16:32:30 - INFO - banco = caixa, conta = 118-0, descricao = DEB TARIFA, valor = 5.0, data_lanc = 26/01/2026, planofin = 23211, centrocusto_cod_int = 88, centrocusto = 77, nudoc = 26012026, empresa_cod_int = 12, empresa = 11 FAIL
+03/02/2026 16:32:31 - INFO - banco = caixa, conta = 118-0, descricao = DEB TARIFA, valor = 5.0, data_lanc = 27/01/2026, planofin = 23211, centrocusto_cod_int = 88, centrocusto = 77, nudoc = 27012026, empresa_cod_int = 12, empresa = 11 FAIL
+03/02/2026 16:32:32 - INFO - banco = caixa, conta = 118-0, descricao = DEB TARIFA, valor = 5.0, data_lanc = 28/01/2026, planofin = 23211, centrocusto_cod_int = 88, centrocusto = 77, nudoc = 28012026, empresa_cod_int = 12, empresa = 11 FAIL
